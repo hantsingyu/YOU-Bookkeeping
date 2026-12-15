@@ -1,0 +1,22 @@
+{
+  "name": "youzhang",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "description": "YOU账 — 记账小程序与鸿蒙 App 的共享内核工程",
+  "scripts": {
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "dev": "turbo run dev --parallel",
+    "clean": "turbo run clean",
+    "format": "prettier --write \"{packages,apps}/**/*.{ts,tsx,js,jsx,json,scss}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

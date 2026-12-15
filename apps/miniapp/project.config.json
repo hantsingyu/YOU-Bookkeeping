@@ -1,0 +1,13 @@
+{
+  "description": "YOU账微信小程序。微信开发者工具导入 apps/miniapp 目录（miniprogramRoot 指向 dist）",
+  "miniprogramRoot": "dist/",
+  "compileType": "miniprogram",
+  "setting": {
+    "es6": false,
+    "postcss": false,
+    "minified": true,
+    "urlCheck": false
+  },
+  "appid": "wxc7f207801f461413",
+  "projectname": "youzhang-miniapp"
+}

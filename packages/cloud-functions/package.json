@@ -1,0 +1,6 @@
+{
+  "name": "@youzhang/cloud-functions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "YOU账云函数集合（部署时各自独立上传）"
+}

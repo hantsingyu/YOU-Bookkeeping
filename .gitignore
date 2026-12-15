@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.turbo/
+.env
+.env.local
+.project
+*.log
+.DS_Store
+coverage/
+.workbuddy/
+.swc/

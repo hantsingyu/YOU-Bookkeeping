@@ -1,0 +1,29 @@
+{
+  "name": "@youzhang/core",
+  "version": "0.1.0",
+  "description": "YOU账共享内核：纯 TS，无平台 API 依赖，小程序与鸿蒙端共用",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "decimal.js": "^10.5.0",
+    "dayjs": "^1.11.13",
+    "lunar-javascript": "^1.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.7.3"
+  }
+}
