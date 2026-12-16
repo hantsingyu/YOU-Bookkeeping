@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>YOU账 UI 设计方案 B</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Microsoft YaHei","PingFang SC",sans-serif; background:#eef1f7; padding:28px 24px 40px; color:#1a2233; }
+  .banner { max-width:1180px; margin:0 auto 22px; }
+  .banner h1 { font-size:22px; color:#1e6fff; font-weight:700; }
+  .banner p { font-size:13px; color:#6b7684; margin-top:6px; }
+  .tag { display:inline-block; background:#1e6fff; color:#fff; font-size:12px; padding:3px 12px; border-radius:99px; margin-left:10px; vertical-align:middle; }
+  .grid { max-width:1180px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .cell { display:flex; flex-direction:column; align-items:center; }
+  .label { font-size:13px; color:#6b7684; margin-bottom:10px; font-weight:600; }
+  .phone { width:300px; height:600px; background:#f4f6fb; border-radius:34px; overflow:hidden; box-shadow:0 14px 40px rgba(26,34,51,.16); display:flex; flex-direction:column; position:relative; border:6px solid #fff; }
+  .nav { background:#1e6fff; color:#fff; text-align:center; padding:14px 0 12px; font-size:15px; font-weight:600; flex-shrink:0; }
+  .body { flex:1; overflow:hidden; padding:14px; position:relative; }
+  .card { background:#fff; border-radius:18px; box-shadow:0 6px 20px rgba(30,111,255,.08),0 2px 6px rgba(26,34,51,.04); padding:14px; }
+  .hero { background:#1e6fff; color:#fff; border-radius:18px; padding:18px 16px; box-shadow:0 10px 26px rgba(30,111,255,.28); }
+  .capsule { background:#1e6fff; color:#fff; border-radius:99px; text-align:center; padding:11px; font-size:14px; font-weight:600; box-shadow:0 8px 20px rgba(30,111,255,.28); }
+  .inc { color:#e5352b; }
+  .exp { color:#1a2233; }
+  .muted { color:#9aa4b2; }
+  .tabbar { height:62px; background:#fff; border-top:1px solid #eceff5; display:flex; align-items:flex-end; padding:6px 4px 8px; flex-shrink:0; position:relative; }
+  .tab { flex:1; text-align:center; font-size:11px; color:#9aa4b2; }
+  .tab.on { color:#1e6fff; font-weight:600; }
+  .tab .ic { width:22px; height:22px; margin:0 auto 3px; border-radius:50%; background:#eaf1ff; color:#1e6fff; font-size:11px; display:flex; align-items:center; justify-content:center; }
+  .tab.on .ic { background:#1e6fff; color:#fff; }
+  .fabcapsule { position:absolute; left:50%; top:-22px; transform:translateX(-50%); background:#1e6fff; color:#fff; border-radius:99px; padding:9px 18px; font-size:13px; font-weight:600; white-space:nowrap; box-shadow:0 8px 22px rgba(30,111,255,.4); }
+  .placeholder { background:#fff7e6; color:#b8860b; border:1px solid #ffe0a3; border-radius:12px; text-align:center; padding:9px; font-size:12px; margin-top:12px; }
+</style>
+</head>
+<body>
+<div class="banner">
+  <h1>YOU账 · UI 设计方案 B <span class="tag">资产强化 · 备选</span></h1>
+  <p>蓝白纯色无渐变 · 首页大额资产主卡 · 收支双色分栏 · 带文字的凸起胶囊按钮 · 其余规范同 A</p>
+</div>
+<div class="grid">
+
+  <!-- 首页 -->
+  <div class="cell"><div class="label">① 首页（真实页）</div>
+    <div class="phone">
+      <div class="nav">YOU账</div>
+      <div class="body">
+        <div style="display:flex;justify-content:space-between;font-size:11px;color:#9aa4b2;margin-bottom:8px;"><span>你好，欢迎回来</span><span>2026年12月 ›</span></div>
+        <div class="hero">
+          <div style="font-size:11px;opacity:.85;">净资产合计（元）</div>
+          <div style="font-size:30px;font-weight:700;margin:6px 0 14px;">¥9,150.50</div>
+          <div style="display:flex;gap:24px;border-top:1px solid rgba(255,255,255,.3);padding-top:12px;">
+            <div><div style="font-size:10px;opacity:.85;">本月收入</div><div style="font-size:15px;font-weight:600;">¥8,000.00</div></div>
+            <div><div style="font-size:10px;opacity:.85;">本月支出</div><div style="font-size:15px;font-weight:600;">¥44.00</div></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;margin:12px 0;">
+          <div class="card" style="flex:1;text-align:center;padding:10px 6px;"><div style="font-size:18px;font-weight:700;" class="inc">¥8,000</div><div style="font-size:10px;color:#9aa4b2;margin-top:3px;">收入</div></div>
+          <div class="card" style="flex:1;text-align:center;padding:10px 6px;"><div style="font-size:18px;font-weight:700;">¥44</div><div style="font-size:10px;color:#9aa4b2;margin-top:3px;">支出</div></div>
+          <div class="card" style="flex:1;text-align:center;padding:10px 6px;"><div style="font-size:18px;font-weight:700;color:#1e6fff;">12</div><div style="font-size:10px;color:#9aa4b2;margin-top:3px;">笔数</div></div>
+        </div>
+        <div style="font-size:13px;font-weight:600;margin-bottom:6px;">最近流水</div>
+        <div style="display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid #eceff5;">
+          <div style="width:28px;height:28px;border-radius:50%;background:#eaf1ff;color:#1e6fff;display:flex;align-items:center;justify-content:center;font-size:11px;">餐</div>
+          <div style="flex:1;"><div style="font-size:12px;">餐饮</div><div style="font-size:9px;color:#9aa4b2;">工资卡 · 今天</div></div>
+          <div style="font-size:12px;font-weight:600;">-¥38.00</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:9px;padding:7px 0;">
+          <div style="width:28px;height:28px;border-radius:50%;background:#eaf1ff;color:#1e6fff;display:flex;align-items:center;justify-content:center;font-size:11px;">薪</div>
+          <div style="flex:1;"><div style="font-size:12px;">工资</div><div style="font-size:9px;color:#9aa4b2;">工资卡 · 昨天</div></div>
+          <div style="font-size:12px;font-weight:600;" class="inc">+¥8000.00</div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab on"><div class="ic">首</div>首页</div>
+        <div class="tab"><div class="ic">历</div>日历</div>
+        <div class="tab"><div class="ic" style="background:transparent;">&nbsp;</div>&nbsp;</div>
+        <div class="tab"><div class="ic">报</div>报表</div>
+        <div class="tab"><div class="ic">我</div>我的</div>
+        <div class="fabcapsule">＋ 记一笔</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 日历 -->
+  <div class="cell"><div class="label">② 日历（占位）</div>
+    <div class="phone">
+      <div class="nav">日历</div>
+      <div class="body">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:14px;"><span>‹ 2026年12月 ›</span><span class="muted">本月 12 笔</span></div>
+        <div class="card">
+          <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:12px;">
+            <span class="muted">一</span><span class="muted">二</span><span class="muted">三</span><span class="muted">四</span><span class="muted">五</span><span class="muted">六</span><span class="muted">日</span>
+            <span>1</span><span>2</span><span style="position:relative;">3<i style="position:absolute;bottom:-3px;left:50%;width:3px;height:3px;background:#e5352b;border-radius:50%;"></i></span><span>4</span><span>5</span><span>6</span><span>7</span>
+            <span>8</span><span>9</span><span>10</span><span>11</span><span style="background:#1e6fff;color:#fff;border-radius:50%;width:26px;height:26px;line-height:26px;margin:0 auto;">12</span><span>13</span><span>14</span>
+            <span>15</span><span>16</span><span style="position:relative;">17<i style="position:absolute;bottom:-3px;left:50%;width:3px;height:3px;background:#e5352b;border-radius:50%;"></i></span><span>18</span><span>19</span><span>20</span><span>21</span>
+            <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+          </div>
+          <div style="font-size:10px;color:#9aa4b2;text-align:center;margin-top:12px;">● 有记账（红点示意）</div>
+        </div>
+        <div class="placeholder">日历详情 · 开发中</div>
+      </div>
+      <div class="tabbar">
+        <div class="tab"><div class="ic">首</div>首页</div>
+        <div class="tab on"><div class="ic">历</div>日历</div>
+        <div class="tab"><div class="ic" style="background:transparent;">&nbsp;</div>&nbsp;</div>
+        <div class="tab"><div class="ic">报</div>报表</div>
+        <div class="tab"><div class="ic">我</div>我的</div>
+        <div class="fabcapsule">＋ 记一笔</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 记一笔 -->
+  <div class="cell"><div class="label">③ 记一笔（占位 · 凸起）</div>
+    <div class="phone">
+      <div class="nav">记一笔</div>
+      <div class="body">
+        <div style="display:flex;gap:8px;margin-bottom:16px;">
+          <div style="flex:1;text-align:center;padding:9px;background:#1e6fff;color:#fff;border-radius:99px;font-size:12px;font-weight:600;">支出</div>
+          <div style="flex:1;text-align:center;padding:9px;border-radius:99px;font-size:12px;">收入</div>
+          <div style="flex:1;text-align:center;padding:9px;border-radius:99px;font-size:12px;">转账</div>
+        </div>
+        <div class="hero" style="text-align:center;padding:22px 14px;">
+          <div style="font-size:32px;font-weight:700;">¥ 0.00</div>
+        </div>
+        <div style="font-size:12px;color:#9aa4b2;margin:16px 0 10px;">选择分类</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+          <div style="text-align:center;"><div style="width:38px;height:38px;border-radius:50%;background:#eaf1ff;color:#1e6fff;margin:0 auto 5px;display:flex;align-items:center;justify-content:center;font-size:13px;">餐</div><span style="font-size:11px;">餐饮</span></div>
+          <div style="text-align:center;"><div style="width:38px;height:38px;border-radius:50%;background:#eaf1ff;color:#1e6fff;margin:0 auto 5px;display:flex;align-items:center;justify-content:center;font-size:13px;">交</div><span style="font-size:11px;">交通</span></div>
+          <div style="text-align:center;"><div style="width:38px;height:38px;border-radius:50%;background:#eaf1ff;color:#1e6fff;margin:0 auto 5px;display:flex;align-items:center;justify-content:center;font-size:13px;">购</div><span style="font-size:11px;">购物</span></div>
+          <div style="text-align:center;"><div style="width:38px;height:38px;border-radius:50%;background:#eaf1ff;color:#1e6fff;margin:0 auto 5px;display:flex;align-items:center;justify-content:center;font-size:13px;">更</div><span style="font-size:11px;">更多</span></div>
+        </div>
+        <div class="placeholder">记账表单 · 开发中</div>
+      </div>
+      <div class="tabbar">
+        <div class="tab"><div class="ic">首</div>首页</div>
+        <div class="tab"><div class="ic">历</div>日历</div>
+        <div class="tab on"><div class="ic" style="background:transparent;">&nbsp;</div>&nbsp;</div>
+        <div class="tab"><div class="ic">报</div>报表</div>
+        <div class="tab"><div class="ic">我</div>我的</div>
+        <div class="fabcapsule">＋ 记一笔</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 报表 -->
+  <div class="cell"><div class="label">④ 报表（占位）</div>
+    <div class="phone">
+      <div class="nav">报表</div>
+      <div class="body">
+        <div style="display:flex;gap:8px;margin-bottom:16px;">
+          <div style="flex:1;text-align:center;padding:8px;background:#1e6fff;color:#fff;border-radius:99px;font-size:12px;font-weight:600;">月</div>
+          <div style="flex:1;text-align:center;padding:8px;border-radius:99px;font-size:12px;">年</div>
+          <div style="flex:1;text-align:center;padding:8px;border-radius:99px;font-size:12px;">分类</div>
+        </div>
+        <div class="card" style="padding:18px 14px;">
+          <div style="font-size:12px;color:#9aa4b2;margin-bottom:14px;">本月支出趋势</div>
+          <div style="display:flex;align-items:flex-end;justify-content:space-between;height:120px;gap:6px;">
+            <div style="flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;"><div style="background:#1e6fff;width:70%;height:50px;border-radius:6px 6px 0 0;"></div><div style="font-size:9px;color:#9aa4b2;margin-top:6px;">1周</div></div>
+            <div style="flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;"><div style="background:#1e6fff;width:70%;height:75px;border-radius:6px 6px 0 0;"></div><div style="font-size:9px;color:#9aa4b2;margin-top:6px;">2周</div></div>
+            <div style="flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;"><div style="background:#1e6fff;width:70%;height:40px;border-radius:6px 6px 0 0;"></div><div style="font-size:9px;color:#9aa4b2;margin-top:6px;">3周</div></div>
+            <div style="flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;"><div style="background:#1e6fff;width:70%;height:90px;border-radius:6px 6px 0 0;"></div><div style="font-size:9px;color:#9aa4b2;margin-top:6px;">4周</div></div>
+          </div>
+        </div>
+        <div class="placeholder">报表图表 · 开发中</div>
+      </div>
+      <div class="tabbar">
+        <div class="tab"><div class="ic">首</div>首页</div>
+        <div class="tab"><div class="ic">历</div>日历</div>
+        <div class="tab"><div class="ic" style="background:transparent;">&nbsp;</div>&nbsp;</div>
+        <div class="tab on"><div class="ic">报</div>报表</div>
+        <div class="tab"><div class="ic">我</div>我的</div>
+        <div class="fabcapsule">＋ 记一笔</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 我的 -->
+  <div class="cell"><div class="label">⑤ 我的（真实页）</div>
+    <div class="phone">
+      <div class="nav">我的</div>
+      <div class="body">
+        <div class="hero" style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+          <div style="width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:16px;">我</div>
+          <div><div style="font-size:14px;font-weight:600;">我的账户</div><div style="font-size:11px;opacity:.85;">点击登录 / 设置</div></div>
+        </div>
+        <div class="card" style="padding:4px 14px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #eceff5;font-size:13px;"><span>账户管理</span><span class="muted">›</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #eceff5;font-size:13px;"><span>分类管理</span><span class="muted">›</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #eceff5;font-size:13px;"><span>数据备份与恢复</span><span class="muted">›</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:13px 0;font-size:13px;"><span>回收站</span><span class="muted">›</span></div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab"><div class="ic">首</div>首页</div>
+        <div class="tab"><div class="ic">历</div>日历</div>
+        <div class="tab"><div class="ic" style="background:transparent;">&nbsp;</div>&nbsp;</div>
+        <div class="tab"><div class="ic">报</div>报表</div>
+        <div class="tab on"><div class="ic">我</div>我的</div>
+        <div class="fabcapsule">＋ 记一笔</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 账户管理 -->
+  <div class="cell"><div class="label">⑥ 账户管理（跳转子页 · 已完成）</div>
+    <div class="phone">
+      <div class="nav">账户管理</div>
+      <div class="body">
+        <div class="hero" style="text-align:center;padding:18px;margin-bottom:14px;">
+          <div style="font-size:11px;opacity:.85;">净资产合计</div>
+          <div style="font-size:28px;font-weight:700;margin-top:6px;">¥9,150.50</div>
+        </div>
+        <div class="card" style="display:flex;align-items:center;gap:11px;padding:12px;margin-bottom:10px;">
+          <div style="width:34px;height:34px;border-radius:50%;background:#eaf1ff;color:#1e6fff;display:flex;align-items:center;justify-content:center;font-size:12px;">工</div>
+          <div style="flex:1;"><div style="font-size:13px;font-weight:600;">工资卡</div><div style="font-size:10px;color:#9aa4b2;">储蓄 · 尾号 8821</div></div>
+          <div style="font-size:13px;font-weight:600;">¥8,000.00</div>
+        </div>
+        <div class="card" style="display:flex;align-items:center;gap:11px;padding:12px;margin-bottom:10px;">
+          <div style="width:34px;height:34px;border-radius:50%;background:#eaf1ff;color:#1e6fff;display:flex;align-items:center;justify-content:center;font-size:12px;">零</div>
+          <div style="flex:1;"><div style="font-size:13px;font-weight:600;">零钱</div><div style="font-size:10px;color:#9aa4b2;">现金</div></div>
+          <div style="font-size:13px;font-weight:600;">¥1,150.50</div>
+        </div>
+        <div class="capsule" style="margin-top:14px;">＋ 新增账户</div>
+      </div>
+      <div class="tabbar">
+        <div class="tab"><div class="ic">首</div>首页</div>
+        <div class="tab"><div class="ic">历</div>日历</div>
+        <div class="tab"><div class="ic" style="background:transparent;">&nbsp;</div>&nbsp;</div>
+        <div class="tab"><div class="ic">报</div>报表</div>
+        <div class="tab on"><div class="ic">我</div>我的</div>
+        <div class="fabcapsule">＋ 记一笔</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

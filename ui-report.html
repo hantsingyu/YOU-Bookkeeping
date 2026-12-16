@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>报表</title>
+<link rel="stylesheet" href="ui-style.css">
+</head>
+<body>
+<div class="phone">
+  <div class="topbar"><h1>报表</h1><div class="acts"></div></div>
+  <div class="page">
+    <div class="seg" style="margin-bottom:16px"><span class="on">月</span><span>年</span><span>分类</span></div>
+    <div class="card" style="text-align:center;padding:22px 16px">
+      <div class="muted" style="font-size:12px;margin-bottom:16px">本月支出</div>
+      <div style="width:150px;height:150px;border-radius:50%;margin:0 auto;border:26px solid var(--brand);border-right-color:#93b8ff;border-bottom-color:var(--brand-soft)"></div>
+      <div style="display:flex;justify-content:center;gap:14px;margin-top:18px;font-size:11px">
+        <span><span class="blue">●</span> 餐饮 40%</span><span><span style="color:#93b8ff">●</span> 交通 25%</span><span><span style="color:var(--brand-soft)">●</span> 其他 35%</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-t"><span>收支趋势</span><span class="more">近 4 周</span></div>
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;height:110px;gap:10px">
+        <div style="flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center"><div style="background:var(--brand-soft);width:100%;height:45%;border-radius:6px 6px 0 0"></div><span class="muted" style="font-size:10px;margin-top:6px">1周</span></div>
+        <div style="flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center"><div style="background:var(--brand-soft);width:100%;height:70%;border-radius:6px 6px 0 0"></div><span class="muted" style="font-size:10px;margin-top:6px">2周</span></div>
+        <div style="flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center"><div style="background:var(--brand-soft);width:100%;height:55%;border-radius:6px 6px 0 0"></div><span class="muted" style="font-size:10px;margin-top:6px">3周</span></div>
+        <div style="flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center"><div style="background:var(--brand);width:100%;height:88%;border-radius:6px 6px 0 0"></div><span class="muted" style="font-size:10px;margin-top:6px">4周</span></div>
+      </div>
+    </div>
+    <div class="notice">报表图表 · 开发中</div>
+  </div>
+  <div class="tabbar" id="tabbar" data-active="report"></div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

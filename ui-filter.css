@@ -1,0 +1,61 @@
+/* ===== 筛选悬浮按钮 · 多版共用组件（蓝白纯色 / 胶囊 / 微立体） ===== */
+.phone{position:relative}
+
+/* 日历网格 */
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+.c-head{font-size:12px;color:var(--ink-mute);padding:6px 0}
+.c-day,.c-mute{font-size:13px;padding:10px 0;border-radius:10px}
+.c-mute{color:var(--ink-mute)}
+.c-inrange{background:var(--brand-soft);color:var(--brand);font-weight:600}
+.c-sel{background:var(--brand)!important;color:#fff;font-weight:700;box-shadow:0 6px 14px rgba(30,111,255,.35)}
+.c-dot{display:block;width:3px;height:3px;border-radius:50%;background:var(--income);margin:2px auto -3px}
+
+/* A · 顶部横滑胶囊筛选条 */
+.filterbar{display:flex;gap:8px;padding:0 16px 14px;margin-top:-2px;overflow:hidden}
+.fp{flex:none;padding:7px 15px;border-radius:999px;background:#fff;color:var(--ink-sub);font-size:12px;border:1px solid var(--line)}
+.fp.on{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:600;box-shadow:var(--sd-float)}
+.fp.ghost{background:var(--brand-soft);border-color:var(--brand-soft);color:var(--brand)}
+
+/* B · 顶部筛选触发器 + 下拉面板 */
+.filter-trigger{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--brand);color:var(--brand);border-radius:999px;padding:7px 13px;font-size:12px;font-weight:600;box-shadow:0 4px 12px rgba(30,111,255,.14)}
+.filter-trigger .ico{width:14px;height:14px}
+.dropdown{position:absolute;top:66px;right:14px;width:246px;background:#fff;border-radius:18px;box-shadow:0 16px 40px rgba(26,34,51,.20);padding:14px;z-index:20}
+.dropdown::before{content:"";position:absolute;top:-7px;right:26px;width:14px;height:14px;background:#fff;transform:rotate(45deg);border-radius:3px}
+.dd-title{font-size:13px;font-weight:600;margin-bottom:10px}
+.dd-title small{font-size:11px;color:var(--ink-mute);font-weight:400;margin-left:4px}
+.dd-group{font-size:11px;color:var(--ink-mute);margin:12px 0 8px}
+.dd-pills{display:flex;flex-wrap:wrap;gap:7px}
+.dd-pill{padding:6px 11px;border-radius:999px;background:var(--bg);color:var(--ink-sub);font-size:11px}
+.dd-pill.on{background:var(--brand);color:#fff;font-weight:600;box-shadow:var(--sd-float)}
+.dd-pill.soft{background:var(--brand-soft);color:var(--brand)}
+.dd-foot{display:flex;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.dd-btn{flex:1;text-align:center;padding:8px 0;border-radius:999px;font-size:12px;font-weight:600}
+.dd-btn.reset{background:var(--bg);color:var(--ink-sub)}
+.dd-btn.apply{background:var(--brand);color:#fff;box-shadow:var(--sd-float)}
+
+/* C · 悬浮漏斗 FAB + 底部弹层 */
+.fab-filter{position:absolute;right:16px;bottom:104px;width:50px;height:50px;border-radius:50%;background:var(--brand);color:#fff;box-shadow:0 0 0 6px rgba(30,111,255,.12),0 8px 18px rgba(30,111,255,.35);display:flex;align-items:center;justify-content:center;z-index:21}
+.fab-filter .ico{width:22px;height:22px}
+.mask{position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(26,34,51,.38);z-index:22}
+.sheet{position:absolute;left:0;right:0;bottom:88px;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -12px 34px rgba(26,34,51,.18);padding:10px 18px 18px;z-index:24}
+.sheet-handle{width:36px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 14px}
+.sheet-t{font-size:15px;font-weight:600;margin-bottom:4px}
+.sheet-sub{font-size:11px;color:var(--ink-mute);margin-bottom:12px}
+.sh-grid{display:flex;flex-wrap:wrap;gap:8px}
+.sh-pill{padding:8px 14px;border-radius:999px;background:var(--bg);color:var(--ink-sub);font-size:12px}
+.sh-pill.on{background:var(--brand);color:#fff;font-weight:600;box-shadow:var(--sd-float)}
+.sh-row{display:flex;align-items:center;justify-content:space-between;padding:9px 2px;font-size:12px;color:var(--ink-sub)}
+.sh-radio{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--line)}
+.sh-radio.on{border:5px solid var(--brand);background:#fff}
+.sh-foot{display:flex;gap:10px;margin-top:14px}
+.sh-btn{flex:1;text-align:center;padding:11px 0;border-radius:999px;font-size:13px;font-weight:600}
+.sh-btn.reset{background:var(--brand-soft);color:var(--brand)}
+.sh-btn.apply{background:var(--brand);color:#fff;box-shadow:var(--sd-float)}
+
+/* D · 分段控件 + 更多筛选 */
+.filterbar.segbar{padding-bottom:12px}
+.segwrap{flex:1;display:flex;padding:3px;background:#fff;border:1.5px solid var(--brand);border-radius:999px;gap:2px}
+.segwrap span{flex:1;text-align:center;padding:7px 0;border-radius:999px;font-size:12px;color:var(--ink-sub)}
+.segwrap span.on{background:var(--brand);color:#fff;font-weight:600;box-shadow:var(--sd-float)}
+.more-btn{flex:none;width:35px;height:35px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center}
+.more-btn .ico{width:17px;height:17px}

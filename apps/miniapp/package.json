@@ -5,8 +5,8 @@
   "description": "YOU账微信小程序（Taro 4 + React）",
   "scripts": {
     "dev:weapp": "taro build --type weapp --watch",
-    "build:weapp": "taro build --type weapp",
-    "build": "taro build --type weapp",
+    "build:weapp": "taro build --type weapp && node ../../scripts/pack-cloudfunctions.js",
+    "build": "taro build --type weapp && node ../../scripts/pack-cloudfunctions.js",
     "typecheck": "tsc --noEmit",
     "clean": "rimraf dist .temp"
   },

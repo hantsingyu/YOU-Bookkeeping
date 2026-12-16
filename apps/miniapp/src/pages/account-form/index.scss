@@ -1,0 +1,55 @@
+@import '../../styles/tokens.scss';
+
+.page {
+  min-height: 100vh;
+  padding: 32rpx 28rpx;
+  background: $bg;
+}
+
+.field {
+  @include card;
+  border-radius: $radius-field;
+  padding: 28rpx 32rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 26rpx;
+  color: $ink-sub;
+  margin-bottom: 16rpx;
+}
+
+.input {
+  font-size: 32rpx;
+  color: $ink;
+  min-height: 48rpx;
+}
+
+.picker-value {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 32rpx;
+  color: $ink;
+}
+
+.arrow {
+  font-size: 40rpx;
+  color: $ink-mute;
+}
+
+.submit {
+  @include capsule-primary;
+  font-size: 32rpx;
+  margin-top: 40rpx;
+}
+
+.hint {
+  display: block;
+  font-size: 22rpx;
+  color: $ink-mute;
+  text-align: center;
+  margin-top: 32rpx;
+}

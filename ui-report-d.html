@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>报表 · D 极简卡片流</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-report.css">
+</head>
+<body>
+<div class="phone phone-long r-phone">
+  <div class="topbar">
+    <h1>报表</h1>
+    <div class="acts">
+      <span class="ico" style="width:22px;height:22px;color:var(--ink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="r-period">
+      <span class="chip on">本月 ▾</span><span class="chip">全部账本 ▾</span>
+    </div>
+
+    <div class="r-mini-grid">
+      <div class="r-mini"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M8 7h6a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7"/></svg></span><div class="k">收入</div><div class="v red">¥23,000</div></div>
+      <div class="r-mini"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg></span><div class="k">支出</div><div class="v">¥6,412</div></div>
+      <div class="r-mini"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="7"/></svg></span><div class="k">结余</div><div class="v blue">¥16,588</div></div>
+    </div>
+
+    <div class="card" style="text-align:center;padding:18px 16px">
+      <div class="card-t" style="text-align:left"><span>支出结构</span><span class="more">分类 ›</span></div>
+      <div class="r-donut" style="margin:2px auto 14px;width:140px;height:140px">
+        <svg viewBox="0 0 150 150">
+          <circle cx="75" cy="75" r="56" fill="none" stroke="#eaf1ff" stroke-width="22"/>
+          <circle cx="75" cy="75" r="56" fill="none" stroke="#1e6fff" stroke-width="22" stroke-dasharray="116 352" stroke-dashoffset="0"/>
+          <circle cx="75" cy="75" r="56" fill="none" stroke="#93b8ff" stroke-width="22" stroke-dasharray="99 352" stroke-dashoffset="-116"/>
+          <circle cx="75" cy="75" r="56" fill="none" stroke="#bfd5ff" stroke-width="22" stroke-dasharray="63 352" stroke-dashoffset="-215"/>
+          <circle cx="75" cy="75" r="56" fill="none" stroke="#dce8ff" stroke-width="22" stroke-dasharray="74 352" stroke-dashoffset="-278"/>
+        </svg>
+        <div class="ctr"><span>本月支出</span><b>¥6,412</b></div>
+      </div>
+      <div class="row" style="justify-content:center;gap:8px;flex-wrap:wrap;font-size:11px">
+        <span class="tag-pill">餐饮 33%</span><span class="tag-pill">居住 28%</span><span class="tag-pill">交通 18%</span><span class="tag-pill">其他 21%</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-t"><span>每日支出</span><span class="more">近 7 天</span></div>
+      <div class="r-bars" style="height:96px">
+        <div class="grp"><div class="pair" style="height:74px"><i class="bar" style="height:34px;width:16px"></i></div><span class="lb">10</span></div>
+        <div class="grp"><div class="pair" style="height:74px"><i class="bar" style="height:52px;width:16px"></i></div><span class="lb">11</span></div>
+        <div class="grp"><div class="pair" style="height:74px"><i class="bar" style="height:28px;width:16px"></i></div><span class="lb">12</span></div>
+        <div class="grp"><div class="pair" style="height:74px"><i class="bar" style="height:62px;width:16px"></i></div><span class="lb">13</span></div>
+        <div class="grp"><div class="pair" style="height:74px"><i class="bar" style="height:39px;width:16px"></i></div><span class="lb">14</span></div>
+        <div class="grp"><div class="pair" style="height:74px"><i class="bar" style="height:47px;width:16px"></i></div><span class="lb">15</span></div>
+        <div class="grp"><div class="pair" style="height:74px"><i class="bar" style="height:22px;width:16px"></i></div><span class="lb">16</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-t"><span>预算提醒</span><span class="more">12月</span></div>
+      <div class="row between" style="font-size:12px"><span>餐饮预算已使用 71%</span><b class="blue">¥2,860 / ¥4,000</b></div>
+      <div class="r-progress"><i style="width:71%"></i></div>
+      <div class="r-note">按当前节奏，月底预计结余 ¥1,100</div>
+    </div>
+
+    <div class="card">
+      <div class="card-t"><span>账本分布</span><span class="more">共 2 本</span></div>
+      <div class="row" style="gap:10px">
+        <div class="soft-card" style="flex:1;padding:14px"><div style="font-size:12px;opacity:.75">日常账本</div><div style="font-size:18px;font-weight:700;margin-top:5px">¥4,820</div><div style="font-size:11px;margin-top:8px">占总支出 75%</div></div>
+        <div class="soft-card" style="flex:1;padding:14px"><div style="font-size:12px;opacity:.75">旅行账本</div><div style="font-size:18px;font-weight:700;margin-top:5px">¥1,592</div><div style="font-size:11px;margin-top:8px">占总支出 25%</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabbar" id="tabbar" data-active="report"></div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

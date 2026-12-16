@@ -1,0 +1,72 @@
+/**
+ * YOU账 UI 设计 Token
+ * 主题：蓝 + 白（纯色，不渐变）
+ * 组件：悬浮胶囊按钮、微立体卡片
+ * 语义色：收入=红、支出=常规深色
+ *
+ * 全局约定（勿在页面里另起炉灶）：
+ * - 主色只用一个蓝 $brand，禁止 linear-gradient
+ * - 按钮一律胶囊圆角 $radius-capsule + 悬浮阴影 $shadow-float
+ * - 卡片一律微立体 $shadow-card
+ * - 收入金额用 .income（红），支出金额用 .expense
+ * - 图标保持最简化：单色线性/文字，不用多彩底色
+ */
+
+// —— 主题色（纯色，无渐变）——
+$brand: #1e6fff;
+$brand-deep: #1a5ede; // 仅用于按下态，非渐变
+$brand-soft: #eaf1ff; // 浅蓝底（图标/选中态）
+$white: #ffffff;
+$ink: #1a2233; // 主文字
+$ink-sub: #6b7684; // 次文字
+$ink-mute: #a0a8b5; // 弱文字
+$bg: #f4f6fb; // 页面底色（蓝调白）
+$line: #eceff5; // 分隔线
+
+// —— 语义色 ——
+$income: #e5352b; // 收入（红）
+$expense: #1a2233; // 支出（深色）
+$danger: #e5352b;
+$warning-bg: #fff7e6;
+$warning-ink: #b8860b;
+$warning-line: #ffe0a3;
+
+// —— 圆角 ——
+$radius-card: 28rpx;
+$radius-field: 20rpx;
+$radius-capsule: 999rpx;
+
+// —— 微立体阴影（纯色投影，非渐变）——
+$shadow-card: 0 8rpx 28rpx rgba(30, 111, 255, 0.08), 0 2rpx 8rpx rgba(26, 34, 51, 0.04);
+$shadow-float: 0 12rpx 32rpx rgba(30, 111, 255, 0.28), 0 4rpx 12rpx rgba(30, 111, 255, 0.16);
+
+// —— 混入：微立体卡片 ——
+@mixin card {
+  background: $white;
+  border-radius: $radius-card;
+  box-shadow: $shadow-card;
+}
+
+// —— 混入：悬浮胶囊主按钮 ——
+@mixin capsule-primary {
+  background: $brand;
+  color: $white;
+  border-radius: $radius-capsule;
+  box-shadow: $shadow-float;
+  font-weight: 500;
+  &::after {
+    border: none;
+  }
+}
+
+// —— 混入：胶囊次按钮（描边蓝）——
+@mixin capsule-ghost {
+  background: $white;
+  color: $brand;
+  border-radius: $radius-capsule;
+  border: 2rpx solid $brand;
+  font-weight: 500;
+  &::after {
+    border: none;
+  }
+}

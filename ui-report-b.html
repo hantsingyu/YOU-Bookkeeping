@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>报表 · B 趋势优先</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-report.css">
+</head>
+<body>
+<div class="phone phone-long r-phone">
+  <div class="topbar">
+    <h1>报表</h1>
+    <div class="acts">
+      <span class="ico" style="width:22px;height:22px;color:var(--ink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5z"/></svg></span>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="r-period">
+      <span class="chip">本周</span><span class="chip">近七天</span><span class="chip on">本月</span><span class="chip">本年</span>
+      <span class="r-arrow">›</span>
+    </div>
+
+    <div class="r-hero">
+      <div class="small">本月结余</div>
+      <div class="big">¥16,588.00</div>
+      <div class="row2">
+        <div><span>收入</span><b style="color:#ffd7d4">¥23,000</b></div>
+        <div><span>支出</span><b>¥6,412</b></div>
+        <div><span>结余率</span><b>72%</b></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-t"><span>收支趋势</span><span class="more">2026年12月</span></div>
+      <svg class="r-line" viewBox="0 0 340 140" preserveAspectRatio="none">
+        <line class="grid" x1="18" y1="24" x2="328" y2="24"/>
+        <line class="grid" x1="18" y1="68" x2="328" y2="68"/>
+        <line class="grid" x1="18" y1="112" x2="328" y2="112"/>
+        <path class="exp" d="M20 108 L82 76 L144 90 L206 44 L268 58 L326 26"/>
+        <path class="inc" d="M20 70 L82 52 L144 76 L206 36 L268 50 L326 18"/>
+        <circle cx="20" cy="108" r="3.5" fill="#1e6fff"/><circle cx="82" cy="76" r="3.5" fill="#1e6fff"/><circle cx="144" cy="90" r="3.5" fill="#1e6fff"/><circle cx="206" cy="44" r="3.5" fill="#1e6fff"/><circle cx="268" cy="58" r="3.5" fill="#1e6fff"/><circle cx="326" cy="26" r="3.5" fill="#1e6fff"/>
+        <circle cx="20" cy="70" r="3.5" fill="#e5352b"/><circle cx="82" cy="52" r="3.5" fill="#e5352b"/><circle cx="144" cy="76" r="3.5" fill="#e5352b"/><circle cx="206" cy="36" r="3.5" fill="#e5352b"/><circle cx="268" cy="50" r="3.5" fill="#e5352b"/><circle cx="326" cy="18" r="3.5" fill="#e5352b"/>
+        <text class="axis" x="16" y="136">1日</text><text class="axis" x="78" y="136">5日</text><text class="axis" x="138" y="136">10日</text><text class="axis" x="200" y="136">15日</text><text class="axis" x="262" y="136">20日</text><text class="axis" x="316" y="136">25日</text>
+      </svg>
+      <div class="row" style="gap:14px;margin-top:8px;font-size:11px;color:var(--ink-sub)"><span><i class="r-dot" style="background:#e5352b;display:inline-block;margin-right:5px"></i>收入</span><span><i class="r-dot" style="background:#1e6fff;display:inline-block;margin-right:5px"></i>支出</span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-t"><span>分类支出</span><span class="more">查看全部 ›</span></div>
+      <div class="r-rank">
+        <div class="row"><div class="top"><span class="ico">餐</span><span class="nm">餐饮</span><span class="amt">¥2,116</span></div><div class="track"><i class="fill" style="width:33%"></i></div></div>
+        <div class="row"><div class="top"><span class="ico">居</span><span class="nm">居住</span><span class="amt">¥1,795</span></div><div class="track"><i class="fill" style="width:28%"></i></div></div>
+        <div class="row"><div class="top"><span class="ico">行</span><span class="nm">交通</span><span class="amt">¥1,154</span></div><div class="track"><i class="fill" style="width:18%"></i></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-t"><span>预算执行</span><span class="more">餐饮 · 12月</span></div>
+      <div class="row between" style="font-size:12px"><span>已用 ¥2,860 / ¥4,000</span><b class="blue">71%</b></div>
+      <div class="r-progress"><i style="width:71%"></i></div>
+      <div class="r-note">本月餐饮预算剩余 ¥1,140</div>
+    </div>
+  </div>
+
+  <div class="tabbar" id="tabbar" data-active="report"></div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

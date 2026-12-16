@@ -1,0 +1,74 @@
+/* 账户管理设计稿：蓝白纯色 / 胶囊 / 微立体卡片 / 极简单色文字图标 —— 三版共用 */
+
+/* —— Hero 净资产汇总（纯色蓝底，无渐变）—— */
+.a-hero{background:var(--brand);color:#fff;border-radius:18px;box-shadow:var(--sd-float);padding:20px}
+.a-hero .lbl{font-size:12px;opacity:.86}
+.a-hero .big{font-size:32px;font-weight:700;margin-top:8px;letter-spacing:.5px}
+.a-hero .sub{font-size:11px;opacity:.82;margin-top:5px}
+.a-hero .split{display:flex;gap:0;margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.28);text-align:center}
+.a-hero .split>div{flex:1}
+.a-hero .split>div+div{border-left:1px solid rgba(255,255,255,.28)}
+.a-hero .split .k{font-size:11px;opacity:.82}
+.a-hero .split .v{font-size:15px;font-weight:600;margin-top:4px}
+.a-hero .split .v small{font-size:10px;font-weight:400}
+
+/* —— 顶部标题栏（子页：返回 + 标题 + 右侧操作）—— */
+.a-top{display:flex;align-items:center;gap:10px}
+.a-top .back{width:26px;height:26px;color:var(--ink);flex:none;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1}
+.a-top .ttl{font-size:17px;font-weight:700;letter-spacing:.5px;flex:1}
+.a-top .op{font-size:12px;color:var(--brand);font-weight:600;background:var(--brand-soft);border-radius:999px;padding:7px 13px}
+
+/* —— 分段胶囊筛选器 —— */
+.a-seg{display:flex;padding:3px;background:#fff;border:1.5px solid var(--brand);border-radius:999px;gap:4px;margin:2px 0 14px}
+.a-seg span{flex:1;text-align:center;padding:8px 0;border-radius:999px;font-size:12px;color:var(--ink-sub)}
+.a-seg span.on{background:var(--brand);color:#fff;font-weight:600}
+
+/* —— 分组标题 —— */
+.a-sec{margin:15px 2px 9px;font-size:12px;font-weight:600;color:var(--ink-sub);display:flex;justify-content:space-between;letter-spacing:.3px}
+.a-sec em{font-style:normal;font-weight:400;color:var(--ink-mute);font-size:11px}
+
+/* —— 账户清单卡（白底微立体）—— */
+.a-list{background:#fff;border-radius:18px;box-shadow:var(--sd);padding:4px 16px}
+.a-row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.a-row:last-child{border-bottom:none}
+.a-ic{width:40px;height:40px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;flex:none;font-size:15px;font-weight:600}
+.a-info{flex:1;min-width:0}
+.a-info b{font-size:14px;font-weight:600;display:block}
+.a-info small{font-size:10px;color:var(--ink-mute);display:block;margin-top:3px}
+.a-bal{font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap}
+.a-bal.neg{color:var(--ink-sub)}
+.a-bal .tag{display:block;font-size:9px;color:var(--ink-mute);font-weight:400;text-align:right;margin-top:2px}
+
+/* —— 悬浮新增按钮 —— */
+.a-fab{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;background:var(--brand);color:#fff;border-radius:999px;box-shadow:var(--sd-float);padding:13px 0;width:calc(100% - 72px);text-align:center;font-size:14px;font-weight:600;white-space:nowrap}
+.a-fab .plus{display:inline;width:auto;height:auto;background:transparent;box-shadow:none;border-radius:0;padding:0;margin:0 4px 0 0;font-size:18px;font-weight:300;line-height:1}
+
+/* —— 占比条 —— */
+.a-ratio{height:8px;border-radius:999px;background:var(--brand-soft);overflow:hidden;display:flex;margin-top:8px}
+.a-ratio i{display:block;height:100%;background:var(--brand)}
+
+/* —— 卡片网格（B 版）—— */
+.a-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.a-tile{background:#fff;border-radius:16px;box-shadow:var(--sd);padding:14px}
+.a-tile .hd{display:flex;align-items:center;gap:9px}
+.a-tile .hd .a-ic{width:34px;height:34px;border-radius:10px;font-size:13px}
+.a-tile .hd b{font-size:13px;font-weight:600;display:block}
+.a-tile .hd small{font-size:9px;color:var(--ink-mute);display:block;margin-top:2px}
+.a-tile .amt{font-size:18px;font-weight:700;margin-top:12px}
+.a-tile .amt.neg{color:var(--ink-sub)}
+.a-tile .bar{height:5px;background:var(--line);border-radius:3px;margin-top:8px;overflow:hidden}
+.a-tile .bar i{display:block;height:100%;background:var(--brand);border-radius:3px}
+
+/* —— 编辑态（C 版）—— */
+.a-row.edit .a-ic{background:transparent}
+.a-swatch{width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:11px;flex:none;border:1.5px solid var(--brand)}
+.a-toggle{width:38px;height:22px;border-radius:999px;background:var(--line);position:relative;flex:none}
+.a-toggle.on{background:var(--brand)}
+.a-toggle::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:.2s}
+.a-toggle.on::after{left:19px}
+.a-drag{color:var(--ink-mute);font-size:15px;letter-spacing:-2px;flex:none}
+.a-del{color:var(--danger);font-size:12px;flex:none}
+.a-foot{font-size:11px;color:var(--ink-mute);text-align:center;margin-top:14px}
+
+.note{background:var(--brand-soft);color:var(--brand);border-radius:12px;padding:10px 12px;font-size:11px;margin-top:12px;display:flex;align-items:center;gap:8px}
+.note .ico{width:16px;height:16px;flex:none}

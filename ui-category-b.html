@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>分类管理 · B 分组平铺式</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-category.css">
+</head>
+<body>
+<div class="phone">
+  <div class="topbar">
+    <div class="acts" style="gap:6px"><span class="ico" style="color:var(--ink)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </span></div>
+    <h1 style="font-size:17px">分类管理</h1>
+    <div class="acts"><span style="font-size:13px;color:var(--brand);font-weight:600">编辑</span></div>
+  </div>
+
+  <div class="page">
+    <div class="seg"><span class="on">支出</span><span>收入</span></div>
+    <div class="cat-tip">拖动 <b>⠿</b> 调整排序 · 二级分类即点即改 · 无关联流水才可删除</div>
+
+    <!-- 分组：餐饮 -->
+    <div class="grp">
+      <div class="grp-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">餐</span>
+        <div class="cat-meta"><div class="cat-name">餐饮</div></div>
+        <span class="cat-switch on"></span>
+      </div>
+      <div class="chip-wrap">
+        <span class="chip">早餐 <span class="x">×</span></span>
+        <span class="chip">午餐 <span class="x">×</span></span>
+        <span class="chip">晚餐 <span class="x">×</span></span>
+        <span class="chip add">＋</span>
+      </div>
+    </div>
+
+    <!-- 分组：交通 -->
+    <div class="grp">
+      <div class="grp-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">交</span>
+        <div class="cat-meta"><div class="cat-name">交通</div></div>
+        <span class="cat-switch on"></span>
+      </div>
+      <div class="chip-wrap">
+        <span class="chip">公交地铁 <span class="x">×</span></span>
+        <span class="chip">打车 <span class="x">×</span></span>
+        <span class="chip">加油 <span class="x">×</span></span>
+        <span class="chip add">＋</span>
+      </div>
+    </div>
+
+    <!-- 分组：购物（含自定义二级） -->
+    <div class="grp">
+      <div class="grp-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">购</span>
+        <div class="cat-meta"><div class="cat-name">购物</div></div>
+        <span class="cat-switch on"></span>
+      </div>
+      <div class="chip-wrap">
+        <span class="chip">服饰 <span class="x">×</span></span>
+        <span class="chip">日用 <span class="x">×</span></span>
+        <span class="chip">数码 <span class="x">×</span></span>
+        <span class="chip">美妆 <span class="x">×</span></span>
+        <span class="chip add">＋</span>
+      </div>
+    </div>
+
+    <!-- 分组：居住（停用态） -->
+    <div class="grp">
+      <div class="grp-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">居</span>
+        <div class="cat-meta"><div class="cat-name muted">居住 · 已停用</div></div>
+        <span class="cat-switch"></span>
+      </div>
+      <div class="chip-wrap" style="opacity:.5">
+        <span class="chip">房租 <span class="x">×</span></span>
+        <span class="chip">水电 <span class="x">×</span></span>
+        <span class="chip">物业 <span class="x">×</span></span>
+      </div>
+    </div>
+
+    <div class="cat-more">— 共 15 个支出一级分类 —</div>
+    <div class="cat-fab capsule">＋ 新增分类</div>
+  </div>
+</div>
+</body>
+</html>

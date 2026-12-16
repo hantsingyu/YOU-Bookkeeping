@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>分类管理 · 定稿（A 折叠列表式）</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-category.css">
+</head>
+<body>
+<div class="phone">
+  <div class="topbar">
+    <div class="acts" style="gap:6px"><span class="ico" style="color:var(--ink)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </span></div>
+    <h1 style="font-size:17px">分类管理</h1>
+    <div class="acts"><span style="font-size:13px;color:var(--brand);font-weight:600">编辑</span></div>
+  </div>
+
+  <div class="page">
+    <div class="seg"><span class="on">支出</span><span>收入</span></div>
+    <div class="cat-tip">拖动 <b>⠿</b> 调整排序 · 点分类展开管理二级 · 删除无关联流水的分类可进回收站</div>
+
+    <!-- 餐饮：展开态 -->
+    <div class="cat-card open">
+      <div class="cat-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">餐</span>
+        <div class="cat-meta"><div class="cat-name">餐饮</div><div class="cat-sub">3 个二级分类</div></div>
+        <span class="cat-switch on"></span>
+        <span class="cat-fold">⌄</span>
+      </div>
+      <div class="cat-body">
+        <div class="chip-wrap">
+          <span class="chip">早餐 <span class="x">×</span></span>
+          <span class="chip">午餐 <span class="x">×</span></span>
+          <span class="chip">晚餐 <span class="x">×</span></span>
+          <span class="chip add">＋ 二级</span>
+        </div>
+        <div class="cat-ops"><span>编辑分类</span><span>停用</span><span class="del">删除分类</span></div>
+      </div>
+    </div>
+
+    <!-- 交通：折叠态 -->
+    <div class="cat-card">
+      <div class="cat-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">交</span>
+        <div class="cat-meta"><div class="cat-name">交通</div><div class="cat-sub">3 个二级分类</div></div>
+        <span class="cat-switch on"></span>
+        <span class="cat-fold">⌄</span>
+      </div>
+    </div>
+    <!-- 购物 -->
+    <div class="cat-card">
+      <div class="cat-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">购</span>
+        <div class="cat-meta"><div class="cat-name">购物</div><div class="cat-sub">3 个二级分类</div></div>
+        <span class="cat-switch on"></span>
+        <span class="cat-fold">⌄</span>
+      </div>
+    </div>
+    <!-- 居住：停用态 -->
+    <div class="cat-card">
+      <div class="cat-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">居</span>
+        <div class="cat-meta"><div class="cat-name">居住</div><div class="cat-sub muted">已停用 · 3 个二级</div></div>
+        <span class="cat-switch"></span>
+        <span class="cat-fold">⌄</span>
+      </div>
+    </div>
+    <!-- 娱乐 -->
+    <div class="cat-card">
+      <div class="cat-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">娱</span>
+        <div class="cat-meta"><div class="cat-name">娱乐</div><div class="cat-sub">3 个二级分类</div></div>
+        <span class="cat-switch on"></span>
+        <span class="cat-fold">⌄</span>
+      </div>
+    </div>
+    <!-- 自定义分类 -->
+    <div class="cat-card">
+      <div class="cat-head">
+        <span class="cat-drag">⠿</span>
+        <span class="cat-ic">宠</span>
+        <div class="cat-meta"><div class="cat-name">宠物 <span style="font-size:10px;color:var(--brand);background:var(--brand-soft);border-radius:6px;padding:1px 5px;font-weight:600">自定义</span></div><div class="cat-sub">2 个二级分类</div></div>
+        <span class="cat-switch on"></span>
+        <span class="cat-fold">⌄</span>
+      </div>
+    </div>
+
+    <div class="cat-more">— 共 15 个支出一级分类 —</div>
+
+    <div class="cat-fab capsule">＋ 新增分类</div>
+  </div>
+</div>
+</body>
+</html>

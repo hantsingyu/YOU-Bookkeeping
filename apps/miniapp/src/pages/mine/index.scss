@@ -1,0 +1,171 @@
+@import '../../styles/tokens.scss';
+
+.mine-page {
+  min-height: 100vh;
+  background: $bg;
+  padding-bottom: 220rpx;
+}
+
+// —— 自定义顶部栏 ——
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 40rpx;
+  padding-right: 40rpx;
+  padding-bottom: 24rpx;
+}
+.topbar-title {
+  font-size: 40rpx;
+  font-weight: 700;
+  letter-spacing: 1rpx;
+  color: $ink;
+}
+.topbar-acts {
+  display: flex;
+  align-items: center;
+  gap: 28rpx;
+}
+
+.mine-body {
+  padding: 0 32rpx;
+}
+
+// —— 账户卡：浅蓝底 + 白圆头像 ——
+.m-profile {
+  display: flex;
+  align-items: center;
+  gap: 28rpx;
+  background: $brand-soft;
+  border-radius: 36rpx;
+  padding: 36rpx;
+  box-shadow: $shadow-card;
+}
+.m-avatar {
+  width: 104rpx;
+  height: 104rpx;
+  border-radius: 50%;
+  background-color: $white;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 52rpx 52rpx;
+  flex: none;
+}
+.m-profile-main {
+  flex: 1;
+  min-width: 0;
+}
+.m-profile-name {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: $ink;
+  display: block;
+}
+.m-profile-sub {
+  font-size: 24rpx;
+  color: $ink-sub;
+  margin-top: 6rpx;
+  display: block;
+}
+.m-profile-arrow {
+  font-size: 40rpx;
+  color: $ink-mute;
+  line-height: 1;
+}
+
+// —— 三个并排管理盒 ——
+.m-boxes {
+  display: flex;
+  gap: 16rpx;
+  margin-top: 28rpx;
+}
+.m-box {
+  flex: 1;
+  min-width: 0;
+  @include card;
+  padding: 28rpx 16rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.m-box-ic {
+  width: 68rpx;
+  height: 68rpx;
+  border-radius: 20rpx;
+  background: $brand-soft;
+  color: $brand;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+.m-box-label {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: $ink;
+  margin-top: 16rpx;
+}
+
+// —— 通用清单 ——
+.m-list {
+  @include card;
+  padding: 8rpx 32rpx;
+  margin-top: 16rpx;
+}
+.m-tools {
+  margin-top: 36rpx;
+}
+.m-row {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  padding: 22rpx 0;
+  border-bottom: 1rpx solid $line;
+}
+.m-row:last-child {
+  border-bottom: none;
+}
+.m-row-ic {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 18rpx;
+  background: $brand-soft;
+  color: $brand;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+  font-weight: 600;
+  flex: none;
+}
+.m-row-tx {
+  flex: 1;
+  min-width: 0;
+}
+.m-row-title {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: $ink;
+  display: block;
+}
+.m-row-sub {
+  font-size: 20rpx;
+  color: $ink-mute;
+  margin-top: 4rpx;
+  display: block;
+}
+.m-row-arrow {
+  font-size: 32rpx;
+  color: $ink-mute;
+  line-height: 1;
+}
+
+// —— 分组栏名 ——
+.m-sec {
+  margin: 32rpx 4rpx 4rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+  color: $ink-sub;
+  letter-spacing: 1rpx;
+}

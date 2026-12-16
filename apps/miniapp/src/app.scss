@@ -1,5 +1,16 @@
+@import './styles/tokens.scss';
+
 page {
-  background: #f5f6f8;
+  background: $bg;
   font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
-  color: #1a1a1a;
+  color: $ink;
+}
+
+// 全局金额语义：收入红、支出深色
+.income {
+  color: $income;
+}
+
+.expense {
+  color: $expense;
 }

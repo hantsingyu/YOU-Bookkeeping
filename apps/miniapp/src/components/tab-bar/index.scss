@@ -1,0 +1,83 @@
+@import '../../styles/tokens.scss';
+
+// 白底悬浮胶囊条
+.tabbar {
+  position: fixed;
+  left: 28rpx;
+  right: 28rpx;
+  bottom: 24rpx;
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  min-height: 128rpx;
+  padding: 18rpx 6rpx 20rpx;
+  background: $white;
+  border-radius: 52rpx;
+  box-shadow: 0 20rpx 60rpx rgba(26, 34, 51, 0.14), 0 4rpx 12rpx rgba(26, 34, 51, 0.05);
+}
+
+.tb-slot {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+}
+
+.tb {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.tb-ico {
+  width: 46rpx;
+  height: 46rpx;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.tb-txt {
+  font-size: 20rpx;
+  color: $ink-mute;
+  margin-top: 6rpx;
+  white-space: nowrap;
+}
+
+.tb.on .tb-txt {
+  color: $brand;
+  font-weight: 600;
+}
+
+.tb-underline {
+  position: absolute;
+  bottom: -10rpx;
+  width: 30rpx;
+  height: 6rpx;
+  border-radius: 6rpx;
+  background: $brand;
+}
+
+// 中间纯 + 凸起圆钮（无文字）
+.tb-add {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 50%;
+  background: $brand;
+  box-shadow: 0 0 0 12rpx rgba(30, 111, 255, 0.12), 0 12rpx 30rpx rgba(30, 111, 255, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -48rpx;
+}
+
+.tb-add-plus {
+  color: $white;
+  font-size: 60rpx;
+  font-weight: 300;
+  line-height: 1;
+  margin-top: -6rpx;
+}

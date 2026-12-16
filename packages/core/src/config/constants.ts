@@ -6,6 +6,8 @@ export const ERROR_CODE = {
   UNAUTHORIZED: 401,
   NOT_FOUND: 404,
   CONFLICT: 409,
+  /** 数据校验失败（余额不平、校验和不一致等） */
+  VALIDATION_FAILED: 422,
   INTERNAL: 500
 } as const
 
@@ -14,3 +16,29 @@ export const RETAIN_DAYS = 30
 export const MONEY_DIGITS = 2
 
 export const DEFAULT_CURRENCY = 'CNY'
+
+/** 云数据库集合名，端云统一引用，避免各处硬编码 */
+export const COLLECTIONS = {
+  USERS: 'users',
+  ACCOUNTS: 'accounts',
+  CATEGORIES: 'categories',
+  BILLS: 'bills',
+  RECYCLE_BIN: 'recycle_bin',
+  BACKUPS: 'backups',
+  REPORTS: 'reports'
+} as const
+
+/** 业务模块标识，回收站按此分组 */
+export const MODULES = {
+  ACCOUNT: 'account',
+  CATEGORY: 'category',
+  BILL: 'bill',
+  BUDGET: 'budget',
+  PROJECT: 'project',
+  RECEIPT: 'receipt'
+} as const
+
+export type ModuleKey = (typeof MODULES)[keyof typeof MODULES]
+
+/** 一天的毫秒数，回收站过期时间计算用 */
+export const DAY_MS = 24 * 60 * 60 * 1000

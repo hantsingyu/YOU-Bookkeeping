@@ -6,6 +6,7 @@
   "description": "YOU账 — 记账小程序与鸿蒙 App 的共享内核工程",
   "scripts": {
     "build": "turbo run build",
+    "build:cloud": "pnpm --filter @youzhang/core build && node scripts/sync-core.js && node scripts/pack-cloudfunctions.js",
     "typecheck": "turbo run typecheck",
     "dev": "turbo run dev --parallel",
     "clean": "turbo run clean",

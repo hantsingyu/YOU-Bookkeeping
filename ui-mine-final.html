@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>我的 · E C版调整稿</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-mine.css">
+<style>
+  .m-top-boxes{display:flex;gap:8px;margin-top:14px}
+  .m-box{flex:1;background:#fff;border-radius:16px;box-shadow:var(--sd);padding:14px 8px;text-align:center}
+  .m-box .ic{width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;margin:0 auto 8px;font-size:14px;font-weight:600}
+  .m-box b{font-size:12px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1100px">
+  <div class="topbar">
+    <h1>我的</h1>
+    <div class="acts"></div>
+  </div>
+
+  <div class="page">
+    <div class="soft-card" style="display:flex;align-items:center;gap:14px">
+      <div style="width:52px;height:52px;border-radius:50%;background:#fff;color:var(--brand);display:flex;align-items:center;justify-content:center;flex:none"><span class="ico" style="width:26px;height:26px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6"/></svg></span></div>
+      <div style="flex:1"><div style="font-size:16px;font-weight:600">我的账户</div><div style="font-size:12px;color:var(--ink-sub);margin-top:3px">点击登录 / 设置</div></div>
+    </div>
+
+    <!-- 原会员中心位置：三个并排盒子 -->
+    <div class="m-top-boxes">
+      <div class="m-box"><span class="ic">账</span><b>账户管理</b></div>
+      <div class="m-box"><span class="ic">分</span><b>分类管理</b></div>
+      <div class="m-box"><span class="ic">流</span><b>流水管理</b></div>
+    </div>
+
+    <!-- 原记账工具分类：去掉栏名，并入理财保险 -->
+    <div class="m-list" style="margin-top:18px">
+      <div class="m-row"><span class="ic">理</span><span class="tx"><b>理财保险</b><small>理财产品 · 保单</small></span><span class="arrow">›</span></div>
+      <div class="m-row"><span class="ic">预</span><span class="tx"><b>预算管理</b><small>预算续期 · 执行提醒</small></span><span class="arrow">›</span></div>
+      <div class="m-row"><span class="ic">项</span><span class="tx"><b>项目管理</b><small>项目收支独立核算</small></span><span class="arrow">›</span></div>
+      <div class="m-row"><span class="ic">票</span><span class="tx"><b>票夹管理</b><small>OCR识别 · 票据归档</small></span><span class="arrow">›</span></div>
+      <div class="m-row"><span class="ic">倒</span><span class="tx"><b>倒数日</b><small>农历 · 多级提醒 · 心意筹备</small></span><span class="arrow">›</span></div>
+    </div>
+
+    <div class="m-sec">数据安全</div>
+    <div class="m-list">
+      <div class="m-row"><span class="ic">数</span><span class="tx"><b>数据管理</b><small>备份 · 恢复 · 导入 · 导出 · 体检</small></span><span class="arrow">›</span></div>
+      <div class="m-row"><span class="ic">回</span><span class="tx"><b>回收站</b><small>30 天内软删除恢复</small></span><span class="arrow">›</span></div>
+    </div>
+
+    <div class="m-sec">系统</div>
+    <div class="m-list">
+      <div class="m-row"><span class="ic">设</span><span class="tx"><b>设置</b><small>通知 · 隐私 · 账号</small></span><span class="arrow">›</span></div>
+      <div class="m-row"><span class="ic">帮</span><span class="tx"><b>帮助与反馈</b><small>使用指引 · 问题反馈</small></span><span class="arrow">›</span></div>
+      <div class="m-row"><span class="ic">关</span><span class="tx"><b>关于 YOU账</b><small>版本 · 开源声明</small></span><span class="arrow">›</span></div>
+    </div>
+  </div>
+
+  <div class="tabbar" id="tabbar" data-active="mine"></div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

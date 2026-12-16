@@ -1,0 +1,9 @@
+{
+  "name": "account",
+  "version": "0.1.0",
+  "description": "账户管理云函数（CRUD / 余额调整 / 软删除）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

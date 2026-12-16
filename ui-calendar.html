@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>日历</title>
+<link rel="stylesheet" href="ui-style.css">
+</head>
+<body>
+<div class="phone">
+  <div class="topbar">
+    <h1>日历</h1>
+    <div class="acts"><span class="tag-pill">全部账本 ▾</span></div>
+  </div>
+
+  <div class="page">
+    <div class="card" style="padding:20px 16px">
+      <div class="row between" style="margin-bottom:18px">
+        <div style="display:flex;align-items:center;gap:6px"><span style="font-size:26px;font-weight:700">12</span><span style="font-size:15px;font-weight:600">月</span><span style="color:var(--brand);font-size:14px">▾</span></div>
+        <span class="muted" style="font-size:13px">2026年</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center">
+        <span class="muted" style="font-size:12px;padding:6px 0">日</span><span class="muted" style="font-size:12px;padding:6px 0">一</span><span class="muted" style="font-size:12px;padding:6px 0">二</span><span class="muted" style="font-size:12px;padding:6px 0">三</span><span class="muted" style="font-size:12px;padding:6px 0">四</span><span class="muted" style="font-size:12px;padding:6px 0">五</span><span class="muted" style="font-size:12px;padding:6px 0">六</span>
+        <span class="muted" style="font-size:13px;padding:10px 0">29</span><span class="muted" style="font-size:13px;padding:10px 0">30</span>
+        <span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0;color:var(--brand);font-weight:600">1</span>
+        <span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">2</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">3</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">4</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">5</span>
+        <span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">6</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">7</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">8</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">9</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">10</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">11</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">12</span>
+        <span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">13</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">14</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">15</span>
+        <span style="font-size:14px;background:var(--brand);border-radius:10px;padding:10px 0;color:#fff;font-weight:700;box-shadow:0 6px 14px rgba(30,111,255,.35)">16</span>
+        <span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">17</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">18</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">19</span>
+        <span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">20</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">21</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">22</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">23</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">24</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">25</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">26</span>
+        <span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">27</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">28</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">29</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">30</span><span style="font-size:13px;background:var(--brand-soft);border-radius:10px;padding:10px 0">31</span>
+        <span class="muted" style="font-size:13px;padding:10px 0">1月</span><span class="muted" style="font-size:13px;padding:10px 0">2</span>
+      </div>
+
+      <div class="row" style="margin-top:22px;padding-top:16px;border-top:1px solid var(--line);text-align:center">
+        <div style="flex:1"><div class="muted" style="font-size:11px">月支出</div><div style="font-size:15px;font-weight:700;margin-top:4px">¥0.00</div></div>
+        <div style="flex:1;border-left:1px solid var(--line);border-right:1px solid var(--line)"><div class="muted" style="font-size:11px">月收入</div><div style="font-size:15px;font-weight:700;margin-top:4px" class="red">¥0.00</div></div>
+        <div style="flex:1"><div class="muted" style="font-size:11px">月结余</div><div style="font-size:15px;font-weight:700;margin-top:4px">-¥0.00</div></div>
+      </div>
+    </div>
+
+    <div class="row between" style="margin:18px 2px 12px">
+      <span style="font-size:15px;font-weight:600">收支记录</span>
+      <div class="capsule" style="padding:8px 14px;font-size:12px;display:flex;align-items:center;gap:5px">
+        <span class="ico" style="width:14px;height:14px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>记一笔
+      </div>
+    </div>
+    <div style="text-align:center;color:var(--ink-mute);font-size:13px;padding:30px 0">暂无收支记录</div>
+  </div>
+
+  <div class="tabbar" id="tabbar" data-active="calendar"></div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

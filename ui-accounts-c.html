@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>账户管理 · C 编辑管理态</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-accounts.css">
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1080px">
+  <div class="topbar">
+    <div class="a-top">
+      <span class="back">‹</span>
+      <span class="ttl">管理账户</span>
+      <span class="op" style="background:var(--brand);color:#fff">完成</span>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="a-hero" style="padding:16px 20px">
+      <div class="row between" style="align-items:center">
+        <div><div class="lbl">净资产合计</div><div style="font-size:24px;font-weight:700;margin-top:6px">¥ 23,956.70</div></div>
+        <div style="text-align:right"><div class="lbl">共 6 个账户</div><div style="font-size:12px;opacity:.85;margin-top:6px">拖动 = 调整顺序</div></div>
+      </div>
+    </div>
+
+    <div class="a-sec"><span>账户顺序与显示</span><em>长按需拖动</em></div>
+    <div class="a-list">
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">招</div>
+        <div class="a-info"><b>招商银行</b><small>储蓄卡 · ¥12,450.00</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">投</div>
+        <div class="a-info"><b>投资账户</b><small>投资 · ¥8,642.50</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">支</div>
+        <div class="a-info"><b>支付宝</b><small>现金 · ¥2,116.00</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">微</div>
+        <div class="a-info"><b>微信零钱</b><small>现金 · ¥1,280.00</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">信</div>
+        <div class="a-info"><b>信用卡</b><small>信用卡 · -¥860.30</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic" style="opacity:.5">现</div>
+        <div class="a-info" style="opacity:.55"><b>现金</b><small>现金 · ¥328.50 · 已隐藏</small></div>
+        <div class="a-toggle"></div>
+      </div>
+    </div>
+
+    <div class="a-sec"><span>快捷操作</span></div>
+    <div class="a-list" style="padding:4px 16px">
+      <div class="a-row"><span class="a-ic">隐</span><div class="a-info"><b>隐藏账户</b><small>已隐藏 1 个账户</small></div><span class="arrow" style="color:var(--ink-mute);font-size:14px">›</span></div>
+      <div class="a-row"><span class="a-ic">回</span><div class="a-info"><b>回收站</b><small>30 天内软删除可还原</small></div><span class="arrow" style="color:var(--ink-mute);font-size:14px">›</span></div>
+    </div>
+
+    <div class="a-foot">关闭开关即隐藏账户，隐藏后余额不计入净资产合计</div>
+  </div>
+
+  <div class="a-fab"><span class="plus">+</span>新增账户</div>
+</div>
+</body>
+</html>

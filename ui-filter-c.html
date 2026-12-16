@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>日历 · 筛选方案C</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-filter.css">
+</head>
+<body>
+<div class="phone">
+  <div class="topbar">
+    <h1>日历</h1>
+    <div class="acts"><span class="tag-pill">全部账本 ▾</span></div>
+  </div>
+
+  <div class="page">
+    <div class="card" style="padding:20px 16px">
+      <div class="row between" style="margin-bottom:18px">
+        <div style="display:flex;align-items:center;gap:6px"><span style="font-size:26px;font-weight:700">12</span><span style="font-size:15px;font-weight:600">月</span><span style="color:var(--brand);font-size:14px">▾</span></div>
+        <span class="muted" style="font-size:13px">2026年</span>
+      </div>
+      <div class="cal-grid" id="calgrid" data-start="10" data-end="16" data-sel="16" data-dots="3,9,16,20"></div>
+      <div class="row" style="margin-top:22px;padding-top:16px;border-top:1px solid var(--line);text-align:center">
+        <div style="flex:1"><div class="muted" style="font-size:11px">近七天支出</div><div style="font-size:15px;font-weight:700;margin-top:4px">¥412.00</div></div>
+        <div style="flex:1;border-left:1px solid var(--line);border-right:1px solid var(--line)"><div class="muted" style="font-size:11px">近七天收入</div><div style="font-size:15px;font-weight:700;margin-top:4px" class="red">¥5,000.00</div></div>
+        <div style="flex:1"><div class="muted" style="font-size:11px">近七天结余</div><div style="font-size:15px;font-weight:700;margin-top:4px" class="blue">+¥4,588.00</div></div>
+      </div>
+    </div>
+
+    <div class="row between" style="margin:18px 2px 12px">
+      <span style="font-size:15px;font-weight:600">近七天收支记录</span>
+      <span class="capsule" style="padding:8px 14px;font-size:12px;display:flex;align-items:center;gap:5px">
+        <span class="ico" style="width:14px;height:14px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>记一笔
+      </span>
+    </div>
+    <div style="text-align:center;color:var(--ink-mute);font-size:13px;padding:26px 0">暂无收支记录</div>
+
+    <!-- 方案C：悬浮漏斗按钮（右下角，图中展示点击后的底部弹层） -->
+    <div class="fab-filter"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5z"/></svg></span></div>
+    <div class="mask"></div>
+    <div class="sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-t">筛选</div>
+      <div class="sheet-sub">选择时间范围与账本</div>
+      <div class="sh-grid">
+        <span class="sh-pill">全部</span>
+        <span class="sh-pill">本周</span>
+        <span class="sh-pill on">近七天</span>
+        <span class="sh-pill">近30天</span>
+        <span class="sh-pill">本月</span>
+        <span class="sh-pill">本年</span>
+        <span class="sh-pill" style="background:var(--brand-soft);color:var(--brand)">自定义</span>
+      </div>
+      <div class="dd-group">账本</div>
+      <div class="sh-row"><span>全部账本</span><span class="sh-radio on"></span></div>
+      <div class="sh-row"><span>日常账本</span><span class="sh-radio"></span></div>
+      <div class="sh-foot">
+        <span class="sh-btn reset">重置</span>
+        <span class="sh-btn apply">查看结果</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabbar" id="tabbar" data-active="calendar"></div>
+</div>
+<script src="ui-tabbar.js"></script>
+<script src="ui-cal-grid.js"></script>
+</body>
+</html>

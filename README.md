@@ -8,8 +8,13 @@ Taro 4 (React 18 + TypeScript) · pnpm Monorepo · Turborepo · 腾讯云开发 
 ## 目录结构
 ```
 packages/
-  core/               @youzhang/core —— 纯 TS 共享内核（金额/日期/农历/类型/API 抽象/领域逻辑）
-  cloud-functions/    云函数集合（auth 登录票据、bill 流水骨架）
+  core/               @youzhang/core —— 纯 TS 共享内核（金额/日期/农历/类型/API 抽象/领域逻辑：余额重算/软删除/报表聚合）
+  cloud-functions/
+    shared/           云函数公共库（response/context/guard/db/constants/money/ledger）
+    auth/             登录票据
+    bill/             流水 CRUD（T1 样板，已接公共库）
+scripts/
+  sync-core.js        构建后把 core/dist 实体复制进各云函数 node_modules
 apps/
   miniapp/            微信小程序（Taro）
 docs/                 规划文档
@@ -20,6 +25,7 @@ docs/                 规划文档
 corepack enable
 pnpm install
 pnpm build                       # 构建全部（先 core，再 miniapp）
+pnpm build:cloud                 # 构建 core 并同步到各云函数（部署云函数前执行）
 pnpm --filter @youzhang/miniapp dev:weapp   # 小程序开发模式监听
 ```
 
@@ -33,9 +39,13 @@ pnpm --filter @youzhang/miniapp dev:weapp   # 小程序开发模式监听
 
 ## 验证状态（2026-12-16）
 - `pnpm build`：通过（2/2 任务，core → miniapp 编排正确）
-- `pnpm typecheck`：通过
+- `pnpm typecheck`：通过（3/3 任务）
+- `pnpm build:cloud`：通过，core/dist 递归同步到 auth/bill/shared 共 3 处
+- 运行时冒烟：余额重算、30 天回收站快照、decimal 占比、bill.list(code=0) 均正确
 - 小程序产物：`apps/miniapp/dist/`（app.js / app.json / app.wxss / pages/index/* 齐全）
 - 仅剩 vendors.js 体积警告（383 KiB，含 decimal/dayjs/lunar），非错误
+
+> 云函数本地 `require('wx-server-sdk')` 会报 MODULE_NOT_FOUND 属正常——该 SDK 由微信云函数运行时提供，本地未安装。`node --check` 语法检查全部通过。
 
 ## 在微信开发者工具中预览
 1. 用开发者工具「导入项目」，目录选择 `apps/miniapp/dist`。
@@ -44,7 +54,9 @@ pnpm --filter @youzhang/miniapp dev:weapp   # 小程序开发模式监听
 
 ## 阶段进度
 - [x] P0 基础工程（已完成并验证通过）
-- [ ] P1 MVP 闭环：账户/分类/流水/报表/备份/回收站
+- [x] P1-T1 内核底座与云函数公共库（已完成并验证通过）
+- [x] P1-T2 账户管理（已完成并验证通过）
+- [ ] P1 MVP 闭环：账户/分类/流水/报表/备份/回收站（进行中：账户✓）
 - [ ] P2 进阶：预算/项目/票夹
 - [ ] P3 完整：倒数日/信用/社保/理财/会员/导入导出
 - [ ] P4 鸿蒙适配

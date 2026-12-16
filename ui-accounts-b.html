@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>账户管理 · B 卡片网格</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-accounts.css">
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1080px">
+  <div class="topbar">
+    <div class="a-top">
+      <span class="back">‹</span>
+      <span class="ttl">账户管理</span>
+      <span class="op">排序</span>
+    </div>
+  </div>
+
+  <div class="page">
+    <!-- 净资产汇总 -->
+    <div class="a-hero">
+      <div class="row between" style="align-items:flex-start">
+        <div>
+          <div class="lbl">净资产合计</div>
+          <div class="big">¥ 23,956.70</div>
+        </div>
+        <span style="font-size:11px;opacity:.85;background:rgba(255,255,255,.18);border-radius:999px;padding:5px 10px">较上月 +4.2%</span>
+      </div>
+      <div class="a-ratio" style="background:rgba(255,255,255,.28)"><i style="width:82%;background:#fff"></i></div>
+      <div class="split">
+        <div><div class="k">总资产</div><div class="v">¥24,817</div></div>
+        <div><div class="k">总负债</div><div class="v">¥860<small>.30</small></div></div>
+        <div><div class="k">账户数</div><div class="v">6<small> 个</small></div></div>
+      </div>
+    </div>
+
+    <div class="a-seg" style="margin-top:14px">
+      <span class="on">全部</span><span>资产</span><span>负债</span><span>隐藏</span>
+    </div>
+
+    <!-- 卡片网格 -->
+    <div class="a-grid">
+      <div class="a-tile">
+        <div class="hd"><div class="a-ic">招</div><div><b>招商银行</b><small>储蓄卡</small></div></div>
+        <div class="amt">¥12,450.00</div>
+        <div class="bar"><i style="width:50%"></i></div>
+      </div>
+      <div class="a-tile">
+        <div class="hd"><div class="a-ic">投</div><div><b>投资账户</b><small>投资 · 基金</small></div></div>
+        <div class="amt">¥8,642.50</div>
+        <div class="bar"><i style="width:35%"></i></div>
+      </div>
+      <div class="a-tile">
+        <div class="hd"><div class="a-ic">支</div><div><b>支付宝</b><small>现金</small></div></div>
+        <div class="amt">¥2,116.00</div>
+        <div class="bar"><i style="width:9%"></i></div>
+      </div>
+      <div class="a-tile">
+        <div class="hd"><div class="a-ic">微</div><div><b>微信零钱</b><small>现金</small></div></div>
+        <div class="amt">¥1,280.00</div>
+        <div class="bar"><i style="width:5%"></i></div>
+      </div>
+      <div class="a-tile">
+        <div class="hd"><div class="a-ic">现</div><div><b>现金</b><small>现金 · 钱包</small></div></div>
+        <div class="amt">¥328.50</div>
+        <div class="bar"><i style="width:2%"></i></div>
+      </div>
+      <div class="a-tile">
+        <div class="hd"><div class="a-ic">信</div><div><b>信用卡</b><small>信用卡</small></div></div>
+        <div class="amt neg">-¥860.30</div>
+        <div class="bar"><i style="width:0%"></i></div>
+      </div>
+    </div>
+
+    <div class="note">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span>
+      卡片高度按当前余额占资产比例示意，仅用于统计展示
+    </div>
+  </div>
+
+  <div class="a-fab"><span class="plus">+</span>新增账户</div>
+</div>
+</body>
+</html>

@@ -4,6 +4,7 @@
   "description": "自定义登录 Ticket 签发",
   "main": "index.js",
   "dependencies": {
-    "wx-server-sdk": "~2.6.3"
+    "wx-server-sdk": "~2.6.3",
+    "youzhang": "file:../../.."
   }
 }

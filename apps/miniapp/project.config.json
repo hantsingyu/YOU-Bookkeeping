@@ -1,6 +1,7 @@
 {
   "description": "YOU账微信小程序。微信开发者工具导入 apps/miniapp 目录（miniprogramRoot 指向 dist）",
   "miniprogramRoot": "dist/",
+  "cloudfunctionRoot": "cloudfunctions/",
   "compileType": "miniprogram",
   "setting": {
     "es6": false,

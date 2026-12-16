@@ -1,0 +1,311 @@
+@import '../../styles/tokens.scss';
+
+.report-page {
+  min-height: 100vh;
+  background: $bg;
+  padding-bottom: 200rpx;
+}
+
+// —— 顶部栏 ——
+.rp-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 40rpx;
+  padding-right: 40rpx;
+  padding-bottom: 18rpx;
+}
+.topbar-title {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: $ink;
+}
+.topbar-acts {
+  display: flex;
+  align-items: center;
+}
+.date-pill {
+  background: $brand-soft;
+  color: $brand;
+  border-radius: $radius-capsule;
+  padding: 12rpx 26rpx;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+.date-caret {
+  font-size: 22rpx;
+}
+
+// —— 时间筛选：胶囊容器 + 漏斗 ——
+.rp-filters {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  padding: 0 32rpx 24rpx;
+}
+.segwrap {
+  flex: 1;
+  display: flex;
+  padding: 6rpx;
+  background: $white;
+  border-radius: $radius-capsule;
+  box-shadow: $shadow-card;
+  gap: 4rpx;
+}
+.seg-item {
+  flex: 1;
+  text-align: center;
+  padding: 14rpx 0;
+  border-radius: $radius-capsule;
+  font-size: 24rpx;
+  color: $ink-sub;
+}
+.seg-item.on {
+  background: $brand;
+  color: $white;
+  font-weight: 600;
+  box-shadow: $shadow-float;
+}
+.funnel-btn {
+  flex: none;
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  background: $brand-soft;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.funnel-ico {
+  width: 36rpx;
+  height: 36rpx;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.rp-body {
+  padding: 0 32rpx;
+}
+
+// —— 通用卡片/卡头 ——
+.card {
+  @include card;
+  padding: 32rpx;
+  margin-bottom: 28rpx;
+}
+.card-hd {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+.hd-title {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: $ink;
+}
+.hd-sub {
+  font-size: 22rpx;
+  color: $ink-mute;
+}
+
+// —— 支出结构 ——
+.struct-amount {
+  display: block;
+  font-size: 52rpx;
+  font-weight: 700;
+  color: $ink;
+  margin: 8rpx 0 4rpx;
+}
+.donut-stage {
+  position: relative;
+  width: 100%;
+  height: 420rpx;
+  margin: 10rpx 0;
+}
+.donut {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 340rpx;
+  height: 340rpx;
+  transform: translate(-50%, -50%);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+.donut-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+}
+.dc-top {
+  font-size: 22rpx;
+  color: $ink-mute;
+}
+.dc-mid {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: $ink;
+  margin-top: 4rpx;
+}
+.donut-label {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 6rpx;
+  font-size: 20rpx;
+  color: $ink-sub;
+  white-space: nowrap;
+}
+.dl-dot {
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: 50%;
+  flex: none;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12rpx 24rpx;
+  margin-top: 4rpx;
+}
+.lg-item {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  font-size: 20rpx;
+  color: $ink-sub;
+}
+.lg-dot {
+  width: 14rpx;
+  height: 14rpx;
+  border-radius: 50%;
+  flex: none;
+}
+
+// —— 收支趋势 ——
+.trend-chart {
+  width: 100%;
+  height: 300rpx;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  margin-top: 8rpx;
+}
+.trend-x {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 12rpx;
+  margin-top: -6rpx;
+}
+.trend-x-l {
+  font-size: 20rpx;
+  color: $ink-mute;
+}
+.trend-legend {
+  display: flex;
+  justify-content: center;
+  gap: 40rpx;
+  margin-top: 20rpx;
+}
+.tl-item {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+  font-size: 22rpx;
+  color: $ink-sub;
+}
+.tl-dot {
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+}
+.tl-dot.red {
+  background: $income;
+}
+.tl-dot.blue {
+  background: $brand;
+}
+
+// —— 分类支出 ——
+.cat-row {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid $line;
+}
+.cat-row:last-child {
+  border-bottom: none;
+}
+.cat-ic {
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: 16rpx;
+  background: $brand-soft;
+  color: $brand;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+  font-weight: 600;
+  flex: none;
+}
+.cat-name {
+  flex: 1;
+  font-size: 26rpx;
+  font-weight: 600;
+  color: $ink;
+}
+.cat-amt {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: $expense;
+}
+
+// —— 预算执行 ——
+.budget-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 8rpx 0 18rpx;
+}
+.budget-desc {
+  font-size: 24rpx;
+  color: $ink-sub;
+}
+.budget-pct {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: $brand;
+}
+.budget-bar {
+  height: 16rpx;
+  background: $brand-soft;
+  border-radius: $radius-capsule;
+  overflow: hidden;
+}
+.budget-fill {
+  height: 100%;
+  background: $brand;
+  border-radius: $radius-capsule;
+  box-shadow: $shadow-float;
+}
+.budget-tip {
+  margin-top: 22rpx;
+  background: $brand-soft;
+  color: $brand;
+  border-radius: $radius-capsule;
+  padding: 20rpx;
+  text-align: center;
+  font-size: 24rpx;
+  font-weight: 600;
+}

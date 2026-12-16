@@ -1,0 +1,278 @@
+@import '../../styles/tokens.scss';
+
+.cal-page {
+  min-height: 100vh;
+  background: $bg;
+  padding-bottom: 200rpx;
+}
+
+// —— 顶部栏 ——
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 40rpx;
+  padding-right: 40rpx;
+  padding-bottom: 16rpx;
+}
+.topbar-title {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: $ink;
+}
+.tag-pill {
+  background: $brand-soft;
+  color: $brand;
+  border-radius: $radius-capsule;
+  padding: 12rpx 28rpx;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+// —— D 分段 + 漏斗 ——
+.filterbar.segbar {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  padding: 0 32rpx 20rpx;
+}
+.segwrap {
+  flex: 1;
+  display: flex;
+  padding: 6rpx;
+  background: $white;
+  border: 3rpx solid $brand;
+  border-radius: $radius-capsule;
+  gap: 4rpx;
+}
+.seg-item {
+  flex: 1;
+  text-align: center;
+  padding: 14rpx 0;
+  border-radius: $radius-capsule;
+  font-size: 24rpx;
+  color: $ink-sub;
+}
+.seg-item.on {
+  background: $brand;
+  color: $white;
+  font-weight: 600;
+  box-shadow: $shadow-float;
+}
+.more-btn {
+  flex: none;
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  background: $brand-soft;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.more-ico {
+  width: 36rpx;
+  height: 36rpx;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.cal-body {
+  padding: 0 32rpx;
+}
+
+// —— 月历卡 ——
+.card {
+  @include card;
+  padding: 32rpx;
+  margin-bottom: 28rpx;
+}
+.cal-card {
+  padding: 36rpx 32rpx;
+}
+.cal-month-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 32rpx;
+}
+.cal-month {
+  display: flex;
+  align-items: baseline;
+  gap: 8rpx;
+}
+.cal-month-num {
+  font-size: 52rpx;
+  font-weight: 700;
+  color: $ink;
+}
+.cal-month-unit {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+.cal-month-arrow {
+  color: $brand;
+  font-size: 28rpx;
+}
+.cal-year {
+  font-size: 26rpx;
+  color: $ink-mute;
+}
+
+.cal-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+.c-head,
+.c-mute,
+.c-day {
+  width: 14.285%;
+  text-align: center;
+}
+.c-head {
+  font-size: 24rpx;
+  color: $ink-mute;
+  padding: 12rpx 0;
+}
+.c-mute {
+  font-size: 24rpx;
+  color: $ink-mute;
+  padding: 20rpx 0;
+}
+.c-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rpx;
+  padding: 12rpx 0 10rpx;
+  border-radius: 20rpx;
+  line-height: 1.15;
+}
+.c-day-num {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: $ink;
+}
+// 每日净额：正红 / 负绿 / 零灰
+.c-val {
+  font-size: 18rpx;
+  font-weight: 600;
+  letter-spacing: -0.3rpx;
+}
+.c-val.pos { color: $income; }
+.c-val.neg { color: #12a150; }
+.c-val.zero { color: #c6cdd8; font-weight: 400; }
+
+// 范围内浅蓝底、选中蓝底白字（净值也转白）
+.c-inrange {
+  background: $brand-soft;
+}
+.c-inrange .c-day-num { color: $brand; }
+.c-sel {
+  background: $brand !important;
+  box-shadow: 0 10rpx 24rpx rgba(30, 111, 255, 0.35);
+}
+.c-sel .c-day-num,
+.c-sel .c-val {
+  color: $white;
+  opacity: 0.95;
+}
+
+// —— 统计三栏 ——
+.cal-stats {
+  display: flex;
+  margin-top: 32rpx;
+  padding-top: 26rpx;
+  border-top: 1rpx solid $line;
+  text-align: center;
+}
+.cal-stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.cal-stat.mid {
+  border-left: 1rpx solid $line;
+  border-right: 1rpx solid $line;
+}
+.cal-stat-k {
+  font-size: 22rpx;
+  color: $ink-mute;
+}
+.cal-stat-v {
+  font-size: 30rpx;
+  font-weight: 700;
+  margin-top: 8rpx;
+}
+.blue { color: $brand; }
+
+// —— 收支记录 ——
+.rec-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 36rpx 4rpx 20rpx;
+}
+.rec-head-t {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+.rec-head-n {
+  font-size: 24rpx;
+  color: $ink-mute;
+}
+.rec-card {
+  padding: 4rpx 32rpx;
+  margin-bottom: 0;
+}
+.rec {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  padding: 22rpx 0;
+  border-bottom: 1rpx solid $line;
+}
+.rec-ico {
+  width: 68rpx;
+  height: 68rpx;
+  border-radius: 20rpx;
+  background: $brand-soft;
+  color: $brand;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26rpx;
+  font-weight: 600;
+  flex: none;
+}
+.rec-main {
+  flex: 1;
+  min-width: 0;
+}
+.rec-title {
+  font-size: 26rpx;
+  font-weight: 600;
+  display: block;
+}
+.rec-meta {
+  font-size: 20rpx;
+  color: $ink-mute;
+  display: block;
+  margin-top: 6rpx;
+}
+.rec-amt {
+  font-size: 28rpx;
+  font-weight: 600;
+  flex: none;
+}
+.showall {
+  text-align: center;
+  font-size: 24rpx;
+  color: $brand;
+  background: $brand-soft;
+  border-radius: $radius-capsule;
+  padding: 20rpx;
+  margin-top: 20rpx;
+  font-weight: 600;
+}

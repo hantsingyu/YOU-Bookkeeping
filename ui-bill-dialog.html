@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><title>记一笔·二级分类</title>
+<link rel="stylesheet" href="ui-style.css"><link rel="stylesheet" href="ui-bill4.css"><link rel="stylesheet" href="ui-bill-plan.css"><link rel="stylesheet" href="ui-bill-plan2.css">
+</head>
+<body>
+<div class="phone">
+  <div class="bill-top">
+    <div class="round"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span></div>
+    <div class="ttl">记一笔</div>
+    <div class="round"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></span></div>
+  </div>
+  <div class="page">
+    <div class="seg5" style="margin-bottom:14px"><span class="on">支出</span><span>收入</span><span>转账</span><span>借贷</span><span>模板</span></div>
+    <div class="card" style="text-align:center;padding:20px 16px 18px">
+      <div class="amt amt-exp" style="font-size:38px">¥ <span>0.00</span></div>
+      <div class="muted" style="font-size:12px;margin-top:6px">点击输入金额</div>
+      <div class="quick" style="margin-top:14px"><span>¥10</span><span>¥20</span><span>¥50</span><span>¥100</span></div>
+    </div>
+    <div class="card-t" style="margin:4px 2px 10px"><span>选择分类</span><span class="more blue">餐饮 ›</span></div>
+    <div class="card" style="padding:16px 12px 12px">
+      <div class="cgrid">
+        <div class="ci on"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v7a2.5 2.5 0 0 0 5 0V3M8.5 12v9M17 3c-2 2-2.5 5-2.5 8h5c0-3-.5-6-2.5-8M17 11v10"/></svg></span></div>餐饮</div>
+        <div class="ci"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16h14M7 16l2-7h6l2 7M9 9V6h6v3"/></svg></span></div>交通</div>
+        <div class="ci"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8ZM9 8V6a3 3 0 0 1 6 0v2"/></svg></span></div>购物</div>
+        <div class="ci"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7M5 10v10h14V10"/></svg></span></div>居住</div>
+      </div>
+    </div>
+  </div>
+  <div class="tabbar" id="tabbar" data-active="none"></div>
+
+  <!-- 遮罩 + 居中弹窗（从中心放大弹出） -->
+  <div class="mask-full"></div>
+  <div class="dialog">
+    <span class="x">×</span>
+    <div class="dlg-h">餐饮 · 选择二级分类</div>
+    <div class="dlg-sub">从中心放大弹出 · 居中选择</div>
+    <div class="dlg-grid">
+      <div class="sc"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></span></div>早餐</div>
+      <div class="sc on"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v7a2.5 2.5 0 0 0 5 0V3M8.5 12v9"/></svg></span></div>午餐</div>
+      <div class="sc"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3c-2 2-2.5 5-2.5 8h5c0-3-.5-6-2.5-8M17 11v10"/></svg></span></div>晚餐</div>
+      <div class="sc"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3 3 5 3 7a3 3 0 0 1-6 0c0-2 1-4 3-7ZM6 21h12"/></svg></span></div>零食</div>
+      <div class="sc"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 18H9L8 3ZM7 7h10"/></svg></span></div>饮料</div>
+      <div class="sc"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.5"/><path d="M3 20c0-3 2.7-5 6-5s6 2 6 5M14 15c3 0 6 1.6 6 5"/></svg></span></div>聚餐</div>
+      <div class="sc"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M7 17l2-8h6l2 8M9 9V6h6v3"/></svg></span></div>外卖</div>
+      <div class="sc"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span></div>其他</div>
+    </div>
+    <div class="dlg-foot"><div class="capsule">确定 · 午餐</div></div>
+  </div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

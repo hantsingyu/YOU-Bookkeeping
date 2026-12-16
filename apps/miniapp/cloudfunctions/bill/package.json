@@ -1,0 +1,9 @@
+{
+  "name": "bill",
+  "version": "0.1.0",
+  "description": "流水云函数（P0 骨架）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

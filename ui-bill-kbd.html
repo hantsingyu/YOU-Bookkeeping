@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><title>记一笔·金额键盘</title>
+<link rel="stylesheet" href="ui-style.css"><link rel="stylesheet" href="ui-bill4.css"><link rel="stylesheet" href="ui-bill-plan.css">
+</head>
+<body>
+<div class="phone">
+  <div class="bill-top">
+    <div class="round"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span></div>
+    <div class="ttl">记一笔</div>
+    <div class="round"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></span></div>
+  </div>
+  <div class="page">
+    <div class="seg5" style="margin-bottom:14px"><span class="on">支出</span><span>收入</span><span>转账</span><span>借贷</span><span>模板</span></div>
+    <div class="card" style="text-align:center;padding:20px 16px 18px">
+      <div class="amt amt-exp" style="font-size:38px">¥ <span>128.50</span></div>
+      <div class="muted" style="font-size:12px;margin-top:6px">点击输入金额</div>
+      <div class="quick" style="margin-top:14px"><span>¥10</span><span>¥20</span><span>¥50</span><span>¥100</span></div>
+    </div>
+    <div class="card-t" style="margin:4px 2px 10px"><span>选择分类</span><span class="more">二级分类 ›</span></div>
+    <div class="card" style="padding:16px 12px 12px">
+      <div class="cgrid">
+        <div class="ci on"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v7a2.5 2.5 0 0 0 5 0V3M8.5 12v9M17 3c-2 2-2.5 5-2.5 8h5c0-3-.5-6-2.5-8M17 11v10"/></svg></span></div>餐饮</div>
+        <div class="ci"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16h14M7 16l2-7h6l2 7M9 9V6h6v3"/></svg></span></div>交通</div>
+        <div class="ci"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8ZM9 8V6a3 3 0 0 1 6 0v2"/></svg></span></div>购物</div>
+        <div class="ci"><div class="bub"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7M5 10v10h14V10"/></svg></span></div>居住</div>
+      </div>
+    </div>
+  </div>
+  <div class="tabbar" id="tabbar" data-active="none"></div>
+
+  <!-- 遮罩 + 金额键盘抽屉 -->
+  <div class="mask"></div>
+  <div class="drawer">
+    <div class="handle"></div>
+    <!-- 键盘顶部：待报销标签 + 四则运算 + 保存 -->
+    <div class="kbd-tools">
+      <span class="tag-reimburse"><span class="bx">✓</span>待报销</span>
+      <span class="ops">
+        <span class="op">+</span><span class="op">−</span><span class="op">×</span><span class="op">÷</span>
+      </span>
+      <span class="kbd-save">保存</span>
+    </div>
+    <div class="kbd-amt"><div class="n">¥ 128.50</div><div class="expr">100 + 28.50</div></div>
+    <div class="keypad">
+      <div class="key">1</div><div class="key">2</div><div class="key">3</div>
+      <div class="key">4</div><div class="key">5</div><div class="key">6</div>
+      <div class="key">7</div><div class="key">8</div><div class="key">9</div>
+      <div class="key fn">.</div><div class="key">0</div><div class="key fn">⌫</div>
+    </div>
+  </div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

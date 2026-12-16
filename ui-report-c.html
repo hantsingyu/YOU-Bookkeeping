@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>报表 · C 分类洞察</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-report.css">
+</head>
+<body>
+<div class="phone phone-long r-phone">
+  <div class="topbar">
+    <h1>报表</h1>
+    <div class="acts"><span class="tag-pill">2026年12月 ▾</span></div>
+  </div>
+
+  <div class="page">
+    <div class="seg" style="margin-bottom:14px"><span class="on">支出</span><span>收入</span><span>结余</span></div>
+
+    <div class="card" style="padding:18px 16px">
+      <div class="card-t"><span>支出结构</span><span class="more">占比分析</span></div>
+      <div style="font-size:24px;font-weight:700;margin:2px 0 12px">¥6,412.00</div>
+      <div class="row" style="gap:12px">
+        <div class="r-donut" style="width:142px;height:142px">
+          <svg viewBox="0 0 150 150">
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#eaf1ff" stroke-width="22"/>
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#1e6fff" stroke-width="22" stroke-dasharray="116 352" stroke-dashoffset="0"/>
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#93b8ff" stroke-width="22" stroke-dasharray="99 352" stroke-dashoffset="-116"/>
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#bfd5ff" stroke-width="22" stroke-dasharray="63 352" stroke-dashoffset="-215"/>
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#dce8ff" stroke-width="22" stroke-dasharray="74 352" stroke-dashoffset="-278"/>
+          </svg>
+          <div class="ctr"><span>共 8 类</span><b>100%</b></div>
+        </div>
+        <div class="r-legend">
+          <div class="li"><i class="r-dot" style="background:#1e6fff"></i>餐饮 <b>33%</b></div>
+          <div class="li"><i class="r-dot" style="background:#93b8ff"></i>居住 <b>28%</b></div>
+          <div class="li"><i class="r-dot" style="background:#bfd5ff"></i>交通 <b>18%</b></div>
+          <div class="li"><i class="r-dot" style="background:#dce8ff"></i>其他 <b>21%</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="padding:16px">
+      <div class="card-t"><span>分类明细</span><span class="more">较上月 -12%</span></div>
+      <div class="r-list">
+        <div class="it"><span class="ico">餐</span><span class="tx"><b>餐饮</b><span>42 笔 · 占比 33%</span></span><span class="val">¥2,116</span></div>
+        <div class="it"><span class="ico">居</span><span class="tx"><b>居住</b><span>3 笔 · 占比 28%</span></span><span class="val">¥1,795</span></div>
+        <div class="it"><span class="ico">行</span><span class="tx"><b>交通</b><span>28 笔 · 占比 18%</span></span><span class="val">¥1,154</span></div>
+        <div class="it"><span class="ico">用</span><span class="tx"><b>日用</b><span>16 笔 · 占比 14%</span></span><span class="val">¥946</span></div>
+        <div class="it"><span class="ico">娱</span><span class="tx"><b>娱乐</b><span>5 笔 · 占比 7%</span></span><span class="val">¥401</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-t"><span>近 6 个月支出</span><span class="more">单位：元</span></div>
+      <div class="r-bars" style="height:92px">
+        <div class="grp"><div class="pair" style="height:72px"><i class="bar" style="height:52px;width:18px"></i></div><span class="lb">7月</span></div>
+        <div class="grp"><div class="pair" style="height:72px"><i class="bar" style="height:64px;width:18px"></i></div><span class="lb">8月</span></div>
+        <div class="grp"><div class="pair" style="height:72px"><i class="bar" style="height:47px;width:18px"></i></div><span class="lb">9月</span></div>
+        <div class="grp"><div class="pair" style="height:72px"><i class="bar" style="height:69px;width:18px"></i></div><span class="lb">10月</span></div>
+        <div class="grp"><div class="pair" style="height:72px"><i class="bar" style="height:58px;width:18px"></i></div><span class="lb">11月</span></div>
+        <div class="grp"><div class="pair" style="height:72px"><i class="bar" style="height:42px;width:18px"></i></div><span class="lb">12月</span></div>
+      </div>
+      <div class="r-note">本月支出较上月下降 12%，餐饮仍是最大类目</div>
+    </div>
+  </div>
+
+  <div class="tabbar" id="tabbar" data-active="report"></div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

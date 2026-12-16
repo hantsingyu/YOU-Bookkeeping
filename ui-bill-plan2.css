@@ -1,0 +1,50 @@
+/* 记一笔方案修订：居中弹窗二级分类 + 键盘运算符布局候选，复用既有样式 */
+
+/* 全屏遮罩（覆盖整个手机，含顶部栏） */
+.mask-full{position:absolute;inset:0;background:rgba(26,34,51,.42);z-index:30}
+
+/* 居中弹窗（Dialog）——放大式从中心弹出 */
+.dialog{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:320px;background:var(--white);border-radius:22px;z-index:40;
+  box-shadow:0 24px 64px rgba(26,34,51,.30);padding:18px 16px 16px;
+}
+.dialog .dlg-h{text-align:center;font-size:16px;font-weight:700;margin:2px 0 4px}
+.dialog .dlg-sub{text-align:center;font-size:12px;color:var(--ink-mute);margin-bottom:16px}
+.dlg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 6px}
+.sc{text-align:center;font-size:11px;color:var(--ink-sub)}
+.sc .bub{width:46px;height:46px;border-radius:50%;background:var(--brand-soft);color:var(--brand);margin:0 auto 6px;display:flex;align-items:center;justify-content:center}
+.sc .bub .ico{width:21px;height:21px}
+.sc.on{color:var(--brand);font-weight:700}
+.sc.on .bub{background:var(--brand);color:#fff;box-shadow:var(--sd-float)}
+.dlg-foot{padding-top:16px;margin-top:14px;border-top:1px solid var(--line)}
+.dialog .x{position:absolute;right:14px;top:14px;font-size:20px;color:var(--ink-mute);font-weight:300}
+
+/* 放大过渡帧：较小 + 从中心扩散的同心圆，表达"从中心放大弹出" */
+.dialog.zooming{transform:translate(-50%,-50%) scale(.58);box-shadow:0 12px 32px rgba(26,34,51,.22)}
+.zoom-rings{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:35;pointer-events:none}
+.zoom-rings i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:2px solid rgba(30,111,255,.35);border-radius:50%}
+.zoom-rings i.r1{width:150px;height:150px}
+.zoom-rings i.r2{width:230px;height:230px;border-color:rgba(30,111,255,.2)}
+.zoom-rings i.r3{width:310px;height:310px;border-color:rgba(30,111,255,.1)}
+
+/* 键盘候选·共用：顶部只留 待报销 + 保存 */
+.kbd-top{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line)}
+.tag-reimburse{display:flex;align-items:center;gap:5px;background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:6px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+.tag-reimburse .bx{width:13px;height:13px;border:1.6px solid var(--brand);border-radius:3px;display:inline-flex;align-items:center;justify-content:center;font-size:10px}
+.kbd-save{background:var(--brand);color:#fff;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700;white-space:nowrap;box-shadow:var(--sd-float)}
+.kbd-amt{text-align:center;padding:12px 0 8px}
+.kbd-amt .n{font-size:32px;font-weight:700;letter-spacing:1px}
+.kbd-amt .expr{font-size:12px;color:var(--ink-mute);margin-top:2px}
+
+/* 候选甲：运算符独立一行，置于金额预览与数字键盘之间 */
+.op-row{display:flex;gap:8px;padding:6px 14px 10px;justify-content:center}
+.op-row .op{flex:1;max-width:56px;height:36px;border-radius:10px;background:#f4f7fe;color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700}
+.op-row .op.eq{background:var(--brand);color:#fff}
+
+/* 候选乙：运算符作为数字键盘右侧一列（标准计算器布局） */
+.keypad4{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);flex-shrink:0}
+.keypad4 .key{background:var(--white);text-align:center;padding:14px 0;font-size:20px;font-weight:600;color:var(--ink)}
+.keypad4 .key.fn{background:#f7f9fd;color:var(--ink-sub);font-size:15px}
+.keypad4 .key.op{background:#eaf1ff;color:var(--brand);font-size:19px}
+.keypad4 .key.op.eq{background:var(--brand);color:#fff}

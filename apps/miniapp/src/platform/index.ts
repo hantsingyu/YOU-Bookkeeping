@@ -12,6 +12,7 @@ import {
   type ToastPort,
   type CloudResult
 } from '@youzhang/core'
+import { CLOUD_ENV } from '../config/cloud'
 
 const cloudPort: CloudPort = {
   async callFunction<T>(name: string, data: Record<string, unknown>): Promise<T> {
@@ -51,7 +52,12 @@ const toastPort: ToastPort = {
 }
 
 export function setupPlatform(): void {
-  Taro.cloud.init({ traceUser: true })
+  // 指定环境 ID；留空则使用默认环境。开通云开发后填 config/cloud.ts 的 CLOUD_ENV。
+  if (CLOUD_ENV) {
+    Taro.cloud.init({ env: CLOUD_ENV, traceUser: true })
+  } else {
+    Taro.cloud.init({ traceUser: true })
+  }
   initKernel({
     cloud: cloudPort,
     storage: storagePort,

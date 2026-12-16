@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>报表 · A 经典总览</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-report.css">
+</head>
+<body>
+<div class="phone phone-long r-phone">
+  <div class="topbar">
+    <h1>报表</h1>
+    <div class="acts"><span class="tag-pill">2026年12月 ▾</span></div>
+  </div>
+
+  <div class="page">
+    <div class="seg" style="margin-bottom:14px"><span class="on">月</span><span>年</span><span>分类</span></div>
+
+    <div class="r-summary">
+      <div class="cell"><div class="lbl">收入</div><div class="val red">¥23,000</div><div class="delta">较上月 +8.2%</div></div>
+      <div class="cell"><div class="lbl">支出</div><div class="val">¥6,412</div><div class="delta">较上月 -12%</div></div>
+      <div class="cell"><div class="lbl">结余</div><div class="val blue">¥16,588</div><div class="delta">结余率 72%</div></div>
+    </div>
+
+    <div class="card" style="padding:18px 16px">
+      <div class="card-t"><span>支出结构</span><span class="more">分类明细 ›</span></div>
+      <div class="row" style="gap:16px">
+        <div class="r-donut">
+          <svg viewBox="0 0 150 150">
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#eaf1ff" stroke-width="22"/>
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#1e6fff" stroke-width="22" stroke-dasharray="116 352" stroke-dashoffset="0"/>
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#93b8ff" stroke-width="22" stroke-dasharray="99 352" stroke-dashoffset="-116"/>
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#bfd5ff" stroke-width="22" stroke-dasharray="63 352" stroke-dashoffset="-215"/>
+            <circle cx="75" cy="75" r="56" fill="none" stroke="#dce8ff" stroke-width="22" stroke-dasharray="74 352" stroke-dashoffset="-278"/>
+          </svg>
+          <div class="ctr"><span>本月支出</span><b>¥6,412</b></div>
+        </div>
+        <div class="r-legend">
+          <div class="li"><i class="r-dot" style="background:#1e6fff"></i>餐饮 <b>33%</b></div>
+          <div class="li"><i class="r-dot" style="background:#93b8ff"></i>居住 <b>28%</b></div>
+          <div class="li"><i class="r-dot" style="background:#bfd5ff"></i>交通 <b>18%</b></div>
+          <div class="li"><i class="r-dot" style="background:#dce8ff"></i>其他 <b>21%</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-t"><span>收支趋势</span><span class="more">按周</span></div>
+      <div class="r-bars">
+        <div class="grp"><div class="pair"><i class="bar inc" style="height:67px"></i><i class="bar" style="height:46px"></i></div><span class="lb">1周</span></div>
+        <div class="grp"><div class="pair"><i class="bar inc" style="height:82px"></i><i class="bar" style="height:58px"></i></div><span class="lb">2周</span></div>
+        <div class="grp"><div class="pair"><i class="bar inc" style="height:59px"></i><i class="bar" style="height:41px"></i></div><span class="lb">3周</span></div>
+        <div class="grp"><div class="pair"><i class="bar inc" style="height:94px"></i><i class="bar" style="height:70px"></i></div><span class="lb">4周</span></div>
+      </div>
+      <div class="r-axis"><span>收入</span><span>支出</span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-t"><span>分类排行</span><span class="more">共 8 类</span></div>
+      <div class="r-rank">
+        <div class="row"><div class="top"><span class="ico">餐</span><span class="nm">餐饮</span><span class="amt">¥2,116</span></div><div class="track"><i class="fill" style="width:33%"></i></div></div>
+        <div class="row"><div class="top"><span class="ico">居</span><span class="nm">居住</span><span class="amt">¥1,795</span></div><div class="track"><i class="fill" style="width:28%"></i></div></div>
+        <div class="row"><div class="top"><span class="ico">行</span><span class="nm">交通</span><span class="amt">¥1,154</span></div><div class="track"><i class="fill" style="width:18%"></i></div></div>
+        <div class="row"><div class="top"><span class="ico">用</span><span class="nm">日用</span><span class="amt">¥946</span></div><div class="track"><i class="fill" style="width:14%"></i></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabbar" id="tabbar" data-active="report"></div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

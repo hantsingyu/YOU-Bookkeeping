@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>报表 · E 组合稿</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-report.css">
+<style>
+  .pie-wrap{width:100%;height:210px;margin:2px 0 8px}
+  .pie-wrap svg{width:100%;height:100%;display:block}
+  .pie-wrap .lead{stroke:#c6cdd8;stroke-width:1}
+  .pie-wrap .lab{font-size:10px;fill:var(--ink-sub)}
+  .pie-wrap .ctr-t{font-size:10px;fill:var(--ink-mute)}
+  .pie-wrap .ctr-b{font-size:16px;font-weight:700;fill:var(--ink)}
+  .pie-legend{display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:center;font-size:11px;color:var(--ink-sub)}
+  .pie-legend span{display:inline-flex;align-items:center;gap:5px}
+  .pie-legend i{width:8px;height:8px;border-radius:50%;display:inline-block}
+  .float-filter{display:flex;align-items:center;gap:2px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 5px;box-shadow:var(--sd);width:100%}
+  .float-filter .fi{flex:1;text-align:center;padding:8px 2px;border-radius:999px;font-size:12px;color:var(--ink-sub);white-space:nowrap}
+  .float-filter .fi.on{background:var(--brand);color:#fff;font-weight:600}
+  .float-filter .funnel{width:30px;height:30px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;flex:none;margin-left:2px}
+  .float-filter .funnel .ico{width:16px;height:16px}
+</style>
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1300px">
+  <div class="topbar">
+    <h1>报表</h1>
+    <div class="acts"><span class="tag-pill">2026年12月 ▾</span></div>
+  </div>
+
+  <div class="page">
+    <!-- 顶部筛选器：悬浮胶囊 -->
+    <div class="float-filter" style="margin-bottom:14px">
+      <span class="fi">本周</span><span class="fi">近七天</span><span class="fi on">本月</span><span class="fi">本年</span>
+      <span class="funnel"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5z"/></svg></span></span>
+    </div>
+
+    <!-- C 支出结构：参考多色分隔环图 + 外引线标注 -->
+    <div class="card" style="padding:18px 16px">
+      <div class="card-t"><span>支出结构</span><span class="more">占比分析</span></div>
+      <div style="font-size:24px;font-weight:700;margin:2px 0 4px">¥6,412.00</div>
+      <div class="pie-wrap">
+        <svg viewBox="0 0 300 200">
+          <g transform="rotate(-90 150 105)">
+            <circle cx="150" cy="105" r="52" fill="none" stroke="#1e6fff" stroke-width="20" stroke-dasharray="104.8 222" stroke-dashoffset="0"/>
+            <circle cx="150" cy="105" r="52" fill="none" stroke="#7ed957" stroke-width="20" stroke-dasharray="88.5 238" stroke-dashoffset="-107.8"/>
+            <circle cx="150" cy="105" r="52" fill="none" stroke="#ff9f1c" stroke-width="20" stroke-dasharray="55.8 271" stroke-dashoffset="-199.3"/>
+            <circle cx="150" cy="105" r="52" fill="none" stroke="#2f3a56" stroke-width="20" stroke-dasharray="42.7 284" stroke-dashoffset="-258.1"/>
+            <circle cx="150" cy="105" r="52" fill="none" stroke="#00c2cb" stroke-width="20" stroke-dasharray="10.1 317" stroke-dashoffset="-303.9"/>
+            <circle cx="150" cy="105" r="52" fill="none" stroke="#ff5a7a" stroke-width="20" stroke-dasharray="6.8 320" stroke-dashoffset="-316.9"/>
+          </g>
+          <line class="lead" x1="195" y1="79" x2="207" y2="68"/><text class="lab" x="211" y="71">餐饮 33%</text>
+          <line class="lead" x1="160" y1="156" x2="188" y2="168"/><text class="lab" x="192" y="172">居住 28%</text>
+          <line class="lead" x1="103" y1="127" x2="79" y2="141"/><text class="lab" x="34" y="145">交通 18%</text>
+          <line class="lead" x1="106" y1="77" x2="79" y2="68"/><text class="lab" x="34" y="71">日用 14%</text>
+          <line class="lead" x1="128" y1="58" x2="116" y2="43"/><text class="lab" x="84" y="38">娱乐 4%</text>
+          <line class="lead" x1="145" y1="53" x2="158" y2="43"/><text class="lab" x="162" y="38">其他 3%</text>
+          <text class="ctr-t" x="150" y="101" text-anchor="middle">共 6 类</text>
+          <text class="ctr-b" x="150" y="119" text-anchor="middle">100%</text>
+        </svg>
+      </div>
+      <div class="pie-legend">
+        <span><i style="background:#1e6fff"></i>餐饮</span><span><i style="background:#7ed957"></i>居住</span><span><i style="background:#ff9f1c"></i>交通</span><span><i style="background:#2f3a56"></i>日用</span><span><i style="background:#00c2cb"></i>娱乐</span><span><i style="background:#ff5a7a"></i>其他</span>
+      </div>
+    </div>
+
+    <!-- B 趋势图 -->
+    <div class="card">
+      <div class="card-t"><span>收支趋势</span><span class="more">2026年12月</span></div>
+      <svg class="r-line" viewBox="0 0 340 140" preserveAspectRatio="none">
+        <line class="grid" x1="18" y1="24" x2="328" y2="24"/>
+        <line class="grid" x1="18" y1="68" x2="328" y2="68"/>
+        <line class="grid" x1="18" y1="112" x2="328" y2="112"/>
+        <path class="exp" d="M20 108 L82 76 L144 90 L206 44 L268 58 L326 26"/>
+        <path class="inc" d="M20 70 L82 52 L144 76 L206 36 L268 50 L326 18"/>
+        <circle cx="20" cy="108" r="3.5" fill="#1e6fff"/><circle cx="82" cy="76" r="3.5" fill="#1e6fff"/><circle cx="144" cy="90" r="3.5" fill="#1e6fff"/><circle cx="206" cy="44" r="3.5" fill="#1e6fff"/><circle cx="268" cy="58" r="3.5" fill="#1e6fff"/><circle cx="326" cy="26" r="3.5" fill="#1e6fff"/>
+        <circle cx="20" cy="70" r="3.5" fill="#e5352b"/><circle cx="82" cy="52" r="3.5" fill="#e5352b"/><circle cx="144" cy="76" r="3.5" fill="#e5352b"/><circle cx="206" cy="36" r="3.5" fill="#e5352b"/><circle cx="268" cy="50" r="3.5" fill="#e5352b"/><circle cx="326" cy="18" r="3.5" fill="#e5352b"/>
+        <text class="axis" x="16" y="136">1日</text><text class="axis" x="78" y="136">5日</text><text class="axis" x="138" y="136">10日</text><text class="axis" x="200" y="136">15日</text><text class="axis" x="262" y="136">20日</text><text class="axis" x="316" y="136">25日</text>
+      </svg>
+      <div class="row" style="gap:14px;margin-top:8px;font-size:11px;color:var(--ink-sub)"><span><i class="r-dot" style="background:#e5352b;display:inline-block;margin-right:5px"></i>收入</span><span><i class="r-dot" style="background:#1e6fff;display:inline-block;margin-right:5px"></i>支出</span></div>
+    </div>
+
+    <!-- A 分类支出 -->
+    <div class="card">
+      <div class="card-t"><span>分类支出</span><span class="more">共 8 类</span></div>
+      <div class="r-rank">
+        <div class="row"><div class="top"><span class="ico">餐</span><span class="nm">餐饮</span><span class="amt">¥2,116</span></div><div class="track"><i class="fill" style="width:33%"></i></div></div>
+        <div class="row"><div class="top"><span class="ico">居</span><span class="nm">居住</span><span class="amt">¥1,795</span></div><div class="track"><i class="fill" style="width:28%"></i></div></div>
+        <div class="row"><div class="top"><span class="ico">行</span><span class="nm">交通</span><span class="amt">¥1,154</span></div><div class="track"><i class="fill" style="width:18%"></i></div></div>
+        <div class="row"><div class="top"><span class="ico">用</span><span class="nm">日用</span><span class="amt">¥946</span></div><div class="track"><i class="fill" style="width:14%"></i></div></div>
+      </div>
+    </div>
+
+    <!-- B 预算执行 -->
+    <div class="card">
+      <div class="card-t"><span>预算执行</span><span class="more">餐饮 · 12月</span></div>
+      <div class="row between" style="font-size:12px"><span>已用 ¥2,860 / ¥4,000</span><b class="blue">71%</b></div>
+      <div class="r-progress"><i style="width:71%"></i></div>
+      <div class="r-note">本月餐饮预算剩余 ¥1,140</div>
+    </div>
+  </div>
+
+  <div class="tabbar" id="tabbar" data-active="report"></div>
+</div>
+<script src="ui-tabbar.js"></script>
+</body>
+</html>

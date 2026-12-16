@@ -1,0 +1,46 @@
+/* 记一笔·整合方案专用组件（基于 A 版 + 用户指定增强），复用 ui-style.css / ui-bill4.css */
+
+/* 抽屉/遮罩定位基准：相对手机而非窗口 */
+.phone{position:relative}
+
+/* 5 类分段（收入/支出/转账/借贷/模板）——比标准 seg 字更小以容纳 5 项 */
+.seg5{display:flex;padding:3px;background:#fff;border:1.5px solid var(--brand);border-radius:999px;gap:2px}
+.seg5 span{flex:1;text-align:center;padding:8px 0;border-radius:999px;font-size:12px;color:var(--ink-sub);white-space:nowrap}
+.seg5 span.on{background:var(--brand);color:#fff;font-weight:700}
+
+/* 时间 + 时刻并列（同一行，右侧两段） */
+.time-val{display:flex;align-items:center;gap:8px}
+.time-val .date{font-weight:600}
+.time-val .clock{background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+
+/* 遮罩：覆盖 page 区，保留顶部标题清晰 */
+.mask{position:absolute;left:0;right:0;top:62px;bottom:0;background:rgba(26,34,51,.38);z-index:30}
+
+/* 底部抽屉容器 */
+.drawer{position:absolute;left:0;right:0;bottom:0;background:var(--white);border-radius:24px 24px 0 0;z-index:40;box-shadow:0 -8px 30px rgba(26,34,51,.16);padding-bottom:18px}
+.drawer .handle{width:38px;height:4px;border-radius:3px;background:#d8dee9;margin:10px auto 6px}
+.drawer .dh{display:flex;align-items:center;justify-content:space-between;padding:6px 18px 12px}
+.drawer .dh .t{font-size:16px;font-weight:700}
+.drawer .dh .x{font-size:20px;color:var(--ink-mute);font-weight:300}
+
+/* 二级分类选项卡（弹出抽屉内，胶囊 chips 多选式布局） */
+.subcat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;padding:4px 18px 6px}
+.sc{text-align:center;font-size:12px;color:var(--ink-sub)}
+.sc .bub{width:46px;height:46px;border-radius:50%;background:var(--brand-soft);color:var(--brand);margin:0 auto 6px;display:flex;align-items:center;justify-content:center}
+.sc .bub .ico{width:21px;height:21px}
+.sc.on{color:var(--brand);font-weight:700}
+.sc.on .bub{background:var(--brand);color:#fff;box-shadow:var(--sd-float)}
+.drawer-foot{padding:10px 18px 4px}
+
+/* 金额键盘抽屉顶部工具行：待报销 + 四则运算 + 保存 */
+.kbd-tools{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.tag-reimburse{display:flex;align-items:center;gap:5px;background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:6px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+.tag-reimburse .bx{width:13px;height:13px;border:1.6px solid var(--brand);border-radius:3px;display:inline-flex;align-items:center;justify-content:center;font-size:10px}
+.ops{display:flex;gap:4px}
+.ops .op{width:30px;height:30px;border-radius:9px;background:#f4f7fe;color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700}
+.kbd-save{background:var(--brand);color:#fff;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700;white-space:nowrap;box-shadow:var(--sd-float)}
+
+/* 抽屉内金额预览 */
+.kbd-amt{text-align:center;padding:12px 0 10px}
+.kbd-amt .n{font-size:34px;font-weight:700;letter-spacing:1px}
+.kbd-amt .expr{font-size:12px;color:var(--ink-mute);margin-top:2px}

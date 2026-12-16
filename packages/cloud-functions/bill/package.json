@@ -4,6 +4,7 @@
   "description": "流水云函数（P0 骨架）",
   "main": "index.js",
   "dependencies": {
-    "wx-server-sdk": "~2.6.3"
+    "wx-server-sdk": "~2.6.3",
+    "youzhang": "file:../../.."
   }
 }
