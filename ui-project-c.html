@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>项目管理 · C 归档管理态</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-project.css">
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1150px">
+  <div class="topbar">
+    <div class="pj-top">
+      <span class="back">‹</span>
+      <span class="ttl">项目管理</span>
+      <span class="op" style="background:var(--brand);color:#fff">完成</span>
+    </div>
+  </div>
+
+  <div class="page" style="padding-bottom:110px">
+    <!-- 状态分段 -->
+    <div class="pj-period">
+      <span class="on">进行中</span><span>已归档</span><span>全部</span>
+    </div>
+
+    <!-- 全选行 -->
+    <div class="pj-selall"><span class="pj-check on">✓</span><span>全选（已选 3 个项目）</span></div>
+
+    <!-- 编辑态项目清单 -->
+    <div class="pj-card edit">
+      <div class="hd">
+        <span class="pj-drag">⠿</span>
+        <span class="pj-check on">✓</span>
+        <div class="meta"><b>新房装修</b><span class="range">¥14,600 / ¥20,000 · 73%</span></div>
+      </div>
+      <div class="pj-ops"><span class="ob">编辑</span><span class="ob gray">归档</span><span class="ob gray">查看流水</span></div>
+    </div>
+
+    <div class="pj-card edit">
+      <div class="hd">
+        <span class="pj-drag">⠿</span>
+        <span class="pj-check on">✓</span>
+        <div class="meta"><b>元旦旅行</b><span class="range">¥720 / ¥3,000 · 24%</span></div>
+      </div>
+      <div class="pj-ops"><span class="ob">编辑</span><span class="ob gray">归档</span><span class="ob gray">查看流水</span></div>
+    </div>
+
+    <div class="pj-card edit">
+      <div class="hd">
+        <span class="pj-drag">⠿</span>
+        <span class="pj-check on">✓</span>
+        <div class="meta"><b>考驾照</b><span class="range">¥1,560 / ¥1,500 · 104% 超支</span></div>
+      </div>
+      <div class="pj-ops"><span class="ob">编辑</span><span class="ob gray">归档</span><span class="ob gray">查看流水</span></div>
+    </div>
+
+    <div class="pj-note">提示：拖动 ⠿ 可调整项目顺序；归档后项目及其流水快照移入「已归档」，仍可在报表中查看。删除的项目将移入回收站，30 天内可还原。</div>
+  </div>
+
+  <div class="pj-batch">
+    <div class="bt danger">删除</div>
+    <div class="bt">归档</div>
+    <div class="bt primary">新建项目</div>
+  </div>
+</div>
+</body>
+</html>

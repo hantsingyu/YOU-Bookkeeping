@@ -1,0 +1,4 @@
+@import '../../styles/finance.scss';
+
+// 收益走势折线（纯色蓝线 + 浅蓝面积，data URI 由 TS 注入）
+.fi-chart-img { background-color: transparent; }

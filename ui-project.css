@@ -1,0 +1,128 @@
+/* 项目管理设计稿：蓝白纯色 / 胶囊 / 微立体卡片 / 极简单色文字图标 —— 三版共用 */
+
+/* —— 子页顶栏（返回 + 标题 + 管理）—— */
+.pj-top{display:flex;align-items:center;gap:10px}
+.pj-top .back{width:26px;height:26px;color:var(--ink);flex:none;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1}
+.pj-top .ttl{font-size:17px;font-weight:700;letter-spacing:.5px;flex:1}
+.pj-top .op{font-size:12px;color:var(--brand);font-weight:600;background:var(--brand-soft);border-radius:999px;padding:7px 13px}
+
+/* —— 状态分段（进行中/已归档/全部）—— */
+.pj-period{display:flex;padding:3px;background:#fff;border:1.5px solid var(--brand);border-radius:999px;gap:2px;margin-bottom:12px}
+.pj-period span{flex:1;text-align:center;padding:8px 0;border-radius:999px;font-size:12px;color:var(--ink-sub)}
+.pj-period span.on{background:var(--brand);color:#fff;font-weight:600}
+
+/* —— 蓝色总览 Hero —— */
+.pj-hero{background:var(--brand);color:#fff;border-radius:18px;box-shadow:var(--sd-float);padding:20px;margin-bottom:12px}
+.pj-hero .lbl{font-size:12px;opacity:.86;display:flex;align-items:center;gap:6px}
+.pj-hero .lbl .dot{width:6px;height:6px;border-radius:50%;background:#cfe0ff}
+.pj-hero .big{font-size:30px;font-weight:700;margin-top:8px;letter-spacing:.5px}
+.pj-hero .big small{font-size:15px;font-weight:500;opacity:.85}
+.pj-hero .sub{font-size:11px;opacity:.82;margin-top:5px}
+.pj-hero .split{display:flex;margin-top:15px;padding-top:13px;border-top:1px solid rgba(255,255,255,.28);text-align:center}
+.pj-hero .split>div{flex:1}
+.pj-hero .split>div+div{border-left:1px solid rgba(255,255,255,.28)}
+.pj-hero .split .k{font-size:11px;opacity:.82}
+.pj-hero .split .v{font-size:15px;font-weight:600;margin-top:4px}
+.pj-hero .split .v.lightred{color:#ffd7d4}
+
+/* —— 分区标题 —— */
+.pj-sec{display:flex;justify-content:space-between;align-items:baseline;margin:2px 2px 9px}
+.pj-sec .h{font-size:13px;font-weight:600;color:var(--ink)}
+.pj-sec .h small{font-size:10px;font-weight:400;color:var(--ink-mute);margin-left:6px}
+.pj-sec .more{font-size:11px;color:var(--brand);font-weight:600}
+
+/* —— 项目卡片（白底微立体）—— */
+.pj-card{background:#fff;border-radius:18px;box-shadow:var(--sd);padding:15px;margin-bottom:12px}
+.pj-card .hd{display:flex;align-items:center;gap:11px}
+.pj-card .ic{width:40px;height:40px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;flex:none;font-size:16px;font-weight:600}
+.pj-card .meta{flex:1;min-width:0}
+.pj-card .meta b{font-size:15px;font-weight:600;display:block}
+.pj-card .meta .range{font-size:10px;color:var(--ink-mute);display:block;margin-top:4px}
+.pj-card .meta .range .ico{width:11px;height:11px;vertical-align:-1px;margin-right:3px;color:var(--ink-mute)}
+.pj-card .status{font-size:9px;border-radius:999px;padding:4px 10px;font-weight:600;flex:none}
+.pj-card .status.run{background:var(--brand-soft);color:var(--brand)}
+.pj-card .status.soon{background:#fff0cf;color:#b8860b}
+.pj-card .status.done{background:#eef1f5;color:var(--ink-sub)}
+.pj-card .status.over{background:#fde8e7;color:var(--income)}
+
+/* —— 项目数据三栏 —— */
+.pj-card .stats{display:flex;margin-top:13px;padding-top:12px;border-top:1px solid var(--line);text-align:center}
+.pj-card .stats>div{flex:1}
+.pj-card .stats>div+div{border-left:1px solid var(--line)}
+.pj-card .stats .k{font-size:10px;color:var(--ink-mute)}
+.pj-card .stats .v{font-size:14px;font-weight:700;margin-top:4px}
+.pj-card .stats .v.inc{color:var(--income)}
+.pj-card .stats .v.exp{color:var(--expense)}
+.pj-card .stats .v.blue{color:var(--brand)}
+
+/* —— 项目预算进度条 —— */
+.pj-card .pr{display:flex;align-items:center;gap:9px;margin-top:11px}
+.pj-card .pr .pl{font-size:10px;color:var(--ink-sub);white-space:nowrap}
+.pj-card .pr .track{flex:1;height:7px;background:var(--line);border-radius:999px;overflow:hidden}
+.pj-card .pr .track>i{display:block;height:100%;border-radius:999px;background:var(--brand)}
+.pj-card .pr .track>i.warn{background:#f5a623}
+.pj-card .pr .track>i.over{background:var(--income)}
+.pj-card .pr .pct{font-size:11px;font-weight:700;width:34px;text-align:right;color:var(--brand)}
+.pj-card .pr .pct.warn{color:#b8860b}
+.pj-card .pr .pct.over{color:var(--income)}
+
+/* —— 参与账户头像组 —— */
+.pj-card .accts{display:flex;align-items:center;gap:6px;margin-top:11px}
+.pj-card .accts .av{width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);border:1.5px solid #fff;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;margin-left:-5px}
+.pj-card .accts .av:first-child{margin-left:0}
+.pj-card .accts .av.more{background:#eef1f5;color:var(--ink-sub)}
+.pj-card .accts .al{font-size:10px;color:var(--ink-mute);margin-left:2px}
+
+/* —— 项目卡片底部操作 —— */
+.pj-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:11px;border-top:1px dashed var(--line)}
+.pj-card .foot .flow{font-size:10px;color:var(--ink-sub);display:flex;align-items:center;gap:4px}
+.pj-card .foot .flow .ico{width:12px;height:12px;color:var(--brand)}
+.pj-card .foot .enter{font-size:11px;color:var(--brand);font-weight:600}
+
+/* —— 环形汇总（B 版）—— */
+.pj-bar-wrap{margin:6px 0 2px}
+.pj-bar-row{display:flex;align-items:center;gap:9px;margin-bottom:11px}
+.pj-bar-row .nm{width:64px;font-size:11px;color:var(--ink-sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pj-bar-row .track{flex:1;height:9px;background:var(--line);border-radius:999px;overflow:hidden}
+.pj-bar-row .track>i{display:block;height:100%;border-radius:999px;background:var(--brand)}
+.pj-bar-row .track>i.o{background:#f5a623}
+.pj-bar-row .track>i.r{background:var(--income)}
+.pj-bar-row .vv{font-size:11px;font-weight:700;width:52px;text-align:right}
+
+/* —— 状态图例 —— */
+.pj-legend{display:flex;gap:14px;margin:0 2px 10px;font-size:10px;color:var(--ink-mute)}
+.pj-legend span{display:inline-flex;align-items:center;gap:5px}
+.pj-legend .sw{width:8px;height:8px;border-radius:3px}
+.pj-legend .sw.b{background:var(--brand)}
+.pj-legend .sw.o{background:#f5a623}
+.pj-legend .sw.r{background:var(--income)}
+.pj-legend .sw.g{background:#eef1f5}
+
+/* —— 快捷工具三宫格 —— */
+.pj-mgr{display:flex;gap:10px;margin-top:14px}
+.pj-mgr .m{flex:1;background:#fff;border-radius:16px;box-shadow:var(--sd);padding:12px 8px;text-align:center}
+.pj-mgr .m .ic{width:30px;height:30px;border-radius:10px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;margin:0 auto 7px;font-size:13px;font-weight:600}
+.pj-mgr .m b{font-size:12px;font-weight:600;display:block}
+.pj-mgr .m small{font-size:9px;color:var(--ink-mute);display:block;margin-top:2px}
+
+/* —— 悬浮新增项目按钮 —— */
+.pj-fab{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;background:var(--brand);color:#fff;border-radius:999px;box-shadow:var(--sd-float);padding:13px 0;width:calc(100% - 72px);text-align:center;font-size:14px;font-weight:600;white-space:nowrap}
+.pj-fab .plus{display:inline;width:auto;height:auto;background:transparent;box-shadow:none;border-radius:0;padding:0;margin:0 4px 0 0;font-size:18px;font-weight:300;line-height:1}
+
+/* —— 编辑管理态（C 版）—— */
+.pj-card.edit .ic{display:none}
+.pj-check{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--ink-mute);flex:none;display:flex;align-items:center;justify-content:center}
+.pj-check.on{background:var(--brand);border-color:var(--brand);color:#fff;font-size:12px}
+.pj-selall{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--ink-sub);padding:2px 2px 6px}
+.pj-selall .pj-check{width:18px;height:18px}
+.pj-drag{font-size:17px;color:var(--ink-mute);letter-spacing:1px;flex:none}
+.pj-ops{display:flex;gap:8px;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.pj-ops .ob{flex:1;text-align:center;font-size:10px;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:6px 0;font-weight:600}
+.pj-ops .ob.gray{color:var(--ink-sub);background:#eef1f5}
+.pj-batch{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;width:calc(100% - 72px);background:#fff;border-radius:999px;box-shadow:var(--sd-float);display:flex;padding:6px;gap:6px}
+.pj-batch .bt{flex:1;text-align:center;padding:9px 0;border-radius:999px;font-size:12px;color:var(--ink-sub);font-weight:600}
+.pj-batch .bt.danger{background:var(--income);color:#fff}
+.pj-batch .bt.primary{background:var(--brand);color:#fff}
+
+/* —— 说明 —— */
+.pj-note{background:var(--brand-soft);color:var(--brand);border-radius:12px;padding:10px 12px;font-size:11px;margin-top:12px;line-height:1.5}

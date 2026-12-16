@@ -1,0 +1,10 @@
+{
+  "name": "recycle-bin",
+  "version": "0.1.0",
+  "description": "回收站云函数（跨模块列表 / 还原含余额重算 / 彻底删除 / 清空）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3",
+    "youzhang": "file:../../.."
+  }
+}

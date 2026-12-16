@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>项目管理 · B 进度强化汇总式</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-project.css">
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1240px">
+  <div class="topbar">
+    <div class="pj-top">
+      <span class="back">‹</span>
+      <span class="ttl">项目管理</span>
+      <span class="op">管理</span>
+    </div>
+  </div>
+
+  <div class="page" style="padding-bottom:100px">
+    <!-- 状态分段 -->
+    <div class="pj-period">
+      <span class="on">进行中</span><span>已归档</span><span>全部</span>
+    </div>
+
+    <!-- 蓝色总览 Hero -->
+    <div class="pj-hero">
+      <div class="lbl"><span class="dot"></span>项目累计净支出</div>
+      <div class="big">¥11,780<small>.00</small></div>
+      <div class="sub">来自 3 个进行中项目 · 43 笔归集流水</div>
+      <div class="split">
+        <div><div class="k">项目数</div><div class="v lightred">3</div></div>
+        <div><div class="k">预算合计</div><div class="v">¥24,500</div></div>
+        <div><div class="k">执行率</div><div class="v">48%</div></div>
+      </div>
+    </div>
+
+    <!-- 各项目预算执行横向条 -->
+    <div class="card" style="padding:16px">
+      <div class="card-t" style="margin-bottom:14px">项目预算执行 <span class="more">按支出占比</span></div>
+      <div class="pj-legend">
+        <span><i class="sw b"></i>正常</span>
+        <span><i class="sw o"></i>接近上限</span>
+        <span><i class="sw r"></i>已超支</span>
+      </div>
+      <div class="pj-bar-wrap">
+        <div class="pj-bar-row"><span class="nm">新房装修</span><div class="track"><i class="o" style="width:73%"></i></div><span class="vv" style="color:#b8860b">73%</span></div>
+        <div class="pj-bar-row"><span class="nm">元旦旅行</span><div class="track"><i style="width:24%"></i></div><span class="vv">24%</span></div>
+        <div class="pj-bar-row"><span class="nm">考驾照</span><div class="track"><i class="r" style="width:100%"></i></div><span class="vv" style="color:var(--income)">104%</span></div>
+      </div>
+      <div style="font-size:10px;color:var(--ink-mute);border-top:1px solid var(--line);padding-top:10px;margin-top:4px">「考驾照」已超预算 ¥60，建议调整额度或归档</div>
+    </div>
+
+    <!-- 项目清单（精简卡片） -->
+    <div class="pj-sec"><div class="h">项目明细 <small>3 个</small></div><span class="more">管理 ›</span></div>
+
+    <div class="pj-card">
+      <div class="hd">
+        <div class="ic">装</div>
+        <div class="meta"><b>新房装修</b><span class="range">2026-10-01 至 12-31 · 28 笔流水</span></div>
+        <span class="status run">进行中</span>
+      </div>
+      <div class="stats">
+        <div><div class="k">预算</div><div class="v">¥20,000</div></div>
+        <div><div class="k">已支出</div><div class="v exp">¥14,600</div></div>
+        <div><div class="k">剩余</div><div class="v blue">¥5,400</div></div>
+      </div>
+      <div class="accts"><span class="av">招</span><span class="av">微</span><span class="av">信</span><span class="al">3 账户</span></div>
+    </div>
+
+    <div class="pj-card">
+      <div class="hd">
+        <div class="ic">旅</div>
+        <div class="meta"><b>元旦旅行</b><span class="range">2026-12-20 至 01-03 · 6 笔流水</span></div>
+        <span class="status soon">即将开始</span>
+      </div>
+      <div class="stats">
+        <div><div class="k">预算</div><div class="v">¥3,000</div></div>
+        <div><div class="k">已支出</div><div class="v exp">¥720</div></div>
+        <div><div class="k">剩余</div><div class="v blue">¥2,280</div></div>
+      </div>
+      <div class="accts"><span class="av">微</span><span class="av">招</span><span class="al">2 账户</span></div>
+    </div>
+
+    <div class="pj-card">
+      <div class="hd">
+        <div class="ic">驾</div>
+        <div class="meta"><b>考驾照</b><span class="range">2026-09-01 至 12-20 · 9 笔流水</span></div>
+        <span class="status over">超期</span>
+      </div>
+      <div class="stats">
+        <div><div class="k">预算</div><div class="v">¥1,500</div></div>
+        <div><div class="k">已支出</div><div class="v exp">¥1,560</div></div>
+        <div><div class="k">剩余</div><div class="v" style="color:var(--income)">-¥60</div></div>
+      </div>
+      <div class="accts"><span class="av">支</span><span class="al">1 账户</span></div>
+    </div>
+  </div>
+
+  <div class="pj-fab"><span class="plus">+</span>新建项目</div>
+</div>
+</body>
+</html>

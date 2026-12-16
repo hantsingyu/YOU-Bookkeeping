@@ -1,0 +1,10 @@
+{
+  "name": "project",
+  "version": "0.1.0",
+  "description": "项目管理云函数（增删改 / 流水归集 / 进度追踪 / 归档 / 软删除）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3",
+    "youzhang": "file:../../.."
+  }
+}

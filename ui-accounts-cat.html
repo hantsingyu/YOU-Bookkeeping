@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>账户管理 · C+ 账户分类</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-accounts.css">
+<style>
+  /* 分类分组标题：分类首字浅蓝底 + 名称 + 数量 + 该组小计 */
+  .cat-sec{display:flex;align-items:center;gap:8px;margin:16px 2px 9px}
+  .cat-sec .ci{width:24px;height:24px;border-radius:8px;background:var(--brand-soft);color:var(--brand);font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none}
+  .cat-sec .nm{font-size:13px;font-weight:600;color:var(--ink)}
+  .cat-sec .cnt{font-size:10px;color:var(--ink-mute);margin-left:1px}
+  .cat-sec .sum{margin-left:auto;font-size:11px;color:var(--ink-sub);font-weight:600}
+  .cat-sec .sum.neg{color:var(--ink-sub)}
+  /* 账户行副标题里的金额强调 */
+  .a-info small b{font-weight:600;color:var(--ink-sub)}
+  .a-info small b.neg{color:var(--ink-sub)}
+</style>
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1500px">
+  <div class="topbar">
+    <div class="a-top">
+      <span class="back">‹</span>
+      <span class="ttl">管理账户</span>
+      <span class="op" style="background:var(--brand);color:#fff">完成</span>
+    </div>
+  </div>
+
+  <div class="page" style="padding-bottom:110px">
+    <!-- 净资产汇总（C 紧凑型 + 三栏统计） -->
+    <div class="a-hero" style="padding:16px 20px">
+      <div class="row between" style="align-items:center">
+        <div><div class="lbl">净资产合计</div><div style="font-size:24px;font-weight:700;margin-top:6px">¥ 44,296.70</div></div>
+        <div style="text-align:right"><div class="lbl">共 10 个账户</div><div style="font-size:12px;opacity:.85;margin-top:6px">拖动 = 调整顺序</div></div>
+      </div>
+      <div class="split" style="margin-top:14px;padding-top:12px">
+        <div><div class="k">总资产</div><div class="v">¥46,397</div></div>
+        <div><div class="k">总负债</div><div class="v">¥2,100<small>.30</small></div></div>
+        <div><div class="k">分类</div><div class="v">4<small> 类</small></div></div>
+      </div>
+    </div>
+
+    <!-- 账户类型筛选器（胶囊分段，带各类数量） -->
+    <div class="a-seg" style="margin-top:14px">
+      <span class="on">全部 10</span><span>资产 4</span><span>信用 2</span><span>投资 2</span><span>社保 2</span>
+    </div>
+
+    <!-- ============ 资产账户 ============ -->
+    <div class="cat-sec">
+      <span class="ci">资</span><span class="nm">资产账户</span><span class="cnt">4 个</span>
+      <span class="sum">¥16,174.50</span>
+    </div>
+    <div class="a-list">
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">招</div>
+        <div class="a-info"><b>招商银行</b><small>储蓄卡 · <b>¥12,450.00</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">微</div>
+        <div class="a-info"><b>微信零钱</b><small>现金 · <b>¥1,280.00</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">支</div>
+        <div class="a-info"><b>支付宝</b><small>现金 · <b>¥2,116.00</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">现</div>
+        <div class="a-info"><b>现金</b><small>现金 · <b>¥328.50</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+    </div>
+
+    <!-- ============ 信用账户 ============ -->
+    <div class="cat-sec">
+      <span class="ci">信</span><span class="nm">信用账户</span><span class="cnt">2 个</span>
+      <span class="sum neg">-¥2,100.30</span>
+    </div>
+    <div class="a-list">
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">信</div>
+        <div class="a-info"><b>信用卡</b><small>招商银行 · 账单日20 · <b class="neg">-¥860.30</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">呗</div>
+        <div class="a-info"><b>花呗</b><small>支付宝 · 账单日10 · <b class="neg">-¥1,240.00</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+    </div>
+
+    <!-- ============ 投资账户 ============ -->
+    <div class="cat-sec">
+      <span class="ci">投</span><span class="nm">投资账户</span><span class="cnt">2 个</span>
+      <span class="sum">¥13,942.50</span>
+    </div>
+    <div class="a-list">
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">基</div>
+        <div class="a-info"><b>基金账户</b><small>基金 · 定投 · <b>¥8,642.50</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">证</div>
+        <div class="a-info"><b>证券账户</b><small>股票 · <b>¥5,300.00</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+    </div>
+
+    <!-- ============ 社保账户 ============ -->
+    <div class="cat-sec">
+      <span class="ci">社</span><span class="nm">社保账户</span><span class="cnt">2 个</span>
+      <span class="sum">¥16,280.00</span>
+    </div>
+    <div class="a-list">
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">医</div>
+        <div class="a-info"><b>医疗保险</b><small>职工医保 · <b>¥3,680.00</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="a-row edit">
+        <span class="a-drag">☰</span>
+        <div class="a-ic">公</div>
+        <div class="a-info"><b>住房公积金</b><small>公积金 · <b>¥12,600.00</b></small></div>
+        <div class="a-toggle on"></div>
+      </div>
+    </div>
+
+    <!-- 快捷操作 -->
+    <div class="a-sec"><span>快捷操作</span></div>
+    <div class="a-list" style="padding:4px 16px">
+      <div class="a-row"><span class="a-ic">隐</span><div class="a-info"><b>隐藏账户</b><small>已隐藏 1 个账户</small></div><span class="arrow" style="color:var(--ink-mute);font-size:14px">›</span></div>
+      <div class="a-row"><span class="a-ic">回</span><div class="a-info"><b>回收站</b><small>30 天内软删除可还原</small></div><span class="arrow" style="color:var(--ink-mute);font-size:14px">›</span></div>
+    </div>
+
+    <div class="a-foot">关闭开关即隐藏账户，隐藏后余额不计入净资产合计。分类仅用于归类统计，不影响记账。</div>
+  </div>
+
+  <div class="a-fab"><span class="plus">+</span>新增账户</div>
+</div>
+</body>
+</html>

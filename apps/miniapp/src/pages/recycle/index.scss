@@ -1,0 +1,247 @@
+@import '../../styles/tokens.scss';
+
+.rc-page {
+  min-height: 100vh;
+  background: $bg;
+  padding-bottom: 60rpx;
+}
+
+// —— 自定义顶栏 ——
+.rc-topbar {
+  background: $white;
+}
+.rc-topbar-inner {
+  display: flex;
+  align-items: center;
+  height: 96rpx;
+  padding: 0 32rpx 8rpx;
+}
+.rc-back {
+  width: 80rpx;
+  font-size: 56rpx;
+  line-height: 1;
+  color: $ink;
+}
+.rc-title {
+  flex: 1;
+  text-align: center;
+  font-size: 34rpx;
+  font-weight: 700;
+  color: $ink;
+}
+.rc-empty-op {
+  width: 80rpx;
+  text-align: right;
+  font-size: 28rpx;
+  color: $brand;
+  font-weight: 500;
+  &.off {
+    color: $ink-mute;
+    pointer-events: none;
+  }
+}
+
+.rc-body {
+  padding: 24rpx 28rpx 0;
+}
+
+// —— 说明卡（浅蓝底，微立体）——
+.rc-notice {
+  display: flex;
+  align-items: center;
+  padding: 24rpx;
+  background: $brand-soft;
+  border-radius: $radius-card;
+}
+.rc-notice-ic {
+  width: 72rpx;
+  height: 72rpx;
+  flex: 0 0 72rpx;
+  border-radius: 50%;
+  background: $white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+  text {
+    font-size: 32rpx;
+    color: $brand;
+    font-weight: 700;
+  }
+}
+.rc-notice-tx {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.rc-notice-t {
+  font-size: 28rpx;
+  color: $ink;
+  font-weight: 600;
+}
+.rc-notice-s {
+  font-size: 24rpx;
+  color: $ink-sub;
+  margin-top: 6rpx;
+  line-height: 1.5;
+}
+
+// —— 悬浮胶囊模块筛选 ——
+.rc-seg {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin: 28rpx 0 24rpx;
+  padding: 8rpx;
+  background: $white;
+  border-radius: 999rpx;
+  box-shadow: $shadow-card;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.rc-seg-i {
+  flex: 0 0 auto;
+  padding: 14rpx 30rpx;
+  border-radius: 999rpx;
+  font-size: 26rpx;
+  color: $ink-sub;
+  &.on {
+    background: $brand;
+    color: $white;
+    font-weight: 500;
+    box-shadow: $shadow-float;
+  }
+}
+
+// —— 回收项清单 ——
+.rc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+.rc-card {
+  @include card;
+  padding: 24rpx;
+}
+.rc-row {
+  display: flex;
+  align-items: flex-start;
+}
+.rc-ic {
+  width: 72rpx;
+  height: 72rpx;
+  flex: 0 0 72rpx;
+  border-radius: 20rpx;
+  background: $brand-soft;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+  text {
+    font-size: 32rpx;
+    color: $brand;
+    font-weight: 600;
+  }
+}
+.rc-info {
+  flex: 1;
+  min-width: 0;
+}
+.rc-line1 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+.rc-tag {
+  font-size: 22rpx;
+  color: $brand;
+  background: $brand-soft;
+  padding: 4rpx 14rpx;
+  border-radius: 999rpx;
+}
+.rc-summary {
+  font-size: 28rpx;
+  color: $ink;
+  font-weight: 500;
+  max-width: 100%;
+}
+.rc-meta {
+  display: block;
+  font-size: 24rpx;
+  color: $ink-mute;
+  margin-top: 10rpx;
+}
+
+// —— 操作按钮：次按钮描边胶囊 + 危险文字按钮 ——
+.rc-acts {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  margin-top: 20rpx;
+  padding-top: 20rpx;
+  border-top: 2rpx solid $line;
+}
+.rc-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 64rpx;
+  padding: 0 40rpx;
+  font-size: 26rpx;
+  border-radius: 999rpx;
+  &.ghost {
+    @include capsule-ghost;
+  }
+  &.text-danger {
+    color: $danger;
+    background: transparent;
+    padding: 0 12rpx;
+  }
+  &.disabled {
+    opacity: 0.45;
+    pointer-events: none;
+  }
+}
+
+// —— 空态 ——
+.rc-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120rpx 40rpx;
+}
+.rc-empty-ic {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: $brand-soft;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text {
+    font-size: 56rpx;
+    color: $brand;
+    font-weight: 700;
+  }
+}
+.rc-empty-t {
+  font-size: 30rpx;
+  color: $ink;
+  font-weight: 600;
+  margin-top: 28rpx;
+}
+.rc-empty-s {
+  font-size: 24rpx;
+  color: $ink-mute;
+  margin-top: 12rpx;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.rc-demo-tip {
+  font-size: 22rpx;
+  color: $ink-mute;
+  text-align: center;
+  margin-top: 32rpx;
+}

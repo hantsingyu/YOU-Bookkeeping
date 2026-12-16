@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>险种管理</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-accounts.css">
+<link rel="stylesheet" href="ui-finance.css">
+<link rel="stylesheet" href="ui-policy.css">
+<style>
+  /* 险种管理编辑态：沿用账户 C 版拖动开关，无需额外样式 */
+  .it-row.edit .f-ic{background:var(--brand-soft)}
+</style>
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1050px">
+  <div class="topbar">
+    <div class="a-top">
+      <span class="back">‹</span>
+      <span class="ttl">险种管理</span>
+      <span class="op" style="background:var(--brand);color:#fff">完成</span>
+    </div>
+  </div>
+
+  <div class="page" style="padding-bottom:110px">
+    <div class="note">默认险种可直接修改；支持自定义、排序、启停。删除后进入回收站，30 天内可恢复。</div>
+
+    <div class="a-sec"><span>我的险种</span><em>共 6 个 · 启用 5</em></div>
+    <div class="f-list">
+      <div class="f-row edit it-row">
+        <span class="a-drag">☰</span>
+        <div class="f-ic">健</div>
+        <div class="f-info"><b>健康险</b><small>默认 · 百万医疗险等 2 份</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="f-row edit it-row">
+        <span class="a-drag">☰</span>
+        <div class="f-ic">意</div>
+        <div class="f-info"><b>意外险</b><small>默认 · 综合意外险 1 份</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="f-row edit it-row">
+        <span class="a-drag">☰</span>
+        <div class="f-ic">车</div>
+        <div class="f-info"><b>车险</b><small>默认 · 机动车保险 1 份</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="f-row edit it-row">
+        <span class="a-drag">☰</span>
+        <div class="f-ic">寿</div>
+        <div class="f-info"><b>寿险</b><small>默认 · 定期寿险 1 份</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="f-row edit it-row">
+        <span class="a-drag">☰</span>
+        <div class="f-ic">财</div>
+        <div class="f-info"><b>财产险</b><small>默认 · 暂无保单</small></div>
+        <div class="a-toggle on"></div>
+      </div>
+      <div class="f-row edit it-row">
+        <span class="a-drag">☰</span>
+        <div class="f-ic">教</div>
+        <div class="f-info"><b>教育金</b><small>自定义 · 暂无保单</small></div>
+        <div class="a-toggle"></div>
+      </div>
+    </div>
+
+    <div class="a-sec"><span>说明</span></div>
+    <div class="card" style="font-size:12px;color:var(--ink-sub);line-height:1.8">
+      拖动 <b style="color:var(--ink)">☰</b> 调整顺序；开关控制险种启用状态。<br>
+      已关联保单的险种不可删除，需先迁移保单。<br>
+      险种仅用于归类统计，不影响保单权益。
+    </div>
+
+    <div class="a-foot">默认种子：健康 / 意外 / 车险 / 寿险 / 财产，均可自定义修改。</div>
+  </div>
+
+  <div class="a-fab"><span class="plus">+</span>新增险种</div>
+</div>
+</body>
+</html>

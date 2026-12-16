@@ -13,7 +13,7 @@ export default defineConfig(async (merge, { command }) => {
       828: 1.81 / 2
     },
     sourceRoot: 'src',
-    outputRoot: 'dist',
+    outputRoot: process.env.TARO_OUTPUT_ROOT || 'dist',
     plugins: [
       '@tarojs/plugin-framework-react',
       '@tarojs/plugin-platform-weapp'

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>预算管理 · C 编辑管理态</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-budget.css">
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1180px">
+  <div class="topbar">
+    <div class="bg-top">
+      <span class="back">‹</span>
+      <span class="ttl">预算管理</span>
+      <span class="op" style="background:var(--brand);color:#fff">完成</span>
+    </div>
+  </div>
+
+  <div class="page" style="padding-bottom:110px">
+    <!-- 周期分段 -->
+    <div class="bg-period">
+      <span class="on">本月</span><span>本年</span><span>自定义</span>
+    </div>
+
+    <!-- 全选行 -->
+    <div class="bg-selall"><span class="bg-check on">✓</span><span>全选（已选 6 项）</span></div>
+
+    <!-- 编辑态预算清单 -->
+    <div class="bg-card edit">
+      <div class="hd">
+        <span class="bg-drag">⠿</span>
+        <span class="bg-check on">✓</span>
+        <div class="meta"><b>餐饮</b><small>月度 · ¥2,860 / ¥4,000 · 72%</small></div>
+      </div>
+    </div>
+    <div class="bg-card edit">
+      <div class="hd">
+        <span class="bg-drag">⠿</span>
+        <span class="bg-check on">✓</span>
+        <div class="meta"><b>居住</b><small>月度 · ¥1,680 / ¥2,000 · 84%</small></div>
+      </div>
+    </div>
+    <div class="bg-card edit">
+      <div class="hd">
+        <span class="bg-drag">⠿</span>
+        <span class="bg-check on">✓</span>
+        <div class="meta"><b>交通</b><small>月度 · ¥320 / ¥800 · 40%</small></div>
+      </div>
+    </div>
+    <div class="bg-card edit">
+      <div class="hd">
+        <span class="bg-drag">⠿</span>
+        <span class="bg-check on">✓</span>
+        <div class="meta"><b>娱乐</b><small>月度 · ¥560 / ¥500 · 112% 超支</small></div>
+      </div>
+    </div>
+    <div class="bg-card edit">
+      <div class="hd">
+        <span class="bg-drag">⠿</span>
+        <span class="bg-check on">✓</span>
+        <div class="meta"><b>日用</b><small>月度 · ¥860 / ¥800 · 108% 超支</small></div>
+      </div>
+    </div>
+    <div class="bg-card edit">
+      <div class="hd">
+        <span class="bg-drag">⠿</span>
+        <span class="bg-check on">✓</span>
+        <div class="meta"><b>旅行基金</b><small>自定义 · ¥720 / ¥3,000 · 24%</small></div>
+      </div>
+    </div>
+
+    <div class="bg-note">提示：拖动 ⠿ 可调整预算顺序；勾选后可在底部批量操作。删除的预算将移入回收站，30 天内可还原。</div>
+  </div>
+
+  <div class="bg-batch">
+    <div class="bt danger">删除</div>
+    <div class="bt">改额度</div>
+    <div class="bt primary">新建预算</div>
+  </div>
+</div>
+</body>
+</html>

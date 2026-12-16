@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>预算管理 · A 分类预算清单式</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-budget.css">
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1300px">
+  <div class="topbar">
+    <div class="bg-top">
+      <span class="back">‹</span>
+      <span class="ttl">预算管理</span>
+      <span class="op">管理</span>
+    </div>
+  </div>
+
+  <div class="page" style="padding-bottom:100px">
+    <!-- 周期分段 -->
+    <div class="bg-period">
+      <span class="on">本月</span><span>本年</span><span>自定义</span>
+    </div>
+
+    <!-- 蓝色总览 Hero -->
+    <div class="bg-hero">
+      <div class="lbl"><span class="dot"></span>本月预算总额</div>
+      <div class="big">¥8,000<small>.00</small></div>
+      <div class="sub">2026年12月 · 共 6 项预算</div>
+      <div class="track"><i style="width:64%"></i></div>
+      <div class="track-txt"><span>已用 ¥5,120</span><span>剩余 ¥2,880</span></div>
+      <div class="split">
+        <div><div class="k">总收入预算</div><div class="v lightred">¥12,000</div></div>
+        <div><div class="k">已用</div><div class="v">¥5,120</div></div>
+        <div><div class="k">剩余额度</div><div class="v">¥2,880</div></div>
+      </div>
+    </div>
+
+    <!-- 超支预警条 -->
+    <div class="bg-alert">
+      <div class="ai">!</div>
+      <div class="at"><b>2 项预算超支</b> · 娱乐、日用已超过设定额度，建议调整</div>
+      <span class="arrow">›</span>
+    </div>
+
+    <!-- 状态图例 -->
+    <div class="bg-legend">
+      <span><i class="sw b"></i>正常</span>
+      <span><i class="sw o"></i>接近上限</span>
+      <span><i class="sw r"></i>已超支</span>
+    </div>
+
+    <!-- 预算清单 -->
+    <div class="bg-sec"><div class="h">分类预算 <small>6 项</small></div><span class="more">查看全部 ›</span></div>
+
+    <div class="bg-card">
+      <div class="hd">
+        <div class="ic">餐</div>
+        <div class="meta"><b>餐饮</b><small>支出预算 · 月度</small><span class="lim">限定分类：餐饮</span></div>
+        <div class="amt"><span class="used">¥2,860<em>.00</em></span><span class="tot">/ ¥4,000.00</span><span class="rest ok">余 ¥1,140</span></div>
+      </div>
+      <div class="pr"><div class="track"><i style="width:71.5%"></i></div><span class="pct">72%</span></div>
+      <div class="foot"><span class="days">12-01 至 12-31 · 剩 15 天</span><span class="badge ok">正常</span></div>
+    </div>
+
+    <div class="bg-card">
+      <div class="hd">
+        <div class="ic">居</div>
+        <div class="meta"><b>居住</b><small>支出预算 · 月度</small><span class="lim">限定分类：居住</span></div>
+        <div class="amt"><span class="used">¥1,680<em>.00</em></span><span class="tot">/ ¥2,000.00</span><span class="rest ok">余 ¥320</span></div>
+      </div>
+      <div class="pr"><div class="track"><i style="width:84%"></i></div><span class="pct warn">84%</span></div>
+      <div class="foot"><span class="days">12-01 至 12-31 · 剩 15 天</span><span class="badge warn">接近上限</span></div>
+    </div>
+
+    <div class="bg-card">
+      <div class="hd">
+        <div class="ic">行</div>
+        <div class="meta"><b>交通</b><small>支出预算 · 月度</small><span class="lim">限定分类：交通</span></div>
+        <div class="amt"><span class="used">¥320<em>.00</em></span><span class="tot">/ ¥800.00</span><span class="rest ok">余 ¥480</span></div>
+      </div>
+      <div class="pr"><div class="track"><i style="width:40%"></i></div><span class="pct">40%</span></div>
+      <div class="foot"><span class="days">12-01 至 12-31 · 剩 15 天</span><span class="badge ok">正常</span></div>
+    </div>
+
+    <div class="bg-card">
+      <div class="hd">
+        <div class="ic">娱</div>
+        <div class="meta"><b>娱乐</b><small>支出预算 · 月度</small><span class="lim">限定分类：娱乐</span></div>
+        <div class="amt"><span class="used">¥560<em>.00</em></span><span class="tot">/ ¥500.00</span><span class="rest over">超 ¥60</span></div>
+      </div>
+      <div class="pr"><div class="track"><i class="over" style="width:100%"></i></div><span class="pct over">112%</span></div>
+      <div class="foot"><span class="days">12-01 至 12-31 · 剩 15 天</span><span class="badge over">已超支</span></div>
+    </div>
+
+    <!-- 快捷工具 -->
+    <div class="bg-sec"><div class="h">更多功能</div></div>
+    <div class="bg-mgr">
+      <div class="m"><div class="ic">续</div><b>周期续期</b><small>自动结转</small></div>
+      <div class="m"><div class="ic">警</div><b>预警设置</b><small>阈值提醒</small></div>
+      <div class="m"><div class="ic">回</div><b>回收站</b><small>30天可还原</small></div>
+    </div>
+  </div>
+
+  <div class="bg-fab"><span class="plus">+</span>新建预算</div>
+</div>
+</body>
+</html>

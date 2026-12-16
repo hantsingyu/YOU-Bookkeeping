@@ -1,0 +1,10 @@
+{
+  "name": "budget",
+  "version": "0.1.0",
+  "description": "预算管理云函数（增删改 / 流水驱动进度 / 超支预警 / 周期续期 / 软删除）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3",
+    "youzhang": "file:../../.."
+  }
+}

@@ -31,7 +31,7 @@ if (!fs.existsSync(coreDist)) {
 }
 
 // 需要部署的业务云函数（shared 不是独立云函数，仅作为公共库被打包进去）
-const functions = ['auth', 'bill', 'account']
+const functions = ['auth', 'bill', 'account', 'category', 'budget', 'project', 'finance', 'recycle-bin']
 
 function copyDir(src, dest) {
   if (fs.existsSync(dest)) fs.rmSync(dest, { recursive: true, force: true })

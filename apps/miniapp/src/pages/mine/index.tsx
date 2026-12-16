@@ -15,15 +15,15 @@ type MenuItem = {
 /** 三个并排管理盒 */
 const QUICK_BOXES: MenuItem[] = [
   { icon: '账', title: '账户管理', url: '/pages/accounts/index' },
-  { icon: '分', title: '分类管理' },
-  { icon: '流', title: '流水管理' }
+  { icon: '分', title: '分类管理', url: '/pages/categories/index' },
+  { icon: '流', title: '流水管理', url: '/pages/bills/index' }
 ]
 
 /** 记账工具（无栏名，并入首屏清单） */
 const TOOL_ITEMS: MenuItem[] = [
-  { icon: '理', title: '理财保险', sub: '理财产品 · 保单' },
-  { icon: '预', title: '预算管理', sub: '预算续期 · 执行提醒' },
-  { icon: '项', title: '项目管理', sub: '项目收支独立核算' },
+  { icon: '理', title: '理财保险', sub: '理财产品 · 保单', url: '/pages/finance/index' },
+  { icon: '预', title: '预算管理', sub: '预算续期 · 执行提醒', url: '/pages/budget/index' },
+  { icon: '项', title: '项目管理', sub: '项目收支独立核算', url: '/pages/project/index' },
   { icon: '票', title: '票夹管理', sub: 'OCR识别 · 票据归档' },
   { icon: '倒', title: '倒数日', sub: '农历 · 多级提醒 · 心意筹备' }
 ]
@@ -31,7 +31,7 @@ const TOOL_ITEMS: MenuItem[] = [
 /** 数据安全 */
 const DATA_ITEMS: MenuItem[] = [
   { icon: '数', title: '数据管理', sub: '备份 · 恢复 · 导入 · 导出 · 体检' },
-  { icon: '回', title: '回收站', sub: '30 天内软删除恢复' }
+  { icon: '回', title: '回收站', sub: '30 天内软删除恢复', url: '/pages/recycle/index' }
 ]
 
 /** 系统 */

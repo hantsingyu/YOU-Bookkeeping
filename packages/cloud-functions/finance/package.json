@@ -1,0 +1,10 @@
+{
+  "name": "finance",
+  "version": "0.1.0",
+  "description": "理财保险中心云函数（理财产品/保单 + 类别/险种自定义 + 持仓更新 + 收益测算 + 转流水 + 软删除）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3",
+    "youzhang": "file:../../.."
+  }
+}

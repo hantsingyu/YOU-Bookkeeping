@@ -1,0 +1,127 @@
+/* 预算管理设计稿：蓝白纯色 / 胶囊 / 微立体卡片 / 极简单色文字图标 —— 三版共用 */
+
+/* —— 子页顶栏（返回 + 标题 + 管理）—— */
+.bg-top{display:flex;align-items:center;gap:10px}
+.bg-top .back{width:26px;height:26px;color:var(--ink);flex:none;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1}
+.bg-top .ttl{font-size:17px;font-weight:700;letter-spacing:.5px;flex:1}
+.bg-top .op{font-size:12px;color:var(--brand);font-weight:600;background:var(--brand-soft);border-radius:999px;padding:7px 13px}
+
+/* —— 周期分段（本月/本年/自定义）—— */
+.bg-period{display:flex;padding:3px;background:#fff;border:1.5px solid var(--brand);border-radius:999px;gap:2px;margin-bottom:12px}
+.bg-period span{flex:1;text-align:center;padding:8px 0;border-radius:999px;font-size:12px;color:var(--ink-sub)}
+.bg-period span.on{background:var(--brand);color:#fff;font-weight:600}
+
+/* —— 蓝色总览 Hero —— */
+.bg-hero{background:var(--brand);color:#fff;border-radius:18px;box-shadow:var(--sd-float);padding:20px;margin-bottom:12px}
+.bg-hero .lbl{font-size:12px;opacity:.86;display:flex;align-items:center;gap:6px}
+.bg-hero .lbl .dot{width:6px;height:6px;border-radius:50%;background:#cfe0ff}
+.bg-hero .big{font-size:30px;font-weight:700;margin-top:8px;letter-spacing:.5px}
+.bg-hero .big small{font-size:15px;font-weight:500;opacity:.85}
+.bg-hero .sub{font-size:11px;opacity:.82;margin-top:5px}
+.bg-hero .split{display:flex;margin-top:15px;padding-top:13px;border-top:1px solid rgba(255,255,255,.28);text-align:center}
+.bg-hero .split>div{flex:1}
+.bg-hero .split>div+div{border-left:1px solid rgba(255,255,255,.28)}
+.bg-hero .split .k{font-size:11px;opacity:.82}
+.bg-hero .split .v{font-size:15px;font-weight:600;margin-top:4px}
+.bg-hero .split .v.lightred{color:#ffd7d4}
+
+/* —— 整体执行进度条（Hero 内，剩余额度）—— */
+.bg-hero .track{height:7px;background:rgba(255,255,255,.28);border-radius:999px;margin-top:14px;overflow:hidden}
+.bg-hero .track>i{display:block;height:100%;background:#fff;border-radius:999px}
+.bg-hero .track-txt{display:flex;justify-content:space-between;font-size:10px;opacity:.85;margin-top:6px}
+
+/* —— 预警提示条 —— */
+.bg-alert{display:flex;align-items:center;gap:8px;background:#fff7e6;border:1px solid #ffe0a3;border-radius:14px;padding:10px 12px;margin-bottom:12px;box-shadow:var(--sd)}
+.bg-alert .ai{width:24px;height:24px;border-radius:8px;background:#fff0cf;color:#b8860b;display:flex;align-items:center;justify-content:center;flex:none;font-size:13px;font-weight:700}
+.bg-alert .at{flex:1;font-size:11px;color:#b8860b;line-height:1.4}
+.bg-alert .at b{font-weight:700}
+.bg-alert .arrow{font-size:16px;color:#b8860b}
+
+/* —— 分区标题 —— */
+.bg-sec{display:flex;justify-content:space-between;align-items:baseline;margin:2px 2px 9px}
+.bg-sec .h{font-size:13px;font-weight:600;color:var(--ink)}
+.bg-sec .h small{font-size:10px;font-weight:400;color:var(--ink-mute);margin-left:6px}
+.bg-sec .more{font-size:11px;color:var(--brand);font-weight:600}
+
+/* —— 预算卡片（白底微立体）—— */
+.bg-card{background:#fff;border-radius:18px;box-shadow:var(--sd);padding:14px 15px;margin-bottom:11px}
+.bg-card .hd{display:flex;align-items:center;gap:11px}
+.bg-card .ic{width:38px;height:38px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;flex:none;font-size:15px;font-weight:600}
+.bg-card .meta{flex:1;min-width:0}
+.bg-card .meta b{font-size:14px;font-weight:600;display:block}
+.bg-card .meta small{font-size:10px;color:var(--ink-mute);display:block;margin-top:3px}
+.bg-card .meta .lim{display:inline-block;font-size:9px;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:2px 8px;margin-top:5px;font-weight:600}
+.bg-card .amt{text-align:right;white-space:nowrap}
+.bg-card .amt .used{font-size:15px;font-weight:700;color:var(--expense);display:block}
+.bg-card .amt .used em{font-style:normal;font-size:11px;font-weight:500;color:var(--ink-mute)}
+.bg-card .amt .tot{font-size:10px;color:var(--ink-mute);display:block;margin-top:3px}
+.bg-card .amt .rest{font-size:10px;display:block;margin-top:3px;font-weight:600}
+.bg-card .amt .rest.ok{color:var(--brand)}
+.bg-card .amt .rest.warn{color:#b8860b}
+.bg-card .amt .rest.over{color:var(--income)}
+.bg-card .pr{margin-top:11px;display:flex;align-items:center;gap:9px}
+.bg-card .track{flex:1;height:7px;background:var(--line);border-radius:999px;overflow:hidden}
+.bg-card .track>i{display:block;height:100%;border-radius:999px;background:var(--brand)}
+.bg-card .track>i.warn{background:#f5a623}
+.bg-card .track>i.over{background:var(--income)}
+.bg-card .pct{font-size:11px;font-weight:700;width:34px;text-align:right;color:var(--brand)}
+.bg-card .pct.warn{color:#b8860b}
+.bg-card .pct.over{color:var(--income)}
+.bg-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+.bg-card .foot .days{font-size:10px;color:var(--ink-mute)}
+.bg-card .foot .badge{font-size:9px;border-radius:999px;padding:3px 9px;font-weight:600}
+.bg-card .foot .badge.ok{background:var(--brand-soft);color:var(--brand)}
+.bg-card .foot .badge.warn{background:#fff0cf;color:#b8860b}
+.bg-card .foot .badge.over{background:#fde8e7;color:var(--income)}
+
+/* —— 环形执行总览（B 版）—— */
+.bg-ring-wrap{display:flex;align-items:center;justify-content:center;gap:22px;padding:6px 0 2px}
+.bg-ring{width:132px;height:132px;flex:none;position:relative}
+.bg-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.bg-ring .ctr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.bg-ring .ctr b{font-size:27px;font-weight:700;color:var(--ink)}
+.bg-ring .ctr b small{font-size:13px}
+.bg-ring .ctr span{font-size:10px;color:var(--ink-mute);margin-top:1px}
+.bg-ring-legend{flex:1;display:flex;flex-direction:column;gap:10px}
+.bg-ring-legend .lg{display:flex;align-items:center;gap:7px;font-size:11px}
+.bg-ring-legend .lg .sw{width:9px;height:9px;border-radius:3px;flex:none}
+.bg-ring-legend .lg .sw.b{background:var(--brand)}
+.bg-ring-legend .lg .sw.o{background:#f5a623}
+.bg-ring-legend .lg .sw.r{background:var(--income)}
+.bg-ring-legend .lg .sw.g{background:var(--line)}
+.bg-ring-legend .lg .lt{color:var(--ink-sub);flex:1}
+.bg-ring-legend .lg .lv{font-weight:700;color:var(--ink)}
+
+/* —— 状态图例（A/C 版顶部小条）—— */
+.bg-legend{display:flex;gap:14px;margin:0 2px 10px;font-size:10px;color:var(--ink-mute)}
+.bg-legend span{display:inline-flex;align-items:center;gap:5px}
+.bg-legend .sw{width:8px;height:8px;border-radius:3px}
+.bg-legend .sw.b{background:var(--brand)}
+.bg-legend .sw.o{background:#f5a623}
+.bg-legend .sw.r{background:var(--income)}
+
+/* —— 快捷工具三宫格 —— */
+.bg-mgr{display:flex;gap:10px;margin-top:14px}
+.bg-mgr .m{flex:1;background:#fff;border-radius:16px;box-shadow:var(--sd);padding:12px 8px;text-align:center}
+.bg-mgr .m .ic{width:30px;height:30px;border-radius:10px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;margin:0 auto 7px;font-size:13px;font-weight:600}
+.bg-mgr .m b{font-size:12px;font-weight:600;display:block}
+.bg-mgr .m small{font-size:9px;color:var(--ink-mute);display:block;margin-top:2px}
+
+/* —— 悬浮新增预算按钮 —— */
+.bg-fab{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;background:var(--brand);color:#fff;border-radius:999px;box-shadow:var(--sd-float);padding:13px 0;width:calc(100% - 72px);text-align:center;font-size:14px;font-weight:600;white-space:nowrap}
+.bg-fab .plus{display:inline;width:auto;height:auto;background:transparent;box-shadow:none;border-radius:0;padding:0;margin:0 4px 0 0;font-size:18px;font-weight:300;line-height:1}
+
+/* —— 编辑管理态（C 版）—— */
+.bg-card.edit .ic{display:none}
+.bg-check{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--ink-mute);flex:none;display:flex;align-items:center;justify-content:center}
+.bg-check.on{background:var(--brand);border-color:var(--brand);color:#fff;font-size:12px}
+.bg-selall{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--ink-sub);padding:2px 2px 6px}
+.bg-selall .bg-check{width:18px;height:18px}
+.bg-drag{font-size:17px;color:var(--ink-mute);letter-spacing:1px;flex:none;cursor:grab}
+.bg-batch{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;width:calc(100% - 72px);background:#fff;border-radius:999px;box-shadow:var(--sd-float);display:flex;padding:6px;gap:6px}
+.bg-batch .bt{flex:1;text-align:center;padding:9px 0;border-radius:999px;font-size:12px;color:var(--ink-sub);font-weight:600}
+.bg-batch .bt.danger{background:var(--income);color:#fff}
+.bg-batch .bt.primary{background:var(--brand);color:#fff}
+
+/* —— 说明 —— */
+.bg-note{background:var(--brand-soft);color:var(--brand);border-radius:12px;padding:10px 12px;font-size:11px;margin-top:12px;line-height:1.5}

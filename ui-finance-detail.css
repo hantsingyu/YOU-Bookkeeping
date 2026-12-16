@@ -1,0 +1,51 @@
+/* 产品详情 & 理财类别管理设计稿：蓝白纯色 / 胶囊 / 微立体卡片 / 极简文字首字图标 */
+
+/* —— 详情页 Hero —— */
+.fd-hero{background:var(--brand);color:#fff;border-radius:18px;box-shadow:var(--sd-float);padding:18px 20px;margin-bottom:14px}
+.fd-hero .nm{font-size:18px;font-weight:700}
+.fd-hero .sb{font-size:11px;opacity:.85;margin-top:5px}
+.fd-hero .badge{font-size:11px;font-weight:600;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.16);border-radius:999px;padding:4px 12px;white-space:nowrap}
+.fd-hero .albl{font-size:11px;opacity:.82;margin-top:18px}
+.fd-hero .amt{font-size:30px;font-weight:700;margin-top:4px;letter-spacing:.5px}
+.fd-hero .asub{font-size:11px;opacity:.85;margin-top:6px}
+.fd-hero .asub b{font-weight:600}
+.fd-hero .split{display:flex;margin-top:16px;padding-top:13px;border-top:1px solid rgba(255,255,255,.28);text-align:center}
+.fd-hero .split>div{flex:1}
+.fd-hero .split>div+div{border-left:1px solid rgba(255,255,255,.28)}
+.fd-hero .split .k{font-size:11px;opacity:.82}
+.fd-hero .split .v{font-size:13px;font-weight:600;margin-top:4px}
+
+/* —— 信息行卡 —— */
+.fd-info{background:#fff;border-radius:18px;box-shadow:var(--sd);padding:4px 16px}
+.fd-info .li{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.fd-info .li:last-child{border-bottom:none}
+.fd-info .li .k{font-size:12px;color:var(--ink-mute)}
+.fd-info .li .v{font-size:13px;font-weight:500;color:var(--ink)}
+
+/* —— 收益测算多口径 —— */
+.fd-calcs{display:flex;gap:8px}
+.fd-calc{flex:1;background:var(--bg);border-radius:12px;padding:11px 6px;text-align:center}
+.fd-calc.on{background:var(--brand-soft)}
+.fd-calc .m{font-size:11px;color:var(--ink-sub)}
+.fd-calc .v{font-size:14px;font-weight:700;margin-top:5px;color:var(--ink)}
+.fd-calc.on .v{color:var(--brand)}
+.fd-calc .tick{font-size:9px;color:var(--brand);margin-top:4px;font-weight:600}
+
+/* —— 持仓更新历史行 —— */
+.fd-hist{display:flex;align-items:center;gap:11px;padding:10px 0;border-bottom:1px solid var(--line)}
+.fd-hist:last-child{border-bottom:none}
+.fd-hist .dot{width:8px;height:8px;border-radius:50%;background:var(--brand);flex:none}
+.fd-hist .d{flex:1}
+.fd-hist .d b{font-size:12px;font-weight:600;display:block}
+.fd-hist .d small{font-size:10px;color:var(--ink-mute);display:block;margin-top:2px}
+.fd-hist .v{font-size:13px;font-weight:600;white-space:nowrap}
+
+/* —— 卡片底部操作 —— */
+.fd-act{font-size:12px;color:var(--brand);font-weight:600;text-align:right;margin-top:10px}
+
+/* —— 说明文字 —— */
+.fd-hint{font-size:11px;color:var(--ink-mute);margin-top:10px;line-height:1.5}
+
+/* —— 金额语义色 —— */
+.income{color:var(--income)}
+.expense{color:var(--ink)}

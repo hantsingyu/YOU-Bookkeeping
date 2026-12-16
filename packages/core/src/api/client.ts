@@ -12,7 +12,15 @@ import type {
   BackupRecord,
   ReportSummary,
   ListQuery,
-  Paginated
+  Paginated,
+  Budget,
+  Project,
+  FinanceProduct,
+  FinanceCategory,
+  FinanceSummary,
+  HoldingUpdate,
+  YieldProjection,
+  YieldMethod
 } from '../types'
 import { ERROR_CODE } from '../config/constants'
 import type { TrendGranularity } from '../domain/report'
@@ -91,6 +99,10 @@ export class CategoryApi {
   remove(id: string): Promise<void> {
     return this.client.call('category', { action: 'remove', id } as Action)
   }
+  /** 批量排序：items 为 [{id, order}] */
+  reorder(items: { id: string; order: number }[]): Promise<{ updated: number }> {
+    return this.client.call('category', { action: 'reorder', items } as Action)
+  }
 }
 
 export class BillApi {
@@ -106,6 +118,114 @@ export class BillApi {
   }
   remove(id: string): Promise<void> {
     return this.client.call('bill', { action: 'remove', id } as Action)
+  }
+}
+
+export class BudgetApi {
+  constructor(private client: ApiClient) {}
+  /** 列表：云函数按流水实时计算 used/remaining/percent */
+  list(query: ListQuery = {}): Promise<Budget[]> {
+    return this.client.call('budget', { action: 'list', ...query } as Action)
+  }
+  create(data: Partial<Budget>): Promise<Budget> {
+    return this.client.call('budget', { action: 'create', data } as Action)
+  }
+  update(id: string, data: Partial<Budget>): Promise<Budget> {
+    return this.client.call('budget', { action: 'update', id, data } as Action)
+  }
+  remove(id: string): Promise<void> {
+    return this.client.call('budget', { action: 'remove', id } as Action)
+  }
+  /** 周期自动续期：把已结束的周期顺延到下一个周期 */
+  renew(): Promise<{ renewed: number }> {
+    return this.client.call('budget', { action: 'renew' } as Action)
+  }
+}
+
+export class ProjectApi {
+  constructor(private client: ApiClient) {}
+  /** 列表：云函数按归集流水实时计算 spent/billCount/status */
+  list(query: ListQuery = {}): Promise<Project[]> {
+    return this.client.call('project', { action: 'list', ...query } as Action)
+  }
+  create(data: Partial<Project>): Promise<Project> {
+    return this.client.call('project', { action: 'create', data } as Action)
+  }
+  update(id: string, data: Partial<Project>): Promise<Project> {
+    return this.client.call('project', { action: 'update', id, data } as Action)
+  }
+  remove(id: string): Promise<void> {
+    return this.client.call('project', { action: 'remove', id } as Action)
+  }
+  /** 归档（软归档，仍可查报表） */
+  archive(id: string, archived = true): Promise<Project> {
+    return this.client.call('project', { action: 'archive', id, archived } as Action)
+  }
+}
+
+/** 理财保险中心 API（产品/保单 + 类别/险种 + 持仓历史） */
+export class FinanceApi {
+  constructor(private client: ApiClient) {}
+
+  /** 初始化默认类别种子（理财类别 + 险种），幂等 */
+  initDefaults(): Promise<{ created: number }> {
+    return this.client.call('finance', { action: 'initDefaults' } as Action)
+  }
+
+  /** 类别/险种列表：scope='finance' 理财类别，'insurance' 险种 */
+  listCategories(scope?: 'finance' | 'insurance'): Promise<FinanceCategory[]> {
+    return this.client.call('finance', { action: 'categoryList', scope } as Action)
+  }
+  createCategory(data: Partial<FinanceCategory>): Promise<FinanceCategory> {
+    return this.client.call('finance', { action: 'categoryCreate', data } as Action)
+  }
+  updateCategory(id: string, data: Partial<FinanceCategory>): Promise<FinanceCategory> {
+    return this.client.call('finance', { action: 'categoryUpdate', id, data } as Action)
+  }
+  reorderCategories(items: { id: string; order: number }[]): Promise<{ updated: number }> {
+    return this.client.call('finance', { action: 'categoryReorder', items } as Action)
+  }
+  removeCategory(id: string): Promise<void> {
+    return this.client.call('finance', { action: 'categoryRemove', id } as Action)
+  }
+
+  /** 产品/保单列表：kind='investment' 理财，'insurance' 保单 */
+  list(query: ListQuery = {}): Promise<FinanceProduct[]> {
+    return this.client.call('finance', { action: 'list', ...query } as Action)
+  }
+  create(data: Partial<FinanceProduct>): Promise<FinanceProduct> {
+    return this.client.call('finance', { action: 'create', data } as Action)
+  }
+  update(id: string, data: Partial<FinanceProduct>): Promise<FinanceProduct> {
+    return this.client.call('finance', { action: 'update', id, data } as Action)
+  }
+  remove(id: string): Promise<void> {
+    return this.client.call('finance', { action: 'remove', id } as Action)
+  }
+
+  /** 汇总统计（Hero）：按 kind */
+  summary(kind: 'investment' | 'insurance'): Promise<FinanceSummary> {
+    return this.client.call('finance', { action: 'summary', kind } as Action)
+  }
+
+  /** 持仓金额变动历史 */
+  listUpdates(productId: string): Promise<HoldingUpdate[]> {
+    return this.client.call('finance', { action: 'updateList', productId } as Action)
+  }
+  addUpdate(data: Partial<HoldingUpdate>): Promise<HoldingUpdate> {
+    return this.client.call('finance', { action: 'updateAdd', data } as Action)
+  }
+
+  /** 收益测算（多口径），端侧也可直接用内核 projectYield；此处供云侧复用 */
+  projectYield(
+    principal: string,
+    annualRate: string,
+    years: number,
+    method: YieldMethod
+  ): Promise<YieldProjection> {
+    return this.client.call('finance', {
+      action: 'projectYield', principal, annualRate, years, method
+    } as Action)
   }
 }
 
@@ -140,6 +260,10 @@ export class RecycleApi {
   purge(id: string): Promise<void> {
     return this.client.call('recycle-bin', { action: 'purge', id } as Action)
   }
+  /** 清空回收站：物理移除当前用户全部回收项 */
+  empty(): Promise<{ removed: number }> {
+    return this.client.call('recycle-bin', { action: 'empty' } as Action)
+  }
 }
 
 /** 一次性构造全部模块 API，挂到内核实例上 */
@@ -148,6 +272,9 @@ export function createModuleApis(client: ApiClient) {
     account: new AccountApi(client),
     category: new CategoryApi(client),
     bill: new BillApi(client),
+    budget: new BudgetApi(client),
+    project: new ProjectApi(client),
+    finance: new FinanceApi(client),
     report: new ReportApi(client),
     backup: new BackupApi(client),
     recycle: new RecycleApi(client)

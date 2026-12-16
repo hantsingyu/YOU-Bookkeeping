@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>流水管理 · C 批量管理编辑态</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-bills.css">
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1200px">
+  <div class="topbar">
+    <div class="bl-top">
+      <span class="back">‹</span>
+      <span class="ttl">流水管理</span>
+      <span class="op">完成</span>
+    </div>
+  </div>
+
+  <div class="page" style="padding-bottom:110px">
+    <!-- 搜索 -->
+    <div class="bl-search">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></span>
+      <span>搜索备注 · 分类 · 金额</span>
+    </div>
+
+    <!-- 类型分段 -->
+    <div class="bl-seg">
+      <span class="on">全部</span><span>支出</span><span>收入</span><span>转账</span>
+    </div>
+
+    <!-- 全选 -->
+    <div class="bl-selall"><span class="bl-check on">✓</span><span>全选</span><span style="margin-left:auto;color:var(--ink-mute)">已选 3 笔</span></div>
+
+    <!-- 今天 -->
+    <div class="bl-day"><div class="d">今天 <small>12-16 周三</small></div></div>
+    <div class="bl-list">
+      <div class="bl-row edit">
+        <span class="bl-check on">✓</span>
+        <div class="bl-info"><b>餐饮<span class="bl-badge">午餐</span></b><small>微信零钱 · 公司楼下食堂 · 12:30</small></div>
+        <div class="bl-amt"><span class="v exp">-¥38.00</span></div>
+      </div>
+      <div class="bl-row edit">
+        <span class="bl-check"></span>
+        <div class="bl-info"><b>交通</b><small>微信零钱 · 地铁 · 09:12</small></div>
+        <div class="bl-amt"><span class="v exp">-¥6.00</span></div>
+      </div>
+      <div class="bl-row edit">
+        <span class="bl-check on">✓</span>
+        <div class="bl-info"><b>转账</b><small>招行 → 支付宝 · 生活费 · 08:40</small></div>
+        <div class="bl-amt"><span class="v trans">¥500.00</span></div>
+      </div>
+    </div>
+
+    <!-- 昨天 -->
+    <div class="bl-day"><div class="d">昨天 <small>12-15 周二</small></div></div>
+    <div class="bl-list">
+      <div class="bl-row edit">
+        <span class="bl-check"></span>
+        <div class="bl-info"><b>购物</b><small>招商银行 · 冬季外套 · 20:15</small></div>
+        <div class="bl-amt"><span class="v exp">-¥899.00</span></div>
+      </div>
+      <div class="bl-row edit">
+        <span class="bl-check on">✓</span>
+        <div class="bl-info"><b>居住</b><small>招行 · 12月房租 · 10:00</small></div>
+        <div class="bl-amt"><span class="v exp">-¥1,200.00</span></div>
+      </div>
+      <div class="bl-row edit">
+        <span class="bl-check"></span>
+        <div class="bl-info"><b>餐饮</b><small>支付宝 · 晚餐 · 18:32</small></div>
+        <div class="bl-amt"><span class="v exp">-¥17.00</span></div>
+      </div>
+    </div>
+
+    <!-- 12-14 -->
+    <div class="bl-day"><div class="d">12-14 <small>周日</small></div></div>
+    <div class="bl-list">
+      <div class="bl-row edit">
+        <span class="bl-check"></span>
+        <div class="bl-info"><b>工资</b><small>招商银行 · 12月薪资 · 09:00</small></div>
+        <div class="bl-amt"><span class="v inc">+¥23,000.00</span></div>
+      </div>
+      <div class="bl-row edit">
+        <span class="bl-check"></span>
+        <div class="bl-info"><b>日用</b><small>微信零钱 · 超市 · 19:20</small></div>
+        <div class="bl-amt"><span class="v exp">-¥86.50</span></div>
+      </div>
+    </div>
+
+    <div class="bl-note">批量删除的流水将进入回收站，30 天内可还原</div>
+  </div>
+
+  <div class="bl-batch">
+    <div class="bt danger">删除</div>
+    <div class="bt">改分类</div>
+    <div class="bt">移入项目</div>
+    <div class="bt primary">导出</div>
+  </div>
+</div>
+</body>
+</html>

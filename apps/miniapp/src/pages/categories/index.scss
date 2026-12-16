@@ -1,0 +1,268 @@
+@import '../../styles/tokens.scss';
+
+.cat-page {
+  min-height: 100vh;
+  background: $bg;
+  padding-bottom: 220rpx;
+}
+
+// —— 自定义顶栏 ——
+.cat-topbar {
+  display: flex;
+  align-items: center;
+  padding: 0 32rpx 24rpx;
+  background: $white;
+}
+.cat-back {
+  width: 60rpx;
+  font-size: 52rpx;
+  line-height: 1;
+  color: $ink;
+}
+.cat-topbar-title {
+  flex: 1;
+  text-align: center;
+  font-size: 34rpx;
+  font-weight: 700;
+  color: $ink;
+}
+.cat-topbar-edit {
+  width: 60rpx;
+  text-align: right;
+  font-size: 28rpx;
+  color: $brand;
+  font-weight: 500;
+}
+
+.cat-body {
+  padding: 24rpx 28rpx 0;
+}
+
+.cat-demo-tip {
+  background: $warning-bg;
+  border: 1rpx solid $warning-line;
+  border-radius: $radius-field;
+  padding: 14rpx 22rpx;
+  margin-bottom: 20rpx;
+  font-size: 22rpx;
+  color: $warning-ink;
+}
+
+// —— 支出/收入分段 ——
+.cat-seg {
+  display: flex;
+  padding: 6rpx;
+  background: $white;
+  border: 3rpx solid $brand;
+  border-radius: $radius-capsule;
+  gap: 8rpx;
+  box-shadow: $shadow-card;
+}
+.cat-seg-item {
+  flex: 1;
+  text-align: center;
+  padding: 16rpx 0;
+  border-radius: $radius-capsule;
+  font-size: 28rpx;
+  color: $ink-sub;
+}
+.cat-seg-item.on {
+  background: $brand;
+  color: $white;
+  font-weight: 600;
+}
+
+// —— 提示条 ——
+.cat-tip {
+  font-size: 22rpx;
+  color: $ink-sub;
+  line-height: 1.7;
+  background: $brand-soft;
+  border-radius: 24rpx;
+  padding: 18rpx 24rpx;
+  margin: 24rpx 0 28rpx;
+}
+.cat-tip-b {
+  color: $brand;
+  font-weight: 600;
+}
+
+// —— 一级分类卡片 ——
+.cat-card {
+  @include card;
+  margin-bottom: 20rpx;
+  overflow: hidden;
+}
+.cat-head {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  padding: 24rpx;
+}
+.cat-drag {
+  color: $ink-mute;
+  font-size: 32rpx;
+  line-height: 1;
+  flex: none;
+  width: 28rpx;
+}
+.cat-ic {
+  width: 76rpx;
+  height: 76rpx;
+  border-radius: 24rpx;
+  background: $brand-soft;
+  color: $brand;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30rpx;
+  font-weight: 600;
+  flex: none;
+}
+.cat-ic.inc {
+  background: rgba(229, 53, 43, 0.08);
+  color: $income;
+}
+.cat-meta {
+  flex: 1;
+  min-width: 0;
+}
+.cat-name {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: $ink;
+}
+.cat-badge {
+  font-size: 20rpx;
+  color: $brand;
+  background: $brand-soft;
+  border-radius: 12rpx;
+  padding: 2rpx 10rpx;
+  font-weight: 600;
+}
+.cat-sub {
+  font-size: 22rpx;
+  color: $ink-mute;
+  margin-top: 6rpx;
+}
+.cat-sub.muted {
+  color: $ink-mute;
+}
+
+// 胶囊开关
+.cat-switch {
+  width: 76rpx;
+  height: 44rpx;
+  border-radius: $radius-capsule;
+  background: #d8dee8;
+  position: relative;
+  flex: none;
+}
+.cat-switch::after {
+  content: '';
+  position: absolute;
+  top: 6rpx;
+  left: 6rpx;
+  width: 32rpx;
+  height: 32rpx;
+  border-radius: 50%;
+  background: $white;
+  box-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.15);
+}
+.cat-switch.on {
+  background: $brand;
+}
+.cat-switch.on::after {
+  left: 38rpx;
+}
+.cat-fold {
+  width: 36rpx;
+  text-align: center;
+  color: $ink-mute;
+  font-size: 26rpx;
+  flex: none;
+}
+.cat-card.open .cat-fold {
+  color: $brand;
+}
+
+// —— 展开区：二级分类 ——
+.cat-expanded {
+  border-top: 1rpx solid $line;
+}
+.cat-body-inner {
+  padding: 24rpx 24rpx 24rpx 96rpx;
+}
+.chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+.chip {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+  background: $brand-soft;
+  color: $brand;
+  border-radius: $radius-capsule;
+  padding: 14rpx 24rpx;
+  font-size: 24rpx;
+  font-weight: 500;
+}
+.chip.inc {
+  background: rgba(229, 53, 43, 0.08);
+  color: $income;
+}
+.chip-x {
+  font-size: 26rpx;
+  opacity: 0.6;
+  line-height: 1;
+}
+.chip-add {
+  background: $white;
+  border: 2rpx dashed #bcd0f5;
+  color: $brand;
+  font-weight: 600;
+}
+.cat-ops {
+  display: flex;
+  gap: 40rpx;
+  padding-top: 24rpx;
+  margin-top: 24rpx;
+  border-top: 1rpx solid $line;
+  font-size: 24rpx;
+  color: $ink-sub;
+}
+.cat-ops .del {
+  color: $danger;
+}
+
+.cat-more {
+  text-align: center;
+  font-size: 22rpx;
+  color: $ink-mute;
+  padding: 16rpx 0;
+}
+
+// —— 底部悬浮新增胶囊 ——
+.cat-fab {
+  position: fixed;
+  left: 40rpx;
+  right: 40rpx;
+  bottom: 48rpx;
+  background: $brand;
+  border-radius: $radius-capsule;
+  box-shadow: $shadow-float;
+  height: 96rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cat-fab-text {
+  color: $white;
+  font-size: 32rpx;
+  font-weight: 500;
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>理财保险中心 · 理财</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-accounts.css">
+<link rel="stylesheet" href="ui-finance.css">
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1440px">
+  <div class="topbar">
+    <div class="a-top">
+      <span class="back">‹</span>
+      <span class="ttl">理财保险中心</span>
+      <span class="op">管理</span>
+    </div>
+  </div>
+
+  <div class="page" style="padding-bottom:150px">
+    <!-- 理财 / 保险 切换 -->
+    <div class="f-tabs"><span class="ft on">理财</span><span class="ft">保险</span></div>
+
+    <!-- 持仓总览 Hero -->
+    <div class="f-hero">
+      <div class="lbl">持仓总市值 (元)</div>
+      <div class="big">¥ 136,842.50</div>
+      <div class="sub">累计投入 ¥133,000 · 累计收益 <b>+¥3,842.50</b></div>
+      <div class="split">
+        <div><div class="k">固定收益型</div><div class="v">3<small> 只</small></div></div>
+        <div><div class="k">基本信息型</div><div class="v">3<small> 只</small></div></div>
+        <div><div class="k">即将到期</div><div class="v">1<small> 只</small></div></div>
+      </div>
+    </div>
+
+    <!-- 到期提醒 -->
+    <div class="f-notice">
+      <span class="ni">!</span>
+      <span class="nt"><b>大额存单</b> 将于 22 天后到期，记得续存或赎回</span>
+      <span class="go">去处理 ›</span>
+    </div>
+
+    <!-- 收益走势（名称保留，数据=手动更新历史） -->
+    <div class="f-chart">
+      <div class="hd"><b>收益走势</b><span class="more">全部记录 ›</span></div>
+      <svg viewBox="0 0 320 110" preserveAspectRatio="none">
+        <line class="grid" x1="0" y1="20" x2="320" y2="20"/>
+        <line class="grid" x1="0" y1="50" x2="320" y2="50"/>
+        <line class="grid" x1="0" y1="80" x2="320" y2="80"/>
+        <path class="area" d="M10,88 L44,82 L78,86 L112,68 L146,74 L180,54 L214,62 L248,42 L282,36 L310,20 L310,100 L10,100 Z"/>
+        <path class="ln" d="M10,88 L44,82 L78,86 L112,68 L146,74 L180,54 L214,62 L248,42 L282,36 L310,20"/>
+        <text class="axis" x="8" y="108">01/15</text>
+        <text class="axis" x="150" y="108">04/15</text>
+        <text class="axis" x="284" y="108">07/15</text>
+      </svg>
+      <div class="lg"><span><i></i>持仓市值（据手动更新记录绘制）</span></div>
+    </div>
+
+    <!-- 动态类别筛选（默认种子 + 可自定义） -->
+    <div class="a-seg">
+      <span class="on">全部 6</span><span>定期 1</span><span>余额宝 1</span><span>基金 1</span><span>股票 1</span>
+    </div>
+
+    <!-- 固定收益型：重点关注 -->
+    <div class="a-sec"><span>固定收益型 · 重点关注</span><em>3 只 · 预期收益可测算</em></div>
+    <div class="f-list">
+      <div class="f-row">
+        <div class="f-ic">定</div>
+        <div class="f-info"><b>3 年期定期存款</b><small>招商银行 · 年化 2.85% · 2027-06 到期</small></div>
+        <div class="f-val"><div class="amt">¥50,000.00</div><div class="sub up">预期 +¥4,275</div></div>
+      </div>
+      <div class="f-row">
+        <div class="f-ic">存</div>
+        <div class="f-info"><b>大额存单</b><small>工商银行 · 年化 3.10% · 22 天后到期</small></div>
+        <div class="f-val"><div class="amt">¥30,000.00</div><div class="sub up">预期 +¥1,860</div></div>
+      </div>
+      <div class="f-row">
+        <div class="f-ic">宝</div>
+        <div class="f-info"><b>余额宝</b><small>支付宝 · 年化 1.75% · 灵活取用</small></div>
+        <div class="f-val"><div class="amt">¥8,642.50</div><div class="sub flat">随取随用</div></div>
+      </div>
+    </div>
+
+    <!-- 基本信息型：轻记录 -->
+    <div class="a-sec"><span>基本信息型 · 轻记录</span><em>3 只 · 不跟踪每日净值</em></div>
+    <div class="f-list">
+      <div class="f-row">
+        <div class="f-ic">基</div>
+        <div class="f-info"><b>易方达蓝筹精选</b><small>基金 · 天天基金 · 买入 ¥20,000</small></div>
+        <div class="f-val"><div class="amt">¥22,400.00</div><div class="sub up">+¥2,400</div></div>
+      </div>
+      <div class="f-row">
+        <div class="f-ic">股</div>
+        <div class="f-info"><b>贵州茅台</b><small>股票 · 华泰证券 · 买入 ¥15,000</small></div>
+        <div class="f-val"><div class="amt">¥14,200.00</div><div class="sub down">-¥800</div></div>
+      </div>
+      <div class="f-row">
+        <div class="f-ic">金</div>
+        <div class="f-info"><b>积存金</b><small>黄金 · 工商银行 · 买入 ¥10,000</small></div>
+        <div class="f-val"><div class="amt">¥11,400.00</div><div class="sub up">+¥1,400</div></div>
+      </div>
+    </div>
+
+    <!-- 快捷工具 -->
+    <div class="a-sec"><span>快捷工具</span></div>
+    <div class="f-list">
+      <div class="f-row"><div class="f-ic">更</div><div class="f-info"><b>更新持仓</b><small>手动填写当前市值 · 保留每次变动记录</small></div><span style="color:var(--ink-mute);font-size:14px">›</span></div>
+      <div class="f-row"><div class="f-ic">测</div><div class="f-info"><b>收益测算</b><small>单利 / 复利 / 到期还本付息 多口径</small></div><span style="color:var(--ink-mute);font-size:14px">›</span></div>
+      <div class="f-row"><div class="f-ic">类</div><div class="f-info"><b>类别管理</b><small>默认种子 + 自定义 · 排序启停</small></div><span style="color:var(--ink-mute);font-size:14px">›</span></div>
+      <div class="f-row"><div class="f-ic">易</div><div class="f-info"><b>交易记录</b><small>买入 · 赎回 · 收益到账转流水</small></div><span style="color:var(--ink-mute);font-size:14px">›</span></div>
+    </div>
+
+    <div class="a-foot">收益走势据手动更新记录绘制，不自动抓取行情。到期/赎回自动归档，也可手动改状态；删除进回收站。</div>
+  </div>
+
+  <div class="a-fab"><span class="plus">+</span>新增产品</div>
+</div>
+</body>
+</html>

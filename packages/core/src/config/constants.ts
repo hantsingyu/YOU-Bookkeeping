@@ -23,6 +23,14 @@ export const COLLECTIONS = {
   ACCOUNTS: 'accounts',
   CATEGORIES: 'categories',
   BILLS: 'bills',
+  BUDGETS: 'budgets',
+  PROJECTS: 'projects',
+  /** 理财保险中心：产品/保单 */
+  FINANCE_PRODUCTS: 'finance_products',
+  /** 理财保险中心：类别（含理财类别与险种，按 scope 区分） */
+  FINANCE_CATEGORIES: 'finance_categories',
+  /** 理财保险中心：持仓金额变动历史 */
+  HOLDING_UPDATES: 'holding_updates',
   RECYCLE_BIN: 'recycle_bin',
   BACKUPS: 'backups',
   REPORTS: 'reports'
@@ -35,6 +43,9 @@ export const MODULES = {
   BILL: 'bill',
   BUDGET: 'budget',
   PROJECT: 'project',
+  FINANCE: 'finance',
+  INSURANCE: 'insurance',
+  FINANCE_CATEGORY: 'finance_category',
   RECEIPT: 'receipt'
 } as const
 

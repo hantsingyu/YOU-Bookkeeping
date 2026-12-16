@@ -14,6 +14,7 @@ const TYPES: { value: AccountType; label: string }[] = [
   { value: 'debit', label: '储蓄卡' },
   { value: 'credit', label: '信用卡' },
   { value: 'investment', label: '投资' },
+  { value: 'social', label: '社保' },
   { value: 'other', label: '其他' }
 ]
 
@@ -25,8 +26,23 @@ export default function AccountForm() {
   const [note, setNote] = useState('')
   const [saving, setSaving] = useState(false)
 
-  useLoad((options) => {
-    setId(options?.id || '')
+  useLoad(async (options) => {
+    const editId = options?.id || ''
+    setId(editId)
+    if (!editId) return
+    // 编辑态：载入已有账户，避免保存时用空值覆盖名称/类型
+    try {
+      const res = await getModules().account.list({ pageSize: 100 })
+      const found = res.items.find((a) => a._id === editId)
+      if (found) {
+        setName(found.name)
+        const idx = TYPES.findIndex((t) => t.value === found.type)
+        setTypeIndex(idx >= 0 ? idx : TYPES.length - 1)
+        setBalance(found.balance || '0')
+      }
+    } catch (e) {
+      console.warn('[账户表单] 载入失败', e)
+    }
   })
 
   const isValid = (v: string) => isValidAmount(v.replace(/^-/, ''))

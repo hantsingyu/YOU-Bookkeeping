@@ -10,5 +10,6 @@ module.exports = {
   constants: require('./constants'),
   money: require('./money'),
   ledger: require('./ledger'),
+  finance: require('./finance'),
   ...require('./balance')
 }

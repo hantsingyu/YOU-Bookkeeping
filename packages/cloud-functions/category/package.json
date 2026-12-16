@@ -1,0 +1,10 @@
+{
+  "name": "category",
+  "version": "0.1.0",
+  "description": "分类管理云函数（默认分类落库 / 自定义 / 排序 / 启停 / 防关联删除）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3",
+    "youzhang": "file:../../.."
+  }
+}

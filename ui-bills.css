@@ -1,0 +1,103 @@
+/* 流水管理设计稿：蓝白纯色 / 胶囊 / 微立体卡片 / 极简单色文字图标 —— 三版共用 */
+
+/* —— 子页顶栏（返回 + 标题 + 编辑）—— */
+.bl-top{display:flex;align-items:center;gap:10px}
+.bl-top .back{width:26px;height:26px;color:var(--ink);flex:none;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1}
+.bl-top .ttl{font-size:17px;font-weight:700;letter-spacing:.5px;flex:1}
+.bl-top .op{font-size:12px;color:var(--brand);font-weight:600;background:var(--brand-soft);border-radius:999px;padding:7px 13px}
+
+/* —— 搜索胶囊 —— */
+.bl-search{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 14px;box-shadow:var(--sd);margin:2px 0 12px}
+.bl-search .ico{width:16px;height:16px;color:var(--ink-mute);flex:none}
+.bl-search span{font-size:12px;color:var(--ink-mute)}
+
+/* —— 类型分段（全部/支出/收入/转账）—— */
+.bl-seg{display:flex;padding:3px;background:#fff;border:1.5px solid var(--brand);border-radius:999px;gap:2px;margin-bottom:12px}
+.bl-seg span{flex:1;text-align:center;padding:7px 0;border-radius:999px;font-size:12px;color:var(--ink-sub)}
+.bl-seg span.on{background:var(--brand);color:#fff;font-weight:600}
+
+/* —— 本期汇总卡（白底三栏）—— */
+.bl-sum{background:#fff;border-radius:18px;box-shadow:var(--sd);padding:15px 16px;margin-bottom:6px}
+.bl-sum .hd{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink-sub)}
+.bl-sum .hd .more{color:var(--ink-mute);font-size:11px}
+.bl-sum .split{display:flex;margin-top:12px;text-align:center}
+.bl-sum .split>div{flex:1}
+.bl-sum .split>div+div{border-left:1px solid var(--line)}
+.bl-sum .split .k{font-size:11px;color:var(--ink-mute)}
+.bl-sum .split .v{font-size:17px;font-weight:700;margin-top:5px}
+.bl-sum .split .v small{font-size:10px;font-weight:400}
+.bl-sum .inc{color:var(--income)}
+.bl-sum .exp{color:var(--expense)}
+
+/* —— 蓝色汇总 Hero（B 版）—— */
+.bl-hero{background:var(--brand);color:#fff;border-radius:18px;box-shadow:var(--sd-float);padding:20px;margin-bottom:12px}
+.bl-hero .lbl{font-size:12px;opacity:.86}
+.bl-hero .big{font-size:30px;font-weight:700;margin-top:8px;letter-spacing:.5px}
+.bl-hero .sub{font-size:11px;opacity:.82;margin-top:5px}
+.bl-hero .split{display:flex;margin-top:15px;padding-top:13px;border-top:1px solid rgba(255,255,255,.28);text-align:center}
+.bl-hero .split>div{flex:1}
+.bl-hero .split>div+div{border-left:1px solid rgba(255,255,255,.28)}
+.bl-hero .split .k{font-size:11px;opacity:.82}
+.bl-hero .split .v{font-size:15px;font-weight:600;margin-top:4px}
+.bl-hero .split .lightred{color:#ffd7d4}
+
+/* —— 悬浮筛选胶囊（B 版）—— */
+.bl-filter{display:flex;align-items:center;gap:2px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 5px;box-shadow:var(--sd);width:100%;margin-bottom:12px}
+.bl-filter .fi{flex:1;text-align:center;padding:8px 2px;border-radius:999px;font-size:12px;color:var(--ink-sub);white-space:nowrap}
+.bl-filter .fi.on{background:var(--brand);color:#fff;font-weight:600}
+.bl-filter .funnel{width:30px;height:30px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;flex:none;margin-left:2px}
+.bl-filter .funnel .ico{width:16px;height:16px}
+
+/* —— 辅助筛选行（日期/排序）—— */
+.bl-tools{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:var(--ink-sub);margin:12px 2px 10px}
+.bl-tools .date-pill{background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:5px 11px;font-weight:600;font-size:11px}
+.bl-tools .tool{display:inline-flex;align-items:center;gap:4px}
+.bl-tools .tool .ico{width:13px;height:13px;color:var(--ink-mute)}
+
+/* —— 日期分组头 —— */
+.bl-day{display:flex;justify-content:space-between;align-items:baseline;margin:15px 2px 8px}
+.bl-day .d{font-size:13px;font-weight:600;color:var(--ink)}
+.bl-day .d small{font-size:10px;font-weight:400;color:var(--ink-mute);margin-left:5px}
+.bl-day .ds{font-size:10px;color:var(--ink-mute)}
+
+/* —— 流水清单卡（白底微立体）—— */
+.bl-list{background:#fff;border-radius:18px;box-shadow:var(--sd);padding:4px 16px}
+.bl-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.bl-row:last-child{border-bottom:none}
+.bl-ic{width:40px;height:40px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;flex:none;font-size:15px;font-weight:600}
+.bl-info{flex:1;min-width:0}
+.bl-info b{font-size:14px;font-weight:600;display:block}
+.bl-info small{font-size:10px;color:var(--ink-mute);display:block;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bl-amt{text-align:right;white-space:nowrap}
+.bl-amt .v{font-size:14px;font-weight:600;display:block}
+.bl-amt .v.inc{color:var(--income)}
+.bl-amt .v.exp{color:var(--expense)}
+.bl-amt .v.trans{color:var(--ink-sub)}
+.bl-amt .t{font-size:10px;color:var(--ink-mute);display:block;margin-top:3px}
+.bl-badge{display:inline-block;font-size:9px;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:1px 7px;margin-left:5px;vertical-align:2px;font-weight:600}
+
+/* —— 更多/管理入口（周期流水·待报销·回收站）—— */
+.bl-mgr{display:flex;gap:10px;margin-top:14px}
+.bl-mgr .m{flex:1;background:#fff;border-radius:16px;box-shadow:var(--sd);padding:12px 8px;text-align:center}
+.bl-mgr .m .ic{width:30px;height:30px;border-radius:10px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;margin:0 auto 7px;font-size:13px;font-weight:600}
+.bl-mgr .m b{font-size:12px;font-weight:600;display:block}
+.bl-mgr .m small{font-size:9px;color:var(--ink-mute);display:block;margin-top:2px}
+
+/* —— 悬浮记一笔按钮 —— */
+.bl-fab{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;background:var(--brand);color:#fff;border-radius:999px;box-shadow:var(--sd-float);padding:13px 0;width:calc(100% - 72px);text-align:center;font-size:14px;font-weight:600;white-space:nowrap}
+.bl-fab .plus{display:inline;width:auto;height:auto;background:transparent;box-shadow:none;border-radius:0;padding:0;margin:0 4px 0 0;font-size:18px;font-weight:300;line-height:1}
+
+/* —— 编辑态（C 版）—— */
+.bl-row.edit .bl-ic{display:none}
+.bl-check{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--ink-mute);flex:none;display:flex;align-items:center;justify-content:center}
+.bl-check.on{background:var(--brand);border-color:var(--brand);color:#fff;font-size:12px}
+.bl-selall{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--ink-sub);padding:11px 2px 4px}
+.bl-selall .bl-check{width:18px;height:18px}
+.bl-batch{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;width:calc(100% - 72px);background:#fff;border-radius:999px;box-shadow:var(--sd-float);display:flex;padding:6px;gap:6px}
+.bl-batch .bt{flex:1;text-align:center;padding:9px 0;border-radius:999px;font-size:12px;color:var(--ink-sub);font-weight:600}
+.bl-batch .bt.danger{background:var(--income);color:#fff}
+.bl-batch .bt.primary{background:var(--brand);color:#fff}
+
+/* —— 说明 —— */
+.bl-note{background:var(--brand-soft);color:var(--brand);border-radius:12px;padding:10px 12px;font-size:11px;margin-top:12px;display:flex;align-items:center;gap:8px}
+.bl-note .ico{width:16px;height:16px;flex:none}

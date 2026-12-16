@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>预算管理 · B 环形执行总览式</title>
+<link rel="stylesheet" href="ui-style.css">
+<link rel="stylesheet" href="ui-budget.css">
+</head>
+<body>
+<div class="phone phone-long" style="min-height:1260px">
+  <div class="topbar">
+    <div class="bg-top">
+      <span class="back">‹</span>
+      <span class="ttl">预算管理</span>
+      <span class="op">管理</span>
+    </div>
+  </div>
+
+  <div class="page" style="padding-bottom:100px">
+    <!-- 周期分段 -->
+    <div class="bg-period">
+      <span class="on">本月</span><span>本年</span><span>自定义</span>
+    </div>
+
+    <!-- 环形执行总览卡 -->
+    <div class="card" style="padding:18px 16px">
+      <div class="card-t" style="margin-bottom:6px">预算执行总览 <span class="more">2026年12月</span></div>
+      <div class="bg-ring-wrap">
+        <div class="bg-ring">
+          <svg viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#eceff5" stroke-width="12"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#1e6fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="201 314" />
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#f5a623" stroke-width="12" stroke-linecap="butt" stroke-dasharray="12 314" stroke-dashoffset="-201" />
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#e5352b" stroke-width="12" stroke-linecap="butt" stroke-dasharray="6 314" stroke-dashoffset="-213" />
+          </svg>
+          <div class="ctr"><b>64<small>%</small></b><span>总执行率</span></div>
+        </div>
+        <div class="bg-ring-legend">
+          <div class="lg"><i class="sw b"></i><span class="lt">正常</span><span class="lv">¥4,180</span></div>
+          <div class="lg"><i class="sw o"></i><span class="lt">接近上限</span><span class="lv">¥1,680</span></div>
+          <div class="lg"><i class="sw r"></i><span class="lt">已超支</span><span class="lv">¥620</span></div>
+          <div class="lg"><i class="sw g"></i><span class="lt">剩余</span><span class="lv">¥2,880</span></div>
+        </div>
+      </div>
+      <div class="split" style="display:flex;margin-top:14px;padding-top:13px;border-top:1px solid var(--line);text-align:center">
+        <div style="flex:1"><div style="font-size:11px;color:var(--ink-mute)">总预算</div><div style="font-size:16px;font-weight:700;margin-top:4px">¥8,000</div></div>
+        <div style="flex:1;border-left:1px solid var(--line)"><div style="font-size:11px;color:var(--ink-mute)">已用</div><div style="font-size:16px;font-weight:700;margin-top:4px;color:var(--expense)">¥5,120</div></div>
+        <div style="flex:1;border-left:1px solid var(--line)"><div style="font-size:11px;color:var(--ink-mute)">剩余</div><div style="font-size:16px;font-weight:700;margin-top:4px;color:var(--brand)">¥2,880</div></div>
+      </div>
+    </div>
+
+    <!-- 超支预警条 -->
+    <div class="bg-alert">
+      <div class="ai">!</div>
+      <div class="at"><b>娱乐、日用已超支</b> · 本月剩余 15 天，注意控制支出</div>
+      <span class="arrow">›</span>
+    </div>
+
+    <!-- 预算清单 -->
+    <div class="bg-sec"><div class="h">预算明细 <small>6 项</small></div><span class="more">管理 ›</span></div>
+
+    <div class="bg-card">
+      <div class="hd">
+        <div class="ic">餐</div>
+        <div class="meta"><b>餐饮</b><small>月度 · 限定餐饮</small></div>
+        <div class="amt"><span class="used">¥2,860</span><span class="tot">/ ¥4,000.00</span><span class="rest ok">余 ¥1,140</span></div>
+      </div>
+      <div class="pr"><div class="track"><i style="width:71.5%"></i></div><span class="pct">72%</span></div>
+    </div>
+
+    <div class="bg-card">
+      <div class="hd">
+        <div class="ic">居</div>
+        <div class="meta"><b>居住</b><small>月度 · 限定居住</small></div>
+        <div class="amt"><span class="used">¥1,680</span><span class="tot">/ ¥2,000.00</span><span class="rest ok">余 ¥320</span></div>
+      </div>
+      <div class="pr"><div class="track"><i class="warn" style="width:84%"></i></div><span class="pct warn">84%</span></div>
+    </div>
+
+    <div class="bg-card">
+      <div class="hd">
+        <div class="ic">日</div>
+        <div class="meta"><b>日用</b><small>月度 · 限定日用</small></div>
+        <div class="amt"><span class="used">¥860</span><span class="tot">/ ¥800.00</span><span class="rest over">超 ¥60</span></div>
+      </div>
+      <div class="pr"><div class="track"><i class="over" style="width:100%"></i></div><span class="pct over">108%</span></div>
+    </div>
+
+    <div class="bg-card">
+      <div class="hd">
+        <div class="ic">旅</div>
+        <div class="meta"><b>旅行基金</b><small>自定义 · 限定项目</small><span class="lim">项目：元旦旅行</span></div>
+        <div class="amt"><span class="used">¥720</span><span class="tot">/ ¥3,000.00</span><span class="rest ok">余 ¥2,280</span></div>
+      </div>
+      <div class="pr"><div class="track"><i style="width:24%"></i></div><span class="pct">24%</span></div>
+    </div>
+  </div>
+
+  <div class="bg-fab"><span class="plus">+</span>新建预算</div>
+</div>
+</body>
+</html>
